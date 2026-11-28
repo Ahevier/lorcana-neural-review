@@ -13298,6 +13298,133 @@
     }
   ],
   "previous_public_commit": "b21bc07b222b7906a9830e6f44ca0556f75e81ee",
-  "status": "committed Rust source plus captured lab source and completed experiment artifacts; not a model promotion",
-  "packaging_differences": []
+  "status": "UNVERIFIED_WORK_IN_PROGRESS; packaging differences are deliberate captured draft changes",
+  "packaging_differences": [
+    {
+      "path": "crates/engine/src/effect.rs",
+      "original_sha256": "31db70eb96ecb6cc47433e65bffddc22abc9c3abd30dc6a9010e5a66708f6dfc",
+      "packaged_sha256": "fa2a655e0ad53de529341ef854d17e0e8f56b26a0ad161cf07d9c58aa2b2dd87"
+    },
+    {
+      "path": "crates/engine/src/game.rs",
+      "original_sha256": "e94dde6a6355a7327d8eb90758d588198e900c4299082fb881bb194e6cb250b0",
+      "packaged_sha256": "98600697ef418e299e79b51cc67fb55ce8fa3297aed342fb9952716ab6f50546"
+    },
+    {
+      "path": "crates/engine/src/game/planner_cardnet.rs",
+      "original_sha256": "127ee96f36bac6a0c6ae73c371a6b2726bf4df8c6b062123992ac479bb4d40a5",
+      "packaged_sha256": "2b9e7ff55af530be63697dbbeb4c07236f897613915f22daa07d0857ace8de1d"
+    },
+    {
+      "path": "crates/engine/src/lab.rs",
+      "original_sha256": "64d9c3507bee5e86a4954615fc5e8b555f7f4a4379dbe2c9aa3bd6240569264b",
+      "packaged_sha256": "b5b408046bfc921491e2d868acd063a250b6cbc0f6eb1483f54ecdeeb520ebd7"
+    },
+    {
+      "path": "crates/engine/src/lib.rs",
+      "original_sha256": "6f5ac8aac1e7ecf948f36f644b252bd67b4636b57a69bcc6f538f567dc1807fa",
+      "packaged_sha256": "3df03074fda2ce1b2f19ebffcef64a53dd535cde653a5cc8d77834fecac084bd"
+    },
+    {
+      "path": "crates/planner/src/bin/az_selfplay.rs",
+      "original_sha256": "a7589d2c6c7d88d74eac94d15e9e53482cf998e02f05a4f407036a14c1b59293",
+      "packaged_sha256": "4630e230c18e2160cc9c797d7d52b9caf92dbe29c10ce7d70c40d8ddaa204466"
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_actor_repair.rs",
+      "original_sha256": "d9b9c0fd5cfcb39f18403286986db960e9721ae81020e62ad3a6ce562b4bb4fc",
+      "packaged_sha256": "c094c4579582e1bd17eeef9e511bd7fc90e1f415079a9e4d0046ac9589967ea7"
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_loop.rs",
+      "original_sha256": "4dd4d478fee743bc04ab7c0ce8b2d466e1c859302e8c40e2f6f24fe048344f15",
+      "packaged_sha256": "a1716d8006aae4c273bfa431a17ad7ebd2ef2bdc650a3966ded1846be33d7f50"
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_policy_repair.rs",
+      "original_sha256": "a6d708e8517ce3385cade90aaf0b29ca9e2c0eed76e62dbb723849f531587d59",
+      "packaged_sha256": "60fa33628334a93396215922d532bd1a997682f0f653451f037790bd3c1e23ab"
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_reencode.rs",
+      "original_sha256": "d295574768b9e8dcb5dd0f9ae2beab053fcec89d542a0cf3bafbe562eca4d871",
+      "packaged_sha256": "bea2f9a14e467f19cb41f125ba3af7ce3a0ff28347739da657276ad2a0109889"
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_train.rs",
+      "original_sha256": "436e24b34be17680677dfe6440db69e1731124473e16f3e481878e267010cc19",
+      "packaged_sha256": "baad3c3ad09c3559eadda818435ea3679a5a4e9555a4ce43f8628bc2e14ed28e"
+    },
+    {
+      "path": "crates/planner/src/bin/chain_full_policy_fit.rs",
+      "original_sha256": "4761529bdf7445c7c73ae15fd7bb3fd40bf90e1b73a490a1fd3e47de99297c8d",
+      "packaged_sha256": "7831d7173b74141b0a6b5bc7bf99e02e4715eab4e94eb71b4db0245d98bc6440"
+    },
+    {
+      "path": "crates/planner/src/bin/chain_onpolicy_fit_v3.rs",
+      "original_sha256": "499e2d0cb0184891ee066c572b16cb356671da4525c947228a5547a9d24ad8ba",
+      "packaged_sha256": "83415805ffe6b6118a580c4dda439e4c27656f00bccb4885412159a0c1824230"
+    },
+    {
+      "path": "crates/planner/src/cardnet/mod.rs",
+      "original_sha256": "2ae0bf88dfc61c490a688f94ef1b1e6e4126cd339afd3a2bf65112a214dfeafa",
+      "packaged_sha256": "eb1374a4279c9c69d86507a8251e01a1f9ce20aab31b56960037fe5422df9fc9"
+    },
+    {
+      "path": "crates/planner/src/cardnet/model.rs",
+      "original_sha256": "55f8ccb142dd4bcdf43d8474d4dbfc533391286a5d3213a73e199580f32807a0",
+      "packaged_sha256": "0b79a291c8b484f08abcf06782fa492b23399e205835a924b93fd72062760010"
+    },
+    {
+      "path": "crates/planner/src/cardnet/obs.rs",
+      "original_sha256": "fcd438b2f78d6158c0d3ec354a8ff6bfaa17a3b90f9d2308058471037eb65903",
+      "packaged_sha256": "c77e9e40870938cadec7e86b1397cafe97ca5d72372690047877c59b3e19e1ab"
+    },
+    {
+      "path": "crates/planner/src/cardnet/record.rs",
+      "original_sha256": "84cffae3d142ae27f2223a7ed1f8567ca2529bba4f25336db49c3aa55bdad22e",
+      "packaged_sha256": "7271d317d1158b09ff5bf93eaa27295944b28ddd73d1166cdb59148e5f89f59e"
+    },
+    {
+      "path": "crates/planner/src/cardnet_pilot.rs",
+      "original_sha256": "db0860cb4e8354c842a14b62393dcb16f8adabbe0bcd53235743daf003900598",
+      "packaged_sha256": "9ea7d911f8ef5382a4885d2ec4a84c9dfae7805069b197ced612e1b9b0c107a9"
+    },
+    {
+      "path": "crates/planner/src/cardnet_train.rs",
+      "original_sha256": "8040bde70fd7740d96b119733715cac00aa4d57f86f55bc51b635fc65e437025",
+      "packaged_sha256": "e6a45ce4a361545c40abc89a5700ead73f51a40a25f987cea73e608f24d08122"
+    },
+    {
+      "path": "crates/planner/tests/cardnet_model.rs",
+      "original_sha256": "7381be3f52f97141043568f7b341ccd2da0ff9cb248fdf3009b5d48c2cbb1a1b",
+      "packaged_sha256": "7cffa4bd426ba6da0271faad7f7b80934b0e4261f4d30e22b0afbf12310c2a0e"
+    },
+    {
+      "path": "crates/planner/tests/cardnet_parts.rs",
+      "original_sha256": "d0963b555a2a1dacccfdbb6d9f52d6619068057047f809c5fe023abadabfc0aa",
+      "packaged_sha256": "21371dc1ead10577030def7e9d98270ef4b36b54916ce68f84630b9cc55a56dc"
+    },
+    {
+      "path": "crates/planner/tests/cardnet_v6.rs",
+      "original_sha256": "6952bae5d3ca83483202e124709b9cc87c9e604f1059ea8048d30d4fce87b311",
+      "packaged_sha256": "1a11500c85950dc78cecf883000687d2eaab769f46b128e5c1abb5def13c5b84"
+    },
+    {
+      "path": "crates/planner/tests/curriculum.rs",
+      "original_sha256": "f2011521cfc0645d7240c0d7d2642dfa6e0c3287876ce73649c5ef384276fd11",
+      "packaged_sha256": "6cc145141c31a208d3ba5d1005a8f544694e18e4eb43ed0cb76d1a0616845648"
+    },
+    {
+      "path": "crates/planner/tests/teacher.rs",
+      "original_sha256": "f954886f6542a7a1010c670edb4e902a6e6682c4af69a9f15525a825326dfaeb",
+      "packaged_sha256": "a16ade16e8449b88009b6906c47fce1153a9d07b76f35b410a6a7e72281379df"
+    },
+    {
+      "path": "crates/planner/tests/transfer.rs",
+      "original_sha256": "ac0cb26e983a693f3404cc74b2a5b9cf1047f933c90ae0d50cbd571340555bc7",
+      "packaged_sha256": "c9e9196b384d227fee004066eaaf51fb6d20d547d8f456a2179114efe8920094"
+    }
+  ],
+  "wip_snapshot": "review/WIP_SNAPSHOT.json"
 }

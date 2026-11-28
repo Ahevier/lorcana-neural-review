@@ -1,0 +1,11 @@
+[package]
+name = "public-effects-acceptance"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+lorcana-engine = { path = "../../../../worktrees/argon-public-effects-20261128/crates/engine" }
+lorcana-planner = { path = "../../../../worktrees/argon-public-effects-20261128/crates/planner" }
+serde_json = "1"
+
+[workspace]

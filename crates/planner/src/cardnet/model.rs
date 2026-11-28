@@ -103,33 +103,34 @@ pub const D_SEG: usize = 16;
 pub const KNOWN_NUMS: usize = 8;
 
 /// The number of parameter arrays of a network with the token reader.
-pub const N_ARRAYS: usize = 24;
+pub const N_ARRAYS: usize = 29;
+const BASE_ARRAYS: usize = 24;
 /// The parameter arrays of a network with the token reader, in the parameter vector's and the file's order: the token
 /// embeddings E_h and E_a, the ability layer W_a b_a, the card layer W_c b_c, the entity layer W_e b_e, the known-card
 /// layer, the pending-ability layer, the pick layer, the trunk W1 b1 W2 b2, the value w_v b_v, the policy U_m U_h b_p
 /// w_p.
 pub const ARRAYS: [&str; N_ARRAYS] = ["eh", "ea", "wa", "ba", "wc", "bc", "we", "be", "wknown", "bknown", "wpend", "bpend",
-                                       "wpick", "bpick", "w1", "b1", "w2", "b2", "wv", "bv", "um", "uh", "bp", "wp"];
+                                       "wpick", "bpick", "w1", "b1", "w2", "b2", "wv", "bv", "um", "uh", "bp", "wp", "efx", "bfx", "wfxe", "wfxg", "wfxc"];
 /// Which of `ARRAYS` get weight decay: the weight matrices and output weights (as crate::az_train `DECAYED`), not the
 /// biases and not the token embeddings.
 pub const DECAYED: [bool; N_ARRAYS] = [false, false, true, false, true, false, true, false, true, false, true, false, true, false,
-                                        true, false, true, false, true, false, true, true, false, true];
+                                        true, false, true, false, true, false, true, true, false, true, false, false, true, true, true];
 /// Every array either reader has: `ARRAYS`, then the parts reader's own: the part embeddings E_verb E_quant E_pos
 /// E_branch, the segment layer W_s b_s, E_role E_attr E_value, the leaf layer W_l b_l, the residual E_full. A network
 /// holds the other reader's arrays with no values (the parts reader has no E_a).
-pub const N_ALL: usize = 36;
+pub const N_ALL: usize = 41;
 pub const ALL_ARRAYS: [&str; N_ALL] = ["eh", "ea", "wa", "ba", "wc", "bc", "we", "be", "wknown", "bknown", "wpend", "bpend", "wpick",
                                         "bpick", "w1", "b1", "w2", "b2", "wv", "bv", "um", "uh", "bp", "wp", "everb", "equant", "epos",
-                                        "ebranch", "ws", "bs", "erole", "eattr", "evalue", "wl", "bl", "efull"];
+                                        "ebranch", "ws", "bs", "erole", "eattr", "evalue", "wl", "bl", "efull", "efx", "bfx", "wfxe", "wfxg", "wfxc"];
 /// The parameter arrays of a network with the parts reader, in the file's order (`ALL_ARRAYS` without E_a).
 pub const PARTS_ARRAYS: [&str; N_ALL - 1] = ["eh", "wa", "ba", "wc", "bc", "we", "be", "wknown", "bknown", "wpend", "bpend", "wpick",
                                               "bpick", "w1", "b1", "w2", "b2", "wv", "bv", "um", "uh", "bp", "wp", "everb", "equant",
-                                              "epos", "ebranch", "ws", "bs", "erole", "eattr", "evalue", "wl", "bl", "efull"];
+                                              "epos", "ebranch", "ws", "bs", "erole", "eattr", "evalue", "wl", "bl", "efull", "efx", "bfx", "wfxe", "wfxg", "wfxc"];
 /// `DECAYED` over `ALL_ARRAYS`: W_s and W_l too; not the part embeddings (as the token embeddings), and not E_full,
 /// whose decay is the residual's own (`Adam::update_with`).
 const DECAYED_ALL: [bool; N_ALL] = [false, false, true, false, true, false, true, false, true, false, true, false, true, false, true,
                                      false, true, false, true, false, true, true, false, true, false, false, false, false, true, false,
-                                     false, false, false, true, false, false];
+                                     false, false, false, true, false, false, false, false, true, true, true];
 const EH: usize = 0;
 const EA: usize = 1;
 const WA: usize = 2;
@@ -166,18 +167,23 @@ const EVALUE: usize = 32;
 const WL: usize = 33;
 const BL: usize = 34;
 const EFULL: usize = 35;
+const EFX: usize = 36;
+const BFX: usize = 37;
+const WFXE: usize = 38;
+const WFXG: usize = 39;
+const WFXC: usize = 40;
 /// The part embeddings, `parts::PART_KINDS` order.
 const PART_ARRAYS: [usize; 7] = [EVERB, EQUANT, EPOS, EBRANCH, EROLE, EATTR, EVALUE];
 /// The weight matrices: by input in memory, by output in the file.
 const MATRIX: [bool; N_ALL] = [false, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false,
                                true, false, false, false, true, true, false, false, false, false, false, false, true, false, false,
-                               false, false, true, false, false];
+                               false, false, true, false, false, false, false, true, true, true];
 /// The hidden layers drawn He-scaled by `CardNet::init`, in drawing order (after the embeddings).
 const HE_INIT: [usize; 10] = [WA, WC, WE, WK, WQ, WPK, W1, W2, UM, UH];
 
 /// Embedding tables, [row][width] in memory and in the file.
 fn is_embedding(k: usize) -> bool {
-    k == EH || k == EA || k == EFULL || PART_ARRAYS.contains(&k)
+    k == EH || k == EA || k == EFULL || k == EFX || PART_ARRAYS.contains(&k)
 }
 
 // ------------------------------------------------------------------ the card reader
@@ -322,10 +328,12 @@ pub struct CardNetConfig {
     pub vocab: usize,
     /// The seed `CardNet::init` drew the weights with.
     pub seed: u64,
+    /// Zero is explicit legacy control; otherwise the frozen public effect vocabulary size.
+    pub effect_vocab: usize,
 }
 
-const CONFIG_KEYS: [&str; 16] = ["d_tok", "d_card", "d_ent", "d_known", "d_pend", "d_pick", "h1", "h2", "p", "n_scalars", "n_dyn",
-                                 "n_zones", "n_kinds", "move_nums", "vocab", "seed"];
+const CONFIG_KEYS: [&str; 17] = ["d_tok", "d_card", "d_ent", "d_known", "d_pend", "d_pick", "h1", "h2", "p", "n_scalars", "n_dyn",
+                                 "n_zones", "n_kinds", "move_nums", "vocab", "seed", "effect_vocab"];
 
 /// Where the parts of the entity layer's input start: [dyn; c(card); sum of c(under); the location's dyn; the
 /// location's c(card)].
@@ -403,7 +411,7 @@ impl CardNetConfig {
     pub fn new(n_scalars: usize, vocab: usize, preview: bool, seed: u64) -> CardNetConfig {
         CardNetConfig { d_tok: 32, d_card: 48, d_ent: 64, d_known: 32, d_pend: 48, d_pick: 32, h1: 256, h2: 128, p: 64, n_scalars,
                         n_dyn: ENTITY_DYN, n_zones: N_ZONES, n_kinds: crate::az::KINDS, move_nums: super::move_nums(preview), vocab,
-                        seed }
+                        seed, effect_vocab:0 }
     }
 
     /// The card layer's input: [e_h; sum_a e_a; n_abilities].
@@ -465,6 +473,7 @@ impl CardNetConfig {
 
     /// The sizes the shared types fix (`ENTITY_DYN`, `N_ZONES`, kinds as u8) and nonzero widths.
     pub fn validate(&self) -> Result<(), String> {
+        if self.effect_vocab>0 && self.effect_vocab!=super::effects::vocabulary().len() { return Err("public effect vocabulary size mismatch".into()); }
         if self.n_dyn != ENTITY_DYN {
             return Err(format!("n_dyn {} but an entity carries {ENTITY_DYN} numbers", self.n_dyn));
         }
@@ -484,10 +493,10 @@ impl CardNetConfig {
         Ok(())
     }
 
-    fn values(&self) -> [u64; 16] {
+    fn values(&self) -> [u64; 17] {
         let u = |v: usize| v as u64;
         [u(self.d_tok), u(self.d_card), u(self.d_ent), u(self.d_known), u(self.d_pend), u(self.d_pick), u(self.h1), u(self.h2), u(self.p),
-         u(self.n_scalars), u(self.n_dyn), u(self.n_zones), u(self.n_kinds), u(self.move_nums), u(self.vocab), self.seed]
+         u(self.n_scalars), u(self.n_dyn), u(self.n_zones), u(self.n_kinds), u(self.move_nums), u(self.vocab), self.seed, u(self.effect_vocab)]
     }
 
     fn to_json(&self) -> J {
@@ -495,14 +504,15 @@ impl CardNetConfig {
     }
 
     fn from_json(v: &serde_json::Value) -> Result<CardNetConfig, String> {
-        let mut x = [0u64; 16];
+        let mut x = [0u64; 17];
         for (slot, key) in x.iter_mut().zip(CONFIG_KEYS) {
+            if key=="effect_vocab" && v.get(key).is_none() { continue; }
             let e = v.get(key).ok_or_else(|| format!("config: no {key}"))?;
             *slot = e.as_u64().or_else(|| e.as_i64().map(|i| i as u64)).ok_or_else(|| format!("config: {key} is {e}"))?;
         }
         let u = |i: usize| x[i] as usize;
         Ok(CardNetConfig { d_tok: u(0), d_card: u(1), d_ent: u(2), d_known: u(3), d_pend: u(4), d_pick: u(5), h1: u(6), h2: u(7), p: u(8),
-                           n_scalars: u(9), n_dyn: u(10), n_zones: u(11), n_kinds: u(12), move_nums: u(13), vocab: u(14), seed: x[15] })
+                           n_scalars: u(9), n_dyn: u(10), n_zones: u(11), n_kinds: u(12), move_nums: u(13), vocab: u(14), seed: x[15], effect_vocab:u(16) })
     }
 }
 
@@ -522,7 +532,7 @@ impl Layout {
         let (e, k, q, pk, x, m) = (c.ent_parts(), c.known_parts(), c.pend_parts(), c.pick_parts(), c.x_parts(), c.move_parts());
         let ea_rows = if matches!(reader, Reader::Tokens) { c.vocab } else { 0 };
         let mut dims = [(0usize, 0usize); N_ALL];
-        dims[..N_ARRAYS].copy_from_slice(&[(c.vocab, dt), (ea_rows, dt), (dt, dt), (1, dt), (c.card_in(), dc), (1, dc), (e.len, de), (1, de),
+        dims[..BASE_ARRAYS].copy_from_slice(&[(c.vocab, dt), (ea_rows, dt), (dt, dt), (1, dt), (c.card_in(), dc), (1, dc), (e.len, de), (1, de),
                                            (k.len, dk), (1, dk), (q.len, dq), (1, dq), (pk.len, dp), (1, dp), (x.len, c.h1), (1, c.h1),
                                            (c.h1, c.h2), (1, c.h2), (c.h2, 1), (1, 1), (m.len, c.p), (c.h2, c.p), (1, c.p), (c.p, 1)]);
         if let Reader::Parts(p) = reader {
@@ -535,6 +545,12 @@ impl Layout {
             dims[WL] = (p.leaf_in(), dt);
             dims[BL] = (1, dt);
             dims[EFULL] = (c.vocab, dt);
+        }
+        if c.effect_vocab>0 {
+            use super::effects::{WIDTH,ROLES};
+            dims[EFX]=(c.effect_vocab,WIDTH); dims[BFX]=(1,WIDTH);
+            dims[WFXE]=(ROLES.len()*WIDTH,de); dims[WFXG]=(WIDTH,c.h1);
+            dims[WFXC]=(ROLES.len()*dc,WIDTH);
         }
         let mut off = [0usize; N_ALL + 1];
         for k in 0..N_ALL {
@@ -689,6 +705,11 @@ fn check_obs(cfg: &CardNetConfig, obs: &Obs, moves: &[MoveObs]) {
     assert_eq!(obs.scalars.len(), cfg.n_scalars, "an observation of {} scalars for a network that reads {}", obs.scalars.len(),
                cfg.n_scalars);
     let ne = obs.entities.len();
+    if cfg.effect_vocab>0 {
+        assert_eq!(cfg.effect_vocab,super::effects::vocabulary().len(),"public effect vocabulary mismatch");
+        let effects=obs.effects.as_deref().expect("effects-enabled model refuses legacy records missing public effects; replay-reencode required");
+        super::effects::validate(effects,&obs.entities,usize::from(NO_CARD)).expect("valid public effects");
+    }
     let ok = |e: u16| e == NO_ENTITY || usize::from(e) < ne;
     for (i, ent) in obs.entities.iter().enumerate() {
         assert!(ok(ent.at), "entity {i} is at entity {}, beyond the {ne} entities", ent.at);
@@ -854,6 +875,10 @@ impl CardNet<f32> {
                 *x = (r.standard_normal() * s) as f32;
             }
         }
+        if cfg.effect_vocab>0 {
+            for k in [EFX,WFXC] { for x in &mut params[layout.range(k)] { *x=(r.standard_normal()*0.03) as f32; } }
+            params[layout.range(BFX)].fill(0.01);
+        }
         let net = CardNet { cfg, reader, graph_sha256: tokens.graph_sha256.clone(), vocabulary: tokens.vocabulary.clone(), layout, params };
         net.check_tokens(tokens)?;
         Ok(net)
@@ -878,6 +903,21 @@ impl CardNet<f32> {
         dst[..a.actor*p].copy_from_slice(&src[..a.actor*p]);
         dst[b.actor*p..(b.actor+self.cfg.d_ent)*p].copy_from_slice(&src[a.actor*p..(a.actor+self.cfg.d_ent)*p]);
         dst[b.target*p..(b.target+self.cfg.d_ent)*p].copy_from_slice(&src[a.target*p..(a.target+self.cfg.d_ent)*p]);
+        Ok(out)
+    }
+
+    /// Add the generic public-effect input path. Existing parameters stay exact;
+    /// only the outgoing projections start at zero. The new reader itself is active.
+    pub fn migrate_public_effects(&self) -> Result<CardNet<f32>,String> {
+        if self.cfg.effect_vocab>0 { return Ok(self.clone()); }
+        let mut cfg=self.cfg.clone(); cfg.effect_vocab=super::effects::vocabulary().len();
+        let layout=Layout::new(&cfg,&self.reader);
+        let mut out=CardNet { cfg,reader:self.reader.clone(),graph_sha256:self.graph_sha256.clone(),vocabulary:self.vocabulary.clone(),params:vec![0.0;layout.len()],layout };
+        for k in 0..EFX { out.params[out.layout.range(k)].copy_from_slice(&self.params[self.layout.range(k)]); }
+        let mut rng=Pcg64::from_seed(self.cfg.seed^0x50465831);
+        for x in out.array_mut("efx") { *x=(rng.standard_normal()*0.03) as f32; }
+        for x in out.array_mut("wfxc") { *x=(rng.standard_normal()*0.03) as f32; }
+        out.array_mut("bfx").fill(0.01);
         Ok(out)
     }
 
@@ -912,6 +952,10 @@ impl CardNet<f32> {
             ("bin".into(), J::Str(bin_name)),
             ("bin_sha256".into(), J::Str(sha256_hex(&blob))),
         ];
+        if self.cfg.effect_vocab>0 {
+            h.push(("effect_contract".into(),J::str(super::effects::CONTRACT)));
+            h.push(("effect_vocabulary_sha256".into(),J::str(super::effects::vocabulary_sha256())));
+        } else { h.push(("effect_contract".into(),J::str("legacy-missing"))); }
         if self.cfg.moves_version() == super::MOVES_V6 { h.push(("move_contract".into(), J::str(super::MOVE_CONTRACT_V6))); }
         for (k, v) in extra {
             if h.iter().any(|(key, _)| *key == k) {
@@ -940,6 +984,11 @@ impl CardNet<f32> {
         };
         let cfg = CardNetConfig::from_json(header.get("config").ok_or_else(|| err("no config".into()))?).map_err(err)?;
         cfg.validate().map_err(err)?;
+        if cfg.effect_vocab>0 && (cfg.effect_vocab!=super::effects::vocabulary().len()
+          || header.get("effect_contract").and_then(|v|v.as_str())!=Some(super::effects::CONTRACT)
+          || header.get("effect_vocabulary_sha256").and_then(|v|v.as_str())!=Some(super::effects::vocabulary_sha256().as_str())) {
+            return Err(err("public effect contract/vocabulary mismatch".into()));
+        }
         if cfg.moves_version() == super::MOVES_V6 && header.get("move_contract").and_then(|v|v.as_str()) != Some(super::MOVE_CONTRACT_V6) {
             return Err(err("V6 model missing its explicit move_contract stamp".into()));
         }
@@ -978,6 +1027,7 @@ impl CardNet<f32> {
         let mut net = CardNet { cfg, reader, graph_sha256, vocabulary, params: vec![0f32; layout.len()], layout };
         for name in names {
             let k = Layout::index(name).expect("one of ALL_ARRAYS");
+            if net.layout.range(k).is_empty() && k>=EFX { continue; }
             let a = header
                 .get("arrays")
                 .and_then(|a| a.get(*name))
@@ -1360,9 +1410,8 @@ impl<T: Real> Cards<T> {
                 mark(pd.card, Some(P_PEND));
                 mark(pd.subject, Some(P_SUBJ));
             }
-            for pk in &obs.picked {
-                mark(pk.card, Some(P_PICK));
-            }
+            for pk in &obs.picked { mark(pk.card, Some(P_PICK)); }
+            if cfg.effect_vocab>0 { for e in obs.effects.as_deref().unwrap() { for b in &e.bindings { mark(b.card,None); } } }
             for m in moves.iter() {
                 for (s, &c) in m.cards.iter().enumerate() {
                     mark(c, Some(P_SLOT + s));
@@ -1566,6 +1615,8 @@ impl<T: Real> Prep<T> {
 /// Work space for one decision.
 struct Work<T> {
     /// Each entity's encoding, [entities][d_ent], and its gradient.
+    hf: Vec<T>,
+    hfg: Vec<T>,
     he: Vec<T>,
     dhe: Vec<T>,
     /// The entity holding each side's max, [2][d_ent] (`NONE` for a side with none).
@@ -1599,10 +1650,69 @@ struct Work<T> {
 
 impl<T: Real> Work<T> {
     fn new() -> Work<T> {
-        Work { he: Vec::new(), dhe: Vec::new(), arg: Vec::new(), hk: Vec::new(), hq: Vec::new(), hp: Vec::new(), x: Vec::new(), h1: Vec::new(),
+        Work { hf:Vec::new(),hfg:Vec::new(),he: Vec::new(), dhe: Vec::new(), arg: Vec::new(), hk: Vec::new(), hq: Vec::new(), hp: Vec::new(), x: Vec::new(), h1: Vec::new(),
                nz1: Vec::new(), h2: Vec::new(), nz2: Vec::new(), u: Vec::new(), pre: Vec::new(), logit: Vec::new(), prob: Vec::new(),
                pi: Vec::new(), dpre: Vec::new(), du: Vec::new(), dh2: Vec::new(), da2: Vec::new(), da1: Vec::new(), dx: Vec::new(),
                d: Vec::new() }
+    }
+}
+
+// Each effect is composed independently before any sum, preserving number/condition association.
+fn effect_forward<'a,T:Real+'a>(net:&CardNet<T>,obs:&Obs,card:impl Fn(CardIx)->&'a [T],hf:&mut Vec<T>,global:&mut Vec<T>) {
+    use super::effects::WIDTH;
+    hf.clear();global.clear();
+    if net.cfg.effect_vocab==0 { return; }
+    let effects=obs.effects.as_deref().expect("complete effect observations required");
+    let dc=net.cfg.d_card;
+    let ef=net.array("efx");let fc=net.array("wfxc");
+    global.resize(WIDTH,T::ZERO);
+    for e in effects {
+        let mut h=net.array("bfx").to_vec();
+        for (i,x) in super::effects::features(e).expect("frozen effect vocabulary") {
+            axpy(&mut h,T::of_f32(x),&ef[i*WIDTH..(i+1)*WIDTH]);
+        }
+        for b in &e.bindings { if b.card!=NO_CARD {
+            let r=super::effects::role(&b.role).expect("known effect binding role");
+            add_rows(&mut h,card(b.card),&fc[r*dc*WIDTH..(r+1)*dc*WIDTH],WIDTH);
+        } }
+        relu_in_place(&mut h);add(global,&h);hf.extend(h);
+    }
+}
+fn effect_entity<T:Real>(net:&CardNet<T>,obs:&Obs,hf:&[T],entity:usize,h:&mut [T]) {
+    use super::effects::WIDTH;
+    let de=net.cfg.d_ent;let fe=net.array("wfxe");
+    for (i,e) in obs.effects.as_deref().unwrap().iter().enumerate() {
+        for b in &e.bindings { if b.entity!=NO_ENTITY && b.entity as usize==entity {
+            let r=super::effects::role(&b.role).unwrap();
+            add_rows(h,&hf[i*WIDTH..(i+1)*WIDTH],&fe[r*WIDTH*de..(r+1)*WIDTH*de],de);
+        } }
+    }
+}
+fn effect_backward<T:Real>(net:&CardNet<T>,prep:&Prep<T>,cards:&Cards<T>,obs:&Obs,w:&Work<T>,g:&mut [T],cg:&mut CardGrads<T>) {
+    use super::effects::{WIDTH,ROLES};
+    let (de,dc,h1)=(net.cfg.d_ent,net.cfg.d_card,net.cfg.h1);
+    let o=&net.layout.off;
+    grad_rows(&mut g[net.layout.range(WFXG)],&w.hfg,&w.da1,h1);
+    let mut dg=vec![T::ZERO;WIDTH];
+    back_rows(&mut dg,&w.da1,&prep.t[WFXG],WIDTH,0);
+    for (i,e) in obs.effects.as_deref().unwrap().iter().enumerate() {
+        let h=&w.hf[i*WIDTH..(i+1)*WIDTH];let mut d=dg.clone();
+        for b in &e.bindings { if b.entity!=NO_ENTITY {
+            let en=b.entity as usize;let r=super::effects::role(&b.role).unwrap();
+            let dh:Vec<T>=(0..de).map(|j|if w.he[en*de+j]>T::ZERO {w.dhe[en*de+j]}else{T::ZERO}).collect();
+            grad_rows(&mut g[o[WFXE]+r*WIDTH*de..o[WFXE]+(r+1)*WIDTH*de],h,&dh,de);
+            back_rows(&mut d,&dh,&prep.t[WFXE],ROLES.len()*WIDTH,r*WIDTH);
+        } }
+        for (x,&a) in d.iter_mut().zip(h) { if a<=T::ZERO {*x=T::ZERO;} }
+        add(&mut g[net.layout.range(BFX)],&d);
+        for (row,x) in super::effects::features(e).unwrap() {
+            axpy(&mut g[o[EFX]+row*WIDTH..o[EFX]+(row+1)*WIDTH],T::of_f32(x),&d);
+        }
+        for b in &e.bindings {if b.card!=NO_CARD {
+            let r=super::effects::role(&b.role).unwrap();
+            grad_rows(&mut g[o[WFXC]+r*dc*WIDTH..o[WFXC]+(r+1)*dc*WIDTH],cards.c(b.card),&d,WIDTH);
+            back_rows(cg.dc_mut(cards.l(b.card)),&d,&prep.t[WFXC],ROLES.len()*dc,r*dc);
+        }}
     }
 }
 
@@ -1615,6 +1725,7 @@ fn forward_one<T: Real>(net: &CardNet<T>, cards: &Cards<T>, obs: &Obs, moves: &[
     let (ep, kp, qp, pp, xp, mp) = (cfg.ent_parts(), cfg.known_parts(), cfg.pend_parts(), cfg.pick_parts(), cfg.x_parts(), cfg.move_parts());
     let (pr, ly) = (&net.params, &net.layout);
     let ents = &obs.entities;
+    effect_forward(net,obs,|card|cards.c(card),&mut w.hf,&mut w.hfg);
     // the entities
     let we = &pr[ly.range(WE)];
     w.he.clear();
@@ -1637,6 +1748,9 @@ fn forward_one<T: Real>(net: &CardNet<T>, cards: &Cards<T>, obs: &Obs, moves: &[
             if loc.card != NO_CARD {
                 add(h, cards.tab(P_LOC, loc.card));
             }
+        }
+        if cfg.effect_vocab>0 {
+            effect_entity(net,obs,&w.hf,e,h);
         }
         relu_in_place(h);
     }
@@ -1750,6 +1864,7 @@ fn forward_one<T: Real>(net: &CardNet<T>, cards: &Cards<T>, obs: &Obs, moves: &[
     w.h1.clear();
     w.h1.extend_from_slice(&pr[ly.range(B1)]);
     add_rows(&mut w.h1, &w.x, w1, h1n);
+    if cfg.effect_vocab>0 { add_rows(&mut w.h1,&w.hfg,&pr[ly.range(WFXG)],h1n); }
     w.nz1.clear();
     for j in 0..h1n {
         let h = w.h1[j].relu();
@@ -2073,6 +2188,7 @@ fn backward_one<T: Real>(net: &CardNet<T>, prep: &Prep<T>, cards: &Cards<T>, obs
             add(cg.dtab_mut(P_SUBJ, cards.l(pd.subject)), d);
         }
     }
+    if cfg.effect_vocab>0 { effect_backward(net,prep,cards,obs,w,g,cg); }
     // the entities, with every gradient their encodings received (pools, picks, pending abilities, moves)
     for (e, ent) in ents.iter().enumerate() {
         let h = &w.he[e * de..(e + 1) * de];
@@ -2544,6 +2660,7 @@ struct EvalRows {
 /// value: a card counts once per copy; an entity encoding read by a pending ability or a pick enters as its nonzero
 /// values; U_m's actor and target parts are applied once per entity the moves name (`act`, `tgt`).
 pub struct CardNetEval {
+    effect_net: Option<CardNet<f32>>,
     cfg: CardNetConfig,
     n_cards: usize,
     /// Every card's embedding, [cards][d_card].
@@ -2583,6 +2700,8 @@ pub struct CardNetEval {
 #[derive(Default)]
 pub struct EvalScratch {
     nz: Entries,
+    hf: Vec<f32>,
+    hfg: Vec<f32>,
     /// Each entity's encoding, [entities][d_ent].
     he: Vec<f32>,
     h: Vec<f32>,
@@ -2981,6 +3100,7 @@ impl CardNetEval {
         let w2 = &pr[ly.range(W2)];
         let uh = &pr[ly.range(UH)];
         Ok(CardNetEval {
+            effect_net: if cfg.effect_vocab>0 {Some(net.clone())}else{None},
             n_cards: n,
             ab0,
             rows,
@@ -3047,6 +3167,10 @@ impl CardNetEval {
     /// `evaluate` with the caller's work space, the logits into `logits`.
     pub fn evaluate_with(&self, obs: &Obs, moves: &[MoveObs], s: &mut EvalScratch, logits: &mut Vec<f32>) -> f32 {
         check_obs(&self.cfg, obs, moves);
+        if let Some(net)=&self.effect_net {
+            let dc=self.cfg.d_card;
+            effect_forward(net,obs,|c|&self.emb[c as usize*dc..(c as usize+1)*dc],&mut s.hf,&mut s.hfg);
+        }
         self.encode_entities(obs, s);
         self.encode_known(obs, s);
         self.encode_pending(obs, s);
@@ -3105,6 +3229,7 @@ impl CardNetEval {
                 }
             }
             self.ent.affine(&self.be, s.nz.get(), &mut s.h);
+            if let Some(net)=&self.effect_net { effect_entity(net,obs,&s.hf,e,&mut s.h); }
             relu_in_place(&mut s.h);
             s.he[e * de..(e + 1) * de].copy_from_slice(&s.h);
             let side = usize::from(!ent.mine);
@@ -3232,6 +3357,7 @@ impl CardNetEval {
         s.nz.push_nonzeros(r.x_pend, &s.pend);
         s.nz.push_nonzeros(r.x_picked, &s.pick);
         self.l1.affine(&self.b1, s.nz.get(), &mut s.h1);
+        if let Some(net)=&self.effect_net { add_rows(&mut s.h1,&s.hfg,net.array("wfxg"),self.cfg.h1); }
         relu_in_place(&mut s.h1);
         s.nz.clear();
         s.nz.push_nonzeros(0, &s.h1);

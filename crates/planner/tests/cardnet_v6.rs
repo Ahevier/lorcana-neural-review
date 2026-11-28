@@ -60,7 +60,7 @@ fn role(m:&MoveObs,e:usize,r:usize)->bool{m.nums[v6_numeric_nums()+e] as u8&(1<<
 }
 fn config(v6:bool)->CardNetConfig{let mut c=CardNetConfig::new(2,tokens().vocabulary.len(),false,991);c.d_tok=3;c.d_card=3;c.d_ent=2;c.d_known=2;c.d_pend=2;c.d_pick=2;c.h1=4;c.h2=3;c.p=3;if v6{c.move_nums=move_nums_v6()}c}
 fn entity(d:f32)->Entity{let mut e=Entity{card:0,mine:true,at:NO_ENTITY,under:vec![],dyn_:[0.0;ENTITY_DYN]};e.dyn_[0]=1.0;e.dyn_[6]=d;e}
-fn obs()->Obs{Obs{scalars:vec![0.2,0.1],entities:vec![entity(0.1),entity(0.5)],zones:std::array::from_fn(|_|vec![]),known:vec![],pending:vec![],resolving:None,picked:vec![]}}
+fn obs()->Obs{Obs{scalars:vec![0.2,0.1],entities:vec![entity(0.1),entity(0.5)],zones:std::array::from_fn(|_|vec![]),known:vec![],pending:vec![],resolving:None,picked:vec![], effects: None }}
 fn m()->MoveObs{MoveObs{kind:3,cards:[NO_CARD;MOVE_CARDS],actor:NO_ENTITY,target:NO_ENTITY,nums:vec![0.0;move_nums_v6()]}}
 fn small(v6:bool)->CardNet{let mut n=CardNet::init(config(v6),tokens()).unwrap();for name in n.arrays(){for x in n.array_mut(name){*x=0.03;}}n}
 #[test]fn role_links_not_numeric_entity_positions_and_inference_match_training(){

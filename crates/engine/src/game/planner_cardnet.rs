@@ -802,6 +802,19 @@ impl Game {
         (effects[e].nops > 0 && effects[e].ops + effects[e].nops == end).then_some(e as u16)
     }
 
+    /// Exact last-target identity for the public-effect interface, using the selection's entry
+    /// serial instead of attaching a departed target's context to a new card in its old slot.
+    pub(super) fn cardnet_effect_last_target(&self) -> Option<(u16, Option<u8>)> {
+        let slot=self.frame.last_target;
+        if slot==EMPTY || slot as usize>=MAX_SLOTS {return None;}
+        let seq=self.cardnet.picks[..self.cardnet.n_picks as usize].iter().rev()
+            .find(|r|!r.zone && r.slot==slot).map(|r|r.seq)
+            .or_else(||(slot==self.frame.source).then_some(self.frame.src_seq))?;
+        if self.occupied[slot as usize] && self.slots[slot as usize].seq==seq {
+            Some((self.slots[slot as usize].card,Some(slot)))
+        } else {self.departed_of(slot,seq).map(|(c,_)|(c,None))}
+    }
+
     /// What the ability the current decision resolves has picked so far, as `viewer` sees it: each permanent it has
     /// chosen (`Frame::chosen`, every pick of this ability, rule 6.1.6) or holds selected in a pick still being made
     /// (`Frame::sel`, less the ability's own card that a native ability starts from), and each card a zone instruction

@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5311,
-      "sha256": "dc113b070a86acfe346f764781e0331b47c193ca7eb40666a806e8f6b87c303a"
+      "bytes": 5839,
+      "sha256": "ef05c3617c72eccc235a2a2bbe91b67b1af1adff18445f71400eaf1bed8235ca"
     },
     {
       "path": "checkpoints/g8/encoder.bin",
@@ -72,6 +72,11 @@
       "sha256": "694cb2bec42b428d5d3ef2d585cff0ed4a6e178e60426ccd3dde0c7c7d9875c8"
     },
     {
+      "path": "crates/engine/PUBLIC_EFFECTS.md",
+      "bytes": 4071,
+      "sha256": "2d7366a46161f1b64859dda81e23905f643c4d0f3869dc183430c0aa2b28f2ae"
+    },
+    {
       "path": "crates/engine/src/bin/lockstep.rs",
       "bytes": 59921,
       "sha256": "e78a1ee4220aef3a1660f53a94875b4fc7e814a7c7940d9e5faa0074019f3949"
@@ -88,18 +93,23 @@
     },
     {
       "path": "crates/engine/src/effect.rs",
-      "bytes": 8944,
-      "sha256": "31db70eb96ecb6cc47433e65bffddc22abc9c3abd30dc6a9010e5a66708f6dfc"
+      "bytes": 9214,
+      "sha256": "fa2a655e0ad53de529341ef854d17e0e8f56b26a0ad161cf07d9c58aa2b2dd87"
     },
     {
       "path": "crates/engine/src/game/planner_cardnet.rs",
-      "bytes": 51191,
-      "sha256": "127ee96f36bac6a0c6ae73c371a6b2726bf4df8c6b062123992ac479bb4d40a5"
+      "bytes": 52009,
+      "sha256": "2b9e7ff55af530be63697dbbeb4c07236f897613915f22daa07d0857ace8de1d"
     },
     {
       "path": "crates/engine/src/game/planner_choice.rs",
       "bytes": 43957,
       "sha256": "2d1123d49c0e0f53b95ca90cf5a98983c8595b9bae0490ea8037f7a42e25ea3f"
+    },
+    {
+      "path": "crates/engine/src/game/planner_effects.rs",
+      "bytes": 33396,
+      "sha256": "1e063be739c2bc7d45f48f2a95848f2231d0f03ace836a581fe89ec516e9f9fc"
     },
     {
       "path": "crates/engine/src/game/planner_encode.rs",
@@ -133,8 +143,8 @@
     },
     {
       "path": "crates/engine/src/game.rs",
-      "bytes": 399830,
-      "sha256": "e94dde6a6355a7327d8eb90758d588198e900c4299082fb881bb194e6cb250b0"
+      "bytes": 399948,
+      "sha256": "98600697ef418e299e79b51cc67fb55ce8fa3297aed342fb9952716ab6f50546"
     },
     {
       "path": "crates/engine/src/knowledge.rs",
@@ -143,8 +153,8 @@
     },
     {
       "path": "crates/engine/src/lab.rs",
-      "bytes": 139716,
-      "sha256": "64d9c3507bee5e86a4954615fc5e8b555f7f4a4379dbe2c9aa3bd6240569264b"
+      "bytes": 140807,
+      "sha256": "b5b408046bfc921491e2d868acd063a250b6cbc0f6eb1483f54ecdeeb520ebd7"
     },
     {
       "path": "crates/engine/src/lab_exec.rs",
@@ -163,8 +173,8 @@
     },
     {
       "path": "crates/engine/src/lib.rs",
-      "bytes": 2192,
-      "sha256": "6f5ac8aac1e7ecf948f36f644b252bd67b4636b57a69bcc6f538f567dc1807fa"
+      "bytes": 2262,
+      "sha256": "3df03074fda2ce1b2f19ebffcef64a53dd535cde653a5cc8d77834fecac084bd"
     },
     {
       "path": "crates/engine/src/rng.rs",
@@ -838,8 +848,8 @@
     },
     {
       "path": "crates/planner/src/bin/az_selfplay.rs",
-      "bytes": 55516,
-      "sha256": "a7589d2c6c7d88d74eac94d15e9e53482cf998e02f05a4f407036a14c1b59293"
+      "bytes": 55734,
+      "sha256": "4630e230c18e2160cc9c797d7d52b9caf92dbe29c10ce7d70c40d8ddaa204466"
     },
     {
       "path": "crates/planner/src/bin/az_train.rs",
@@ -853,8 +863,8 @@
     },
     {
       "path": "crates/planner/src/bin/cardnet_actor_repair.rs",
-      "bytes": 16188,
-      "sha256": "d9b9c0fd5cfcb39f18403286986db960e9721ae81020e62ad3a6ce562b4bb4fc"
+      "bytes": 16316,
+      "sha256": "c094c4579582e1bd17eeef9e511bd7fc90e1f415079a9e4d0046ac9589967ea7"
     },
     {
       "path": "crates/planner/src/bin/cardnet_counts.rs",
@@ -863,8 +873,8 @@
     },
     {
       "path": "crates/planner/src/bin/cardnet_loop.rs",
-      "bytes": 37917,
-      "sha256": "4dd4d478fee743bc04ab7c0ce8b2d466e1c859302e8c40e2f6f24fe048344f15"
+      "bytes": 38055,
+      "sha256": "a1716d8006aae4c273bfa431a17ad7ebd2ef2bdc650a3966ded1846be33d7f50"
     },
     {
       "path": "crates/planner/src/bin/cardnet_migrate_v6.rs",
@@ -873,8 +883,8 @@
     },
     {
       "path": "crates/planner/src/bin/cardnet_policy_repair.rs",
-      "bytes": 12982,
-      "sha256": "a6d708e8517ce3385cade90aaf0b29ca9e2c0eed76e62dbb723849f531587d59"
+      "bytes": 13110,
+      "sha256": "60fa33628334a93396215922d532bd1a997682f0f653451f037790bd3c1e23ab"
     },
     {
       "path": "crates/planner/src/bin/cardnet_policy_targets.rs",
@@ -888,8 +898,8 @@
     },
     {
       "path": "crates/planner/src/bin/cardnet_reencode.rs",
-      "bytes": 22450,
-      "sha256": "d295574768b9e8dcb5dd0f9ae2beab053fcec89d542a0cf3bafbe562eca4d871"
+      "bytes": 27457,
+      "sha256": "bea2f9a14e467f19cb41f125ba3af7ce3a0ff28347739da657276ad2a0109889"
     },
     {
       "path": "crates/planner/src/bin/cardnet_tie_probe.rs",
@@ -898,8 +908,8 @@
     },
     {
       "path": "crates/planner/src/bin/cardnet_train.rs",
-      "bytes": 16243,
-      "sha256": "436e24b34be17680677dfe6440db69e1731124473e16f3e481878e267010cc19"
+      "bytes": 16480,
+      "sha256": "baad3c3ad09c3559eadda818435ea3679a5a4e9555a4ce43f8628bc2e14ed28e"
     },
     {
       "path": "crates/planner/src/bin/chain_correction_fit.rs",
@@ -918,8 +928,8 @@
     },
     {
       "path": "crates/planner/src/bin/chain_full_policy_fit.rs",
-      "bytes": 45721,
-      "sha256": "4761529bdf7445c7c73ae15fd7bb3fd40bf90e1b73a490a1fd3e47de99297c8d"
+      "bytes": 45849,
+      "sha256": "7831d7173b74141b0a6b5bc7bf99e02e4715eab4e94eb71b4db0245d98bc6440"
     },
     {
       "path": "crates/planner/src/bin/chain_onpolicy_fit.rs",
@@ -928,8 +938,8 @@
     },
     {
       "path": "crates/planner/src/bin/chain_onpolicy_fit_v3.rs",
-      "bytes": 46412,
-      "sha256": "499e2d0cb0184891ee066c572b16cb356671da4525c947228a5547a9d24ad8ba"
+      "bytes": 46540,
+      "sha256": "83415805ffe6b6118a580c4dda439e4c27656f00bccb4885412159a0c1824230"
     },
     {
       "path": "crates/planner/src/bin/chain_repair_data.rs",
@@ -1037,19 +1047,24 @@
       "sha256": "9572d24d081c33ee891a81f8727f69ea596b93dcf7fa286962731351e98760ae"
     },
     {
+      "path": "crates/planner/src/cardnet/effects.rs",
+      "bytes": 3182,
+      "sha256": "e589c9cced1031da170c4575aaf6964e5398f4330b9193421dd74dc679750b2a"
+    },
+    {
       "path": "crates/planner/src/cardnet/mod.rs",
-      "bytes": 12060,
-      "sha256": "2ae0bf88dfc61c490a688f94ef1b1e6e4126cd339afd3a2bf65112a214dfeafa"
+      "bytes": 12215,
+      "sha256": "eb1374a4279c9c69d86507a8251e01a1f9ce20aab31b56960037fe5422df9fc9"
     },
     {
       "path": "crates/planner/src/cardnet/model.rs",
-      "bytes": 148798,
-      "sha256": "55f8ccb142dd4bcdf43d8474d4dbfc533391286a5d3213a73e199580f32807a0"
+      "bytes": 156394,
+      "sha256": "0b79a291c8b484f08abcf06782fa492b23399e205835a924b93fd72062760010"
     },
     {
       "path": "crates/planner/src/cardnet/obs.rs",
-      "bytes": 37838,
-      "sha256": "fcd438b2f78d6158c0d3ec354a8ff6bfaa17a3b90f9d2308058471037eb65903"
+      "bytes": 38590,
+      "sha256": "c77e9e40870938cadec7e86b1397cafe97ca5d72372690047877c59b3e19e1ab"
     },
     {
       "path": "crates/planner/src/cardnet/parts.rs",
@@ -1058,8 +1073,8 @@
     },
     {
       "path": "crates/planner/src/cardnet/record.rs",
-      "bytes": 22474,
-      "sha256": "84cffae3d142ae27f2223a7ed1f8567ca2529bba4f25336db49c3aa55bdad22e"
+      "bytes": 23885,
+      "sha256": "7271d317d1158b09ff5bf93eaa27295944b28ddd73d1166cdb59148e5f89f59e"
     },
     {
       "path": "crates/planner/src/cardnet/tokens.rs",
@@ -1068,13 +1083,13 @@
     },
     {
       "path": "crates/planner/src/cardnet_pilot.rs",
-      "bytes": 15655,
-      "sha256": "db0860cb4e8354c842a14b62393dcb16f8adabbe0bcd53235743daf003900598"
+      "bytes": 15913,
+      "sha256": "9ea7d911f8ef5382a4885d2ec4a84c9dfae7805069b197ced612e1b9b0c107a9"
     },
     {
       "path": "crates/planner/src/cardnet_train.rs",
-      "bytes": 39289,
-      "sha256": "8040bde70fd7740d96b119733715cac00aa4d57f86f55bc51b635fc65e437025"
+      "bytes": 40198,
+      "sha256": "e6a45ce4a361545c40abc89a5700ead73f51a40a25f987cea73e608f24d08122"
     },
     {
       "path": "crates/planner/src/chooser.rs",
@@ -1243,8 +1258,8 @@
     },
     {
       "path": "crates/planner/tests/cardnet_model.rs",
-      "bytes": 72082,
-      "sha256": "7381be3f52f97141043568f7b341ccd2da0ff9cb248fdf3009b5d48c2cbb1a1b"
+      "bytes": 72165,
+      "sha256": "7cffa4bd426ba6da0271faad7f7b80934b0e4261f4d30e22b0afbf12310c2a0e"
     },
     {
       "path": "crates/planner/tests/cardnet_obs.rs",
@@ -1253,8 +1268,8 @@
     },
     {
       "path": "crates/planner/tests/cardnet_parts.rs",
-      "bytes": 38314,
-      "sha256": "d0963b555a2a1dacccfdbb6d9f52d6619068057047f809c5fe023abadabfc0aa"
+      "bytes": 38429,
+      "sha256": "21371dc1ead10577030def7e9d98270ef4b36b54916ce68f84630b9cc55a56dc"
     },
     {
       "path": "crates/planner/tests/cardnet_pilot.rs",
@@ -1262,9 +1277,14 @@
       "sha256": "1899f3577b6d8927591c4f295bedabc71555ef03b0e649c6cec31049e02714d0"
     },
     {
+      "path": "crates/planner/tests/cardnet_public_effects.rs",
+      "bytes": 10320,
+      "sha256": "7e1b41905523a37bcdd7b71c755e6ab2e732f260ee4d1f7cfbb97cbcdf3c8e8b"
+    },
+    {
       "path": "crates/planner/tests/cardnet_v6.rs",
-      "bytes": 10123,
-      "sha256": "6952bae5d3ca83483202e124709b9cc87c9e604f1059ea8048d30d4fce87b311"
+      "bytes": 10139,
+      "sha256": "1a11500c85950dc78cecf883000687d2eaab769f46b128e5c1abb5def13c5b84"
     },
     {
       "path": "crates/planner/tests/combos.rs",
@@ -1273,8 +1293,8 @@
     },
     {
       "path": "crates/planner/tests/curriculum.rs",
-      "bytes": 28301,
-      "sha256": "f2011521cfc0645d7240c0d7d2642dfa6e0c3287876ce73649c5ef384276fd11"
+      "bytes": 28355,
+      "sha256": "6cc145141c31a208d3ba5d1005a8f544694e18e4eb43ed0cb76d1a0616845648"
     },
     {
       "path": "crates/planner/tests/data/az_train/README.md",
@@ -1583,13 +1603,13 @@
     },
     {
       "path": "crates/planner/tests/teacher.rs",
-      "bytes": 54785,
-      "sha256": "f954886f6542a7a1010c670edb4e902a6e6682c4af69a9f15525a825326dfaeb"
+      "bytes": 54812,
+      "sha256": "a16ade16e8449b88009b6906c47fce1153a9d07b76f35b410a6a7e72281379df"
     },
     {
       "path": "crates/planner/tests/transfer.rs",
-      "bytes": 38050,
-      "sha256": "ac0cb26e983a693f3404cc74b2a5b9cf1047f933c90ae0d50cbd571340555bc7"
+      "bytes": 38066,
+      "sha256": "c9e9196b384d227fee004066eaaf51fb6d20d547d8f456a2179114efe8920094"
     },
     {
       "path": "crates/planner/tests/winning_turn_bench.rs",
@@ -1680,6 +1700,11 @@
       "path": "docs/ONPOLICY_REPAIR.md",
       "bytes": 5640,
       "sha256": "d5507b87add20fc447aab371d02aa6f68b0a04077f5ede36ca8ef385d377ee85"
+    },
+    {
+      "path": "docs/PUBLIC_EFFECTS_INTERFACE.md",
+      "bytes": 4403,
+      "sha256": "c5d54bcabb0d28dd0ec274105abac28c1ed47ec6facfbc8c34982a4a32e2906e"
     },
     {
       "path": "docs/RULES-CHECK-2026-11-17.md",
@@ -3770,6 +3795,11 @@
       "path": "review/README.md",
       "bytes": 1063,
       "sha256": "308ae7e1d5ce81483babf1abe1cc1ef59c56276137e393afafe0f8dda91c3390"
+    },
+    {
+      "path": "review/WIP_SNAPSHOT.json",
+      "bytes": 11618,
+      "sha256": "0888d61d8fa14cd715038993af4c59bf41ca8d77ecafd358de7202d2f8d9c112"
     },
     {
       "path": "review/archive/README-b21bc07.md",
@@ -9287,6 +9317,31 @@
       "sha256": "6edf1161bad10f2d62006f4de82ae2cbbe6b1f83c96b6f143dda88aeff4f1653"
     },
     {
+      "path": "review/experiments/argon-public-effects-20261128/README.md",
+      "bytes": 2991,
+      "sha256": "b624302ede6c81b07e0aace30a0379886301f46bd1035023f5710c63a0172807"
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/jobs/resource_budget.py",
+      "bytes": 8999,
+      "sha256": "17cc8f05a22c2b600a193a00c546b46a1d988f4f221a9421a11d572105283f48"
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/jobs/run_correctness.py",
+      "bytes": 4211,
+      "sha256": "adb4362ab21683a4120223119a8e1a4004a71d8788e7de65b0e8254e58c1aa57"
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/tool/Cargo.toml",
+      "bytes": 320,
+      "sha256": "1f7b333e3e812b51fb537fb74dad275247194d05a6b6d4b7ffc9e148761beff5"
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/tool/src/main.rs",
+      "bytes": 12301,
+      "sha256": "6f81091ea9ad07bf4a97ddfb7997051ef8579ea5ddc7b218aa118b62ad9c9898"
+    },
+    {
       "path": "review/experiments/argon-repair-20261128/PLAN.md",
       "bytes": 7711,
       "sha256": "01b7b1fdd3348a9976976c48f2cc743f1edc4c4b812fac89b95263588c7fa94a"
@@ -11358,8 +11413,8 @@
     },
     {
       "path": "review/source-provenance.json",
-      "bytes": 525514,
-      "sha256": "1a1e166152989f8b4f2f82e32e7041474c0482dee9a9cf61a80474803eabf7bf"
+      "bytes": 531842,
+      "sha256": "2759eebcac2661c4f0c90aba4115e7ff6e28ab79d6f6ad25202f4a4cf77b10ee"
     },
     {
       "path": "rust-toolchain.toml",

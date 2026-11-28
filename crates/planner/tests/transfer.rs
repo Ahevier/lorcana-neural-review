@@ -354,7 +354,7 @@ fn rec(entities: Vec<Entity>, discard: Vec<CardIx>, moves: Vec<MoveObs>, visits:
     zones[Z_DISCARD_ME] = discard;
     let legal = moves.len() as u16;
     ObsRecord { game: 1, ply: 3, mover: 0, legal, root_value: 0.0, z: 0.0, played, origin,
-                obs: Obs { scalars: vec![0.0; N_SCALARS], entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] }, moves, visits }
+                obs: Obs { scalars: vec![0.0; N_SCALARS], entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] , effects: None }, moves, visits }
 }
 
 #[test]

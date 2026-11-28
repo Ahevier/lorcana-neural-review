@@ -1,0 +1,224 @@
+{
+  "format": "lorcana-public-effects-wip-publication/1",
+  "captured_utc": "2026-11-28T19:06:07.942433+00:00",
+  "status": "UNVERIFIED_WORK_IN_PROGRESS",
+  "committed_rust_base": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+  "validated_build": false,
+  "stronger_than_g8": false,
+  "model_promotion": false,
+  "deck_mutations": false,
+  "training_interrupted": false,
+  "capture_method": "Per-file stable byte capture of active uncommitted source; no active source/index or process was changed. This may capture incomplete integration.",
+  "files": [
+    {
+      "path": "crates/engine/PUBLIC_EFFECTS.md",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/PUBLIC_EFFECTS.md",
+      "sha256": "2d7366a46161f1b64859dda81e23905f643c4d0f3869dc183430c0aa2b28f2ae",
+      "bytes": 4071
+    },
+    {
+      "path": "crates/engine/src/effect.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/effect.rs",
+      "sha256": "fa2a655e0ad53de529341ef854d17e0e8f56b26a0ad161cf07d9c58aa2b2dd87",
+      "bytes": 9214
+    },
+    {
+      "path": "crates/engine/src/game.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/game.rs",
+      "sha256": "98600697ef418e299e79b51cc67fb55ce8fa3297aed342fb9952716ab6f50546",
+      "bytes": 399948
+    },
+    {
+      "path": "crates/engine/src/game/planner_cardnet.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/game/planner_cardnet.rs",
+      "sha256": "2b9e7ff55af530be63697dbbeb4c07236f897613915f22daa07d0857ace8de1d",
+      "bytes": 52009
+    },
+    {
+      "path": "crates/engine/src/game/planner_effects.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/game/planner_effects.rs",
+      "sha256": "1e063be739c2bc7d45f48f2a95848f2231d0f03ace836a581fe89ec516e9f9fc",
+      "bytes": 33396
+    },
+    {
+      "path": "crates/engine/src/lab.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/lab.rs",
+      "sha256": "b5b408046bfc921491e2d868acd063a250b6cbc0f6eb1483f54ecdeeb520ebd7",
+      "bytes": 140807
+    },
+    {
+      "path": "crates/engine/src/lib.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/engine/src/lib.rs",
+      "sha256": "3df03074fda2ce1b2f19ebffcef64a53dd535cde653a5cc8d77834fecac084bd",
+      "bytes": 2262
+    },
+    {
+      "path": "crates/planner/src/bin/az_selfplay.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/az_selfplay.rs",
+      "sha256": "4630e230c18e2160cc9c797d7d52b9caf92dbe29c10ce7d70c40d8ddaa204466",
+      "bytes": 55734
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_actor_repair.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/cardnet_actor_repair.rs",
+      "sha256": "c094c4579582e1bd17eeef9e511bd7fc90e1f415079a9e4d0046ac9589967ea7",
+      "bytes": 16316
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_loop.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/cardnet_loop.rs",
+      "sha256": "a1716d8006aae4c273bfa431a17ad7ebd2ef2bdc650a3966ded1846be33d7f50",
+      "bytes": 38055
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_policy_repair.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/cardnet_policy_repair.rs",
+      "sha256": "60fa33628334a93396215922d532bd1a997682f0f653451f037790bd3c1e23ab",
+      "bytes": 13110
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_reencode.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/cardnet_reencode.rs",
+      "sha256": "bea2f9a14e467f19cb41f125ba3af7ce3a0ff28347739da657276ad2a0109889",
+      "bytes": 27457
+    },
+    {
+      "path": "crates/planner/src/bin/cardnet_train.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/cardnet_train.rs",
+      "sha256": "baad3c3ad09c3559eadda818435ea3679a5a4e9555a4ce43f8628bc2e14ed28e",
+      "bytes": 16480
+    },
+    {
+      "path": "crates/planner/src/bin/chain_full_policy_fit.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/chain_full_policy_fit.rs",
+      "sha256": "7831d7173b74141b0a6b5bc7bf99e02e4715eab4e94eb71b4db0245d98bc6440",
+      "bytes": 45849
+    },
+    {
+      "path": "crates/planner/src/bin/chain_onpolicy_fit_v3.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/bin/chain_onpolicy_fit_v3.rs",
+      "sha256": "83415805ffe6b6118a580c4dda439e4c27656f00bccb4885412159a0c1824230",
+      "bytes": 46540
+    },
+    {
+      "path": "crates/planner/src/cardnet/effects.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet/effects.rs",
+      "sha256": "e589c9cced1031da170c4575aaf6964e5398f4330b9193421dd74dc679750b2a",
+      "bytes": 3182
+    },
+    {
+      "path": "crates/planner/src/cardnet/mod.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet/mod.rs",
+      "sha256": "eb1374a4279c9c69d86507a8251e01a1f9ce20aab31b56960037fe5422df9fc9",
+      "bytes": 12215
+    },
+    {
+      "path": "crates/planner/src/cardnet/model.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet/model.rs",
+      "sha256": "0b79a291c8b484f08abcf06782fa492b23399e205835a924b93fd72062760010",
+      "bytes": 156394
+    },
+    {
+      "path": "crates/planner/src/cardnet/obs.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet/obs.rs",
+      "sha256": "c77e9e40870938cadec7e86b1397cafe97ca5d72372690047877c59b3e19e1ab",
+      "bytes": 38590
+    },
+    {
+      "path": "crates/planner/src/cardnet/record.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet/record.rs",
+      "sha256": "7271d317d1158b09ff5bf93eaa27295944b28ddd73d1166cdb59148e5f89f59e",
+      "bytes": 23885
+    },
+    {
+      "path": "crates/planner/src/cardnet_pilot.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet_pilot.rs",
+      "sha256": "9ea7d911f8ef5382a4885d2ec4a84c9dfae7805069b197ced612e1b9b0c107a9",
+      "bytes": 15913
+    },
+    {
+      "path": "crates/planner/src/cardnet_train.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/src/cardnet_train.rs",
+      "sha256": "e6a45ce4a361545c40abc89a5700ead73f51a40a25f987cea73e608f24d08122",
+      "bytes": 40198
+    },
+    {
+      "path": "crates/planner/tests/cardnet_model.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/cardnet_model.rs",
+      "sha256": "7cffa4bd426ba6da0271faad7f7b80934b0e4261f4d30e22b0afbf12310c2a0e",
+      "bytes": 72165
+    },
+    {
+      "path": "crates/planner/tests/cardnet_parts.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/cardnet_parts.rs",
+      "sha256": "21371dc1ead10577030def7e9d98270ef4b36b54916ce68f84630b9cc55a56dc",
+      "bytes": 38429
+    },
+    {
+      "path": "crates/planner/tests/cardnet_public_effects.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/cardnet_public_effects.rs",
+      "sha256": "7e1b41905523a37bcdd7b71c755e6ab2e732f260ee4d1f7cfbb97cbcdf3c8e8b",
+      "bytes": 10320
+    },
+    {
+      "path": "crates/planner/tests/cardnet_v6.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/cardnet_v6.rs",
+      "sha256": "1a11500c85950dc78cecf883000687d2eaab769f46b128e5c1abb5def13c5b84",
+      "bytes": 10139
+    },
+    {
+      "path": "crates/planner/tests/curriculum.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/curriculum.rs",
+      "sha256": "6cc145141c31a208d3ba5d1005a8f544694e18e4eb43ed0cb76d1a0616845648",
+      "bytes": 28355
+    },
+    {
+      "path": "crates/planner/tests/teacher.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/teacher.rs",
+      "sha256": "a16ade16e8449b88009b6906c47fce1153a9d07b76f35b410a6a7e72281379df",
+      "bytes": 54812
+    },
+    {
+      "path": "crates/planner/tests/transfer.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/crates/planner/tests/transfer.rs",
+      "sha256": "c9e9196b384d227fee004066eaaf51fb6d20d547d8f456a2179114efe8920094",
+      "bytes": 38066
+    },
+    {
+      "path": "docs/PUBLIC_EFFECTS_INTERFACE.md",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-public-effects-20261128/docs/PUBLIC_EFFECTS_INTERFACE.md",
+      "sha256": "c5d54bcabb0d28dd0ec274105abac28c1ed47ec6facfbc8c34982a4a32e2906e",
+      "bytes": 4403
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/README.md",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-public-effects-20261128/README.md",
+      "sha256": "b624302ede6c81b07e0aace30a0379886301f46bd1035023f5710c63a0172807",
+      "bytes": 2991
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/jobs/resource_budget.py",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-public-effects-20261128/jobs/resource_budget.py",
+      "sha256": "17cc8f05a22c2b600a193a00c546b46a1d988f4f221a9421a11d572105283f48",
+      "bytes": 8999
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/jobs/run_correctness.py",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-public-effects-20261128/jobs/run_correctness.py",
+      "sha256": "adb4362ab21683a4120223119a8e1a4004a71d8788e7de65b0e8254e58c1aa57",
+      "bytes": 4211
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/tool/Cargo.toml",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-public-effects-20261128/tool/Cargo.toml",
+      "sha256": "1f7b333e3e812b51fb537fb74dad275247194d05a6b6d4b7ffc9e148761beff5",
+      "bytes": 320
+    },
+    {
+      "path": "review/experiments/argon-public-effects-20261128/tool/src/main.rs",
+      "source": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-public-effects-20261128/tool/src/main.rs",
+      "sha256": "6f81091ea9ad07bf4a97ddfb7997051ef8579ea5ddc7b218aa118b62ad9c9898",
+      "bytes": 12301
+    }
+  ]
+}

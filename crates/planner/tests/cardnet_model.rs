@@ -114,7 +114,7 @@ fn pick(order: u8, role: u8, card: CardIx, entity: u16) -> Pick {
 }
 
 fn obs(scalars: Vec<f32>, entities: Vec<Entity>, zones: [Vec<CardIx>; N_ZONES]) -> Obs {
-    Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] }
+    Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] , effects: None }
 }
 
 // ------------------------------------------------------------------ gradients
@@ -139,7 +139,7 @@ fn grad_table() -> CardTokens {
 
 fn grad_config(seed: u64) -> CardNetConfig {
     CardNetConfig { d_tok: 4, d_card: 5, d_ent: 6, d_known: 3, d_pend: 4, d_pick: 4, h1: 7, h2: 6, p: 5, n_scalars: 3, n_dyn: ENTITY_DYN,
-                    n_zones: N_ZONES, n_kinds: 4, move_nums: 3, vocab: 17, seed }
+                    n_zones: N_ZONES, n_kinds: 4, move_nums: 3, vocab: 17, seed , effect_vocab:0 }
 }
 
 /// Continuous random numbers, about half of them zero (so no two entities tie in a max).
@@ -307,7 +307,7 @@ fn gradients_match_finite_differences() {
     let checks = fd_check(&mut net, &tokens, &batch, qw, vw, &ARRAYS);
     print_checks("every array, the whole batch:", &checks);
     for c in &checks {
-        assert!(c.live > 0, "{}: no gradient above rounding, so the check tested nothing", c.name);
+        if c.values>0 { assert!(c.live > 0, "{}: no gradient above rounding, so the check tested nothing", c.name); }
     }
     let worst = checks.iter().fold((0f64, 0f64), |a, c| (a.0.max(c.max_abs), a.1.max(c.rel4)));
     println!("largest error over all blocks: {:.3e} absolute, {:.3e} relative (|grad| > 1e-4); finite differences of eps 1e-6 in \
@@ -748,7 +748,7 @@ fn realistic(r: &mut R, cfg: &CardNetConfig, tokens: &CardTokens, (mine_deck, th
                       nums: (0..cfg.move_nums).map(|_| if r.chance(0.15) { r.f() as f32 } else { 0.0 }).collect() }
         })
         .collect();
-    (Obs { scalars, entities, zones, known: known_cards, pending: pending_list, resolving, picked }, moves)
+    (Obs { scalars, entities, zones, known: known_cards, pending: pending_list, resolving, picked , effects: None }, moves)
 }
 
 /// A fresh default-size network with its zero arrays (output layers, biases) made nonzero, so values and logits are not
@@ -1051,7 +1051,7 @@ fn task_example(r: &mut R, t: &Task, cfg: &CardNetConfig) -> (Example, Case) {
     let visits = (0..moves.len()).map(|m| if m == target { 20.0 } else { 1.0 }).collect();
     let z = if label { 1.0 } else { -1.0 };
     let scalars = (0..cfg.n_scalars).map(|_| r.f() as f32).collect();
-    (Example { obs: Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] }, moves, visits, z,
+    (Example { obs: Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] , effects: None }, moves, visits, z,
                q: 0.8 * z }, case)
 }
 

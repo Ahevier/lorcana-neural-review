@@ -67,7 +67,7 @@
 //! copy (`Game::redeal_known_tracked`, carrying the mover's knowledge; `--redeal known` or `oracle` only) from the
 //! mover's side. `--encoder` is the observer's (the champion's numbers and the move codes' card rows). The pilot is
 //! loaded once and shared by the workers. Instead of dec/pos/mov, each worker writes:
-//! * `obs-NN.cnr`: crate::cardnet::record (`lorcana-cardnet-records/5`), one record per searched decision of a finished
+//! * `obs-NN.cnr`: crate::cardnet::record (`lorcana-cardnet-records/6`, complete public effects), one record per searched decision of a finished
 //!   game, in the game's order: the observation and the recorded moves as the network reads them (most visited first,
 //!   at most az::MAX_RECORDED_MOVES), the visits, the search's root value, the result `z` for the mover (filled at the
 //!   end), `played` (the index among the recorded moves of the move actually played, or NO_MOVE) and `origin` (1,
@@ -92,7 +92,7 @@ use lorcana_planner::az::{f16_bits, move_record, AzConfig, AzNet, AzPilot, Decis
                           MOVES_V3, MOVES_V4, MOVES_V5};
 use lorcana_planner::cardnet::obs::N_SCALARS;
 use lorcana_planner::cardnet::record as cnrecord;
-use lorcana_planner::cardnet::{move_nums, ENTITY_DYN, MOVE_CARDS, N_ZONES};
+use lorcana_planner::cardnet::{ENTITY_DYN, MOVE_CARDS, N_ZONES};
 use lorcana_planner::cardnet_pilot::{self, CardDecision, CardNetPilot};
 use lorcana_planner::encode::Encoder;
 use lorcana_planner::net::sha256_file;
@@ -660,7 +660,9 @@ fn card_run(o: &Opts, cp: &CardNetPilot, n: usize, workers: usize, links: &[comb
         "tokens": {"file": "crates/planner/data/card-tokens.json (built in)", "sha256": cardnet_pilot::tokens_sha256(),
                    "bytes": tokens.len(), "graph_sha256": cp.graph_sha256, "cards": cp.eval.n_cards(), "vocabulary": cp.cfg.vocab},
         "observer": {"scalars": N_SCALARS, "entity_numbers": ENTITY_DYN, "zones": N_ZONES, "move_cards": MOVE_CARDS,
-                     "move_numbers": move_nums(cp.preview), "move_kinds": cp.cfg.n_kinds},
+                     "move_numbers": cp.cfg.move_nums, "move_kinds": cp.cfg.n_kinds,
+                     "effect_contract": lorcana_planner::cardnet::effects::CONTRACT,
+                     "effect_vocabulary_sha256": lorcana_planner::cardnet::effects::vocabulary_sha256()},
         "encoder": {"file": o.encoder.display().to_string(), "sha256": sha256_file(&o.encoder).unwrap_or_default(),
                     "schema_id": enc.schema_id(), "dim": enc.dim(), "card_dim": enc.card_dim(), "card_rows": enc.card_rows()},
         "search": {"sims": o.cfg.sims, "fast_sims": o.fast_sims, "full_prob": o.full_prob, "cpuct": o.cfg.cpuct, "fpu": o.cfg.fpu, "dirichlet_alpha": o.cfg.dirichlet_alpha,
@@ -813,7 +815,7 @@ fn main() {
     if o.all_card_actions {
         run["records"]["all_card_actions"]=json!(true);
         run["records"]["action_limit"]=Value::Null;
-        run["records"]["obs"]=json!("obs-NN.cnr: unchanged CNR/5 variable-length moves, every legal CardNet action retained, visit-sorted with stable legal-index alignment; no64-action truncation");
+        run["records"]["obs"]=json!("obs-NN.cnr: CNR/6 public-effects extension and variable-length moves, every legal CardNet action retained, visit-sorted with stable legal-index alignment; no64-action truncation");
     }
     std::fs::write(o.out.join("run.json"), serde_json::to_string_pretty(&run).unwrap() + "\n").unwrap_or_else(|e| fail(&e.to_string()));
     drop(az);

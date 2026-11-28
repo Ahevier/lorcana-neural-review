@@ -26,13 +26,19 @@
 //! visits removed, `z` and `root_value` the teacher's value), 3 practice value-only (the teacher was unsure: the trainer
 //! uses its value alone). Nothing else changed, so every format 4 file reads as format 5 with origins 0 and 1; a byte
 //! above 3 is an error.
+//! Format 6 adds a PFX1 trailer: u32 JSON byte length followed by the exact typed public
+//! effects snapshot. Its numeric values stay f32 (not f16), every binding is retained,
+//! and no trailer explicitly reads as `effects: None`, never as a known empty list.
+//! New live producers require Some; effects-enabled training refuses None and requires
+//! replay reconstruction of older records.
 use std::io::{self, Read, Write};
 
 use super::{CardIx, Entity, KnownCard, MoveObs, Obs, Pending, Pick, ENTITY_DYN, MOVE_CARDS, N_ZONES};
 use crate::az::f16_bits;
 use crate::pycompat::f16_to_f32;
 
-pub const FORMAT: &str = "lorcana-cardnet-records/5";
+pub const FORMAT: &str = "lorcana-cardnet-records/6";
+pub const LEGACY_FORMAT: &str = "lorcana-cardnet-records/5";
 /// V6 uses this unchanged sparse wire format with an explicit exact move width.
 /// Tail participant masks are integral <=255 and survive f16 exactly. Model/run
 /// metadata stamps `cardnet::MOVE_CONTRACT_V6`; old-width records cannot train V6.
@@ -229,6 +235,11 @@ pub fn encode(r: &ObsRecord) -> Vec<u8> {
         put_u16(&mut b, m.nums.len() as u16);
         put_sparse(&mut b, &m.nums);
     }
+    if let Some(effects) = &r.obs.effects {
+        let payload=serde_json::to_vec(effects).expect("serialize public effects");
+        let n=u32::try_from(payload.len()).expect("public effects record exceeds u32");
+        b.extend_from_slice(b"PFX1"); b.extend_from_slice(&n.to_le_bytes()); b.extend_from_slice(&payload);
+    }
     b
 }
 
@@ -370,10 +381,16 @@ pub fn decode(payload: &[u8]) -> io::Result<ObsRecord> {
         c.sparse_into(&mut nums)?;
         moves.push(MoveObs { kind, cards, actor, target, nums });
     }
-    if c.i != payload.len() {
-        return Err(io::Error::new(io::ErrorKind::InvalidData, "cardnet record: trailing bytes"));
-    }
-    Ok(ObsRecord { game, ply, mover, legal, root_value, z, played, origin, obs: Obs { scalars, entities, zones, known, pending, resolving, picked }, moves, visits })
+    let effects = if c.i==payload.len() { None } else {
+        if payload.get(c.i..c.i+4)!=Some(&b"PFX1"[..]) { return Err(io::Error::new(io::ErrorKind::InvalidData,"unknown public effects record extension")); }
+        c.i+=4;
+        let len=c.u32()? as usize;
+        let end=c.i.checked_add(len).filter(|&x|x==payload.len()).ok_or_else(||io::Error::new(io::ErrorKind::InvalidData,"invalid effects extension length"))?;
+        let e:Vec<super::effects::Effect>=serde_json::from_slice(&payload[c.i..end]).map_err(|e|io::Error::new(io::ErrorKind::InvalidData,e))?;
+        super::effects::validate(&e,&entities,usize::from(super::NO_CARD)).map_err(|e|io::Error::new(io::ErrorKind::InvalidData,e))?;
+        c.i=end; Some(e)
+    };
+    Ok(ObsRecord { game, ply, mover, legal, root_value, z, played, origin, obs: Obs { scalars, entities, zones, known, pending, resolving, picked, effects }, moves, visits })
 }
 
 /// Reads the next record, `None` at the end of the stream.
@@ -446,7 +463,7 @@ mod tests {
             obs: Obs { scalars, entities, zones, known,
                        pending: vec![pend.clone(), Pending { ability: NO_ABILITY, keyword: 8, source: NO_ENTITY, ..pend.clone() }],
                        resolving: Some(pend),
-                       picked: vec![Pick { order: 0, role: 10, card: 13, entity: 1 }, Pick { order: 1, role: 8, card: 500, entity: NO_ENTITY }] },
+                       picked: vec![Pick { order: 0, role: 10, card: 13, entity: 1 }, Pick { order: 1, role: 8, card: 500, entity: NO_ENTITY }] , effects: None },
             visits: (0..9).map(|k| 64 - k as u16).collect(),
             moves,
         }

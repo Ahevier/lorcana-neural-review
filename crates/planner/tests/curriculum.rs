@@ -404,7 +404,7 @@ fn the_trainer_counts_practice_draws_per_file_and_per_kind() {
     let practice = Records::load(&[pdir.clone(), old.clone()], Some(&fit), 2).unwrap();
     assert_eq!(practice.files.len(), 3);
     assert_eq!((practice.file_of(0), practice.file_of(practice.len() - 1)), (0, 2));
-    let s = TrainSettings { passes: 1.0, batch: 16, threads: 2, seed: 7, held_out_every: 3, ..TrainSettings::default() };
+    let s = TrainSettings { allow_legacy_effects:true, passes: 1.0, batch: 16, threads: 2, seed: 7, held_out_every: 3, ..TrainSettings::default() };
     let mut net = net0.clone();
     let rec = cardnet_train::train_mixed(&mut net, &tokens, &data, Some(&Practice { data: &practice, share: 0.25 }), &s, &mut |_| {}).unwrap();
     let p = &rec["practice"];
@@ -477,7 +477,7 @@ fn an_older_practice_folder_still_loads_and_trains() {
     let data = Records::load(&[ddir], Some(&fit), 2).unwrap();
     let practice = Records::load(&[pdir], Some(&fit), 2).unwrap();
     assert_eq!(practice.len(), recs.len());
-    let s = TrainSettings { passes: 1.0, batch: 16, threads: 2, seed: 9, held_out_every: 3, ..TrainSettings::default() };
+    let s = TrainSettings { allow_legacy_effects:true, passes: 1.0, batch: 16, threads: 2, seed: 9, held_out_every: 3, ..TrainSettings::default() };
     let mut net = net0.clone();
     let rec = cardnet_train::train_mixed(&mut net, &tokens, &data, Some(&Practice { data: &practice, share: 0.25 }), &s, &mut |_| {}).unwrap();
     let p = &rec["practice"];

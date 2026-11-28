@@ -23,7 +23,7 @@ pub const INK_RUBY: u8 = 1 << 3;
 pub const INK_SAPPHIRE: u8 = 1 << 4;
 pub const INK_STEEL: u8 = 1 << 5;
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum CType {
     Character,
     Action,
@@ -31,7 +31,7 @@ pub enum CType {
     Location,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum ShiftKind {
     None,
     Name,
@@ -44,7 +44,7 @@ pub enum ShiftKind {
     Potato,
 }
 
-#[derive(Clone, Copy, Debug)]
+#[derive(serde::Serialize, Clone, Copy, Debug)]
 pub struct Keywords {
     pub flags: u16,
     pub challenger: i8,
@@ -81,7 +81,7 @@ impl Default for Keywords {
     }
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Trigger {
     Spell,
     Activated,
@@ -108,7 +108,7 @@ pub enum Trigger {
     OnAllyQuest,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cost {
     None,
     Exert,
@@ -118,28 +118,28 @@ pub enum Cost {
     BanishSelfInk(u8),
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Who {
     Controller,
     Opponent,
     Each,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Stat {
     Strength,
     Willpower,
     Lore,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Dur {
     ThisTurn,
     UntilYourNextStart,
     TheirNextTurn,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum Kind {
     Any,
     Character,
@@ -149,7 +149,7 @@ pub enum Kind {
     Location,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum KwGrant {
     Rush,
     Evasive,
@@ -164,7 +164,7 @@ pub enum KwGrant {
     Singer(i8),
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub struct Filt {
     pub types: u8,
     pub side: u8,
@@ -216,7 +216,7 @@ impl Filt {
     }
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Cond {
     OtherCharsAtLeast(u8),
     InkwellAtLeast(u8),
@@ -230,7 +230,7 @@ pub enum Cond {
     OpponentHasMoreCards,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum StaticFx {
     Voiceless,
     CantChallenge,
@@ -272,7 +272,7 @@ pub enum StaticFx {
 
 /// One step of a compiled ability. Every variant is `Copy` so the interpreter
 /// never allocates while a game is running.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(serde::Serialize, Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Instr {
     Draw(Who, u8),
     GainLore(Who, i8),
@@ -334,7 +334,7 @@ pub enum Instr {
     MarkCantChallenge,
 }
 
-#[derive(Clone, Debug)]
+#[derive(serde::Serialize, Clone, Debug)]
 pub struct AbilitySpec {
     pub trigger: Trigger,
     pub cost: Cost,

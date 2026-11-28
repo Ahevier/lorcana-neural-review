@@ -170,6 +170,9 @@ fn main() {
             (net, json!({"new": true, "seed": init_seed, "preview": preview, "reader": kind}))
         }
     };
+    // New training always consumes the generic effects contract. Loading G8 here
+    // is a function-preserving migration, not permission to silently ignore new inputs.
+    net=net.migrate_public_effects().unwrap_or_else(|e|fail(&e));
     residual.check(&net.reader).unwrap_or_else(|e| fail(&e));
     let mut extra: Vec<(String, J)> = Vec::new();
     if let Some(parent) = out.parent().filter(|p| !p.as_os_str().is_empty()) {

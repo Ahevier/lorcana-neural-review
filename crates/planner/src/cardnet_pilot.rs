@@ -111,7 +111,7 @@ impl<'a> CardNetPilot<'a> {
     /// What the pilot reads abilities with, for a run record: {"reader": "tokens" or "parts", "residual": "on", "off"
     /// or null}.
     pub fn reading(&self) -> Value {
-        serde_json::json!({"reader": self.reader, "residual": self.residual.map(|on| if on { "on" } else { "off" })})
+        serde_json::json!({"reader": self.reader, "residual": self.residual.map(|on| if on { "on" } else { "off" }), "effect_inputs": if self.cfg.effect_vocab>0 { crate::cardnet::effects::CONTRACT } else {"legacy-control"}, "records_effect_inputs":crate::cardnet::effects::CONTRACT})
     }
 
     /// `net` as a pilot (`load` without the file).
@@ -294,6 +294,7 @@ impl CardDecision {
 
     /// The training record of this decision of game `game`, whose result for the mover is `z` (+1 won, -1 lost, 0).
     pub fn into_record(self, game: u64, z: f32) -> ObsRecord {
+        assert!(self.obs.effects.is_some(),"new live records must capture public effects");
         ObsRecord {
             game,
             ply: self.ply,

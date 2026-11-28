@@ -119,7 +119,7 @@ fn ensure_parent(p:&Path) {if let Some(parent)=p.parent().filter(|p|!p.as_os_str
 
 fn main() {
     let o=opts(); let started=Instant::now(); let tokens=CardTokens::builtin();
-    let mut net=CardNet::load(&o.init).unwrap_or_else(|e|fail(&e)); net.check_tokens(&tokens).unwrap_or_else(|e|fail(&e));
+    let mut net=CardNet::load(&o.init).unwrap_or_else(|e|fail(&e)); if net.cfg.effect_vocab==0 {fail("legacy effect inputs are forbidden for new repair fits; migrate and replay-reencode first");} net.check_tokens(&tokens).unwrap_or_else(|e|fail(&e));
     let init_header=lorcana_planner::cardnet::model::read_header(&o.init).unwrap_or_else(|e|fail(&e));
     let init_hash=sha256_file(&o.init).unwrap();
     let sidecar=init_header["bin"].as_str().unwrap_or_else(||fail("init lacks a sidecar"));

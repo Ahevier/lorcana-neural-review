@@ -8587,6 +8587,8 @@ pub use planner_preview::{
 mod planner_search;
 mod planner_usage;
 mod planner_cardnet;
+mod planner_effects;
+pub use planner_effects::{CardnetPublicEffect, CardnetEffectBinding, cardnet_effect_vocabulary};
 mod planner_winning_turn;
 pub use planner_cardnet::{
     CardnetPending, CardnetPick, CardnetMoveV6, CARDNET_HIST_KINDS, CARDNET_HIST_NAMES, CARDNET_NO_POSITION, CARDNET_RULES, CARDNET_RULE_NAMES, CARDNET_STEP_NAMES,

@@ -1,3 +1,10 @@
+> **WORK IN PROGRESS — captured public-effects repair, not a validated build.**
+> This branch includes the active generic effect/target observation and training-record
+> changes. Integration and Air verification were not completed by this publication.
+> G8 remains accepted. See [the committed review snapshot](https://github.com/Ahevier/lorcana-neural-review/tree/main)
+> for the completed source base, and [capture details](review/WIP_SNAPSHOT.json)
+> for exact file hashes and time. The main chat continues independently.
+
 # Lorcana CardNet — current independent-review snapshot
 
 Rust neural network, rules engine, training pipeline, accepted **G8 checkpoint**,

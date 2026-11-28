@@ -7,6 +7,7 @@
 //! Card indexes (`CardIx`) are rows of the card token table (`tokens::CardTokens`, crates/planner/data/card-tokens.json),
 //! not engine card indexes; `obs` maps engine cards to them through the encoder's catalog ids.
 
+pub mod effects;
 pub mod model;
 pub mod obs;
 pub mod parts;
@@ -160,6 +161,8 @@ pub struct Obs {
     pub resolving: Option<Pending>,
     /// What the current decision has already picked, in the order picked, with each pick's role.
     pub picked: Vec<Pick>,
+    /// None: legacy record did not capture effects; Some(empty): known no public effects.
+    pub effects: Option<Vec<effects::Effect>>,
 }
 
 /// One legal move, as the policy reads it.

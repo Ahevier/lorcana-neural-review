@@ -1,9 +1,9 @@
-//! cardnet_reencode: stored az_selfplay games (an AzNet's self-play) as CardNet training records (docs/CARDNET.md 4,
+//! cardnet_reencode: stored az_selfplay games (AzNet or legacy CardNet) as CardNet training records (docs/CARDNET.md 4,
 //! "Bootstrap").
 //!
 //! ```text
 //! cardnet_reencode --selfplay DIR [--selfplay DIR ...] --tasks FILE [--tasks FILE ...] --encoder ENC.json --out DIR
-//!                  [--preview] [--combo-links FILE] [--limit GAMES] [--threads T]
+//!                  [--moves-version 4|5|6] [--preview] [--combo-links FILE] [--limit GAMES] [--threads T]
 //! ```
 //!
 //! DIR: an az_selfplay output folder (run.json, games-NN.jsonl, dec-NN.bin, mov-NN.bin). The tasks are the files the
@@ -29,6 +29,12 @@
 //!
 //! Output: `DIR/obs-NN.cnr` (crate::cardnet::record, one file per input shard, in input order; records game by game in
 //! the games file's order, each game's in ply order) and `DIR/run.json` (sources, counts, failures).
+//!
+//! Public-effects contract: every position is reconstructed by replay, never by
+//! treating missing old effects as empty. Current V6 move inputs are the default;
+//! `--moves-version 4|5` explicitly requests legacy move features. Legacy CardNet
+//! records supply the original search targets. If old move features alias newly
+//! distinct actions, that game fails rather than guessing the target assignment.
 use std::collections::HashMap;
 use std::io::{BufRead, BufWriter, Write};
 use std::path::{Path, PathBuf};
@@ -40,7 +46,7 @@ use lorcana_planner::az::{move_record_len, read_move_record, MoveCode, MOVES_V1,
 use lorcana_planner::cardnet::obs::{Observer, N_SCALARS};
 use lorcana_planner::cardnet::record::{self, ObsRecord, Origin, NO_MOVE};
 use lorcana_planner::cardnet::tokens::CardTokens;
-use lorcana_planner::cardnet::{move_nums, ENTITY_DYN, N_ZONES};
+use lorcana_planner::cardnet::{move_nums, move_nums_v6, MoveObs, MOVES_V6, ENTITY_DYN, N_ZONES};
 use lorcana_planner::cardnet_pilot;
 use lorcana_planner::combo;
 use lorcana_planner::encode::Encoder;
@@ -50,7 +56,7 @@ use serde_json::{json, Value};
 
 const DEC_LEN: usize = 32;
 const USAGE: &str = "cardnet_reencode --selfplay DIR [--selfplay DIR ...] --tasks FILE [--tasks FILE ...] --encoder ENC.json --out DIR \
-[--preview] [--combo-links FILE] [--limit GAMES] [--threads T]";
+[--moves-version 4|5|6] [--preview] [--combo-links FILE] [--limit GAMES] [--threads T]";
 
 fn fail(msg: &str) -> ! {
     eprintln!("cardnet_reencode: {msg}");
@@ -61,10 +67,11 @@ fn fail(msg: &str) -> ! {
 struct Dec {
     ply: u32,
     mover: u8,
-    z: i8,
+    z: f32,
     legal: u16,
     root: f32,
     moves: Vec<(MoveCode, u16)>,
+    card: Option<ObsRecord>,
 }
 
 /// One input shard: a self-play folder's worker NN, with its run's record version and forced practice.
@@ -73,10 +80,21 @@ struct Shard {
     nn: String,
     version: u8,
     links: Arc<Vec<combo::Link>>,
+    cardnet: bool,
 }
 
 /// The decisions of one shard's files, by game, in ply order.
-fn decisions(dir: &Path, nn: &str, version: u8) -> Result<HashMap<u64, Vec<Dec>>, String> {
+fn decisions(dir: &Path, nn: &str, version: u8, cardnet: bool) -> Result<HashMap<u64, Vec<Dec>>, String> {
+    if cardnet {
+        let mut out: HashMap<u64, Vec<Dec>> = HashMap::new();
+        for r in record::read_file(dir.join(format!("obs-{nn}.cnr"))).map_err(|e|e.to_string())? {
+            if r.origin.is_practice() { return Err("cannot reconstruct a practice position from a self-play trajectory".into()); }
+            out.entry(r.game).or_default().push(Dec {ply:r.ply,mover:r.mover,z:r.z,legal:r.legal,
+                root:r.root_value,moves:Vec::new(),card:Some(r)});
+        }
+        for ds in out.values_mut() { ds.sort_by_key(|d|d.ply); }
+        return Ok(out);
+    }
     let read = |name: String| std::fs::read(dir.join(&name)).map_err(|e| format!("{}: {e}", dir.join(name).display()));
     let dec = read(format!("dec-{nn}.bin"))?;
     let mov = read(format!("mov-{nn}.bin"))?;
@@ -97,7 +115,7 @@ fn decisions(dir: &Path, nn: &str, version: u8) -> Result<HashMap<u64, Vec<Dec>>
         }
         let moves = (0..n).map(|k| read_move_record(&mov[mi + k * ml..mi + (k + 1) * ml], version)).collect();
         mi += n * ml;
-        out.entry(game).or_default().push(Dec { ply, mover: r[12], z: r[13] as i8, legal, root, moves });
+        out.entry(game).or_default().push(Dec { ply, mover: r[12], z: f32::from(r[13] as i8), legal, root, moves,card:None });
     }
     if mi != mov.len() {
         return Err(format!("{}: mov-{nn}.bin holds {} bytes, the decisions name {mi}", dir.display(), mov.len()));
@@ -106,6 +124,15 @@ fn decisions(dir: &Path, nn: &str, version: u8) -> Result<HashMap<u64, Vec<Dec>>
         v.sort_by_key(|d| d.ply);
     }
     Ok(out)
+}
+
+/// Compare exactly the old visible move features (numbers at their recorded f16
+/// precision). A v5 preview came from a sampled world, so is not a replay key.
+fn same_card_move(a: &MoveObs,b: &MoveObs,version:u8)->bool {
+    let n=if version==MOVES_V5 {move_nums(false)} else {a.nums.len()};
+    a.kind==b.kind && a.cards==b.cards && a.actor==b.actor && a.target==b.target
+        && b.nums.len()>=n && a.nums.len()>=n
+        && (0..n).all(|i|record::half(a.nums[i])==record::half(b.nums[i]))
 }
 
 /// Whether a recorded code of move features `version` is the code `real` a legal move has on the real game: the fields
@@ -139,8 +166,9 @@ struct Counts {
 }
 
 /// Re-encodes one shard into `out` (at most `limit` games); the counts.
-fn shard(s: &Shard, tasks: &HashMap<u64, Task>, db: &Arc<CardDb>, observer: &Observer, preview: bool, out: &Path, limit: usize) -> Result<Counts, String> {
-    let mut decs = decisions(&s.dir, &s.nn, s.version)?;
+fn shard(s: &Shard, tasks: &HashMap<u64, Task>, db: &Arc<CardDb>, observer: &Observer, version: u8, out: &Path, limit: usize) -> Result<Counts, String> {
+    let preview=version==MOVES_V5;
+    let mut decs = decisions(&s.dir, &s.nn, s.version,s.cardnet)?;
     let games_path = s.dir.join(format!("games-{}.jsonl", s.nn));
     let f = std::io::BufReader::new(std::fs::File::open(&games_path).map_err(|e| format!("{}: {e}", games_path.display()))?);
     let mut w = BufWriter::new(std::fs::File::create(out).map_err(|e| format!("{}: {e}", out.display()))?);
@@ -205,18 +233,40 @@ fn shard(s: &Shard, tasks: &HashMap<u64, Task>, db: &Arc<CardDb>, observer: &Obs
                     bad = Some(format!("ply {ply}: the record's mover {} and {} legal moves, the game's {me} and {}", d.mover, d.legal, legal.len()));
                     break 'plies;
                 }
-                observer.moves_of(&g, me, legal, false, &mut real);
+                observer.moves_of_version(&g, me, legal,version,&mut real);
                 let mut used = vec![false; legal.len()];
                 let mut matched = Vec::with_capacity(d.moves.len());
-                for (rec, _) in &d.moves {
+                if let Some(old)=&d.card {
+                    let mut old_real=Vec::new();
+                    observer.moves_of_version(&g,me,legal,s.version,&mut old_real);
+                    for (old_index,rec) in old.moves.iter().enumerate() {
+                        let candidates: Vec<_>=(0..legal.len()).filter(|&j|!used[j] && same_card_move(rec,&old_real[j].1,s.version)).collect();
+                        let preferred=if usize::from(old.played)==old_index { candidates.iter().find(|&&j|j==usize::from(k)) }else{None};
+                        let Some(&j)=preferred.or_else(||candidates.first()) else {
+                            bad=Some(format!("ply {ply}: legacy CardNet move has no exact replay match"));break 'plies;
+                        };
+                        // An old collision may hide newly distinct actions. Never guess
+                        // which target the old search labelled; a fresh collection is needed.
+                        if candidates.iter().any(|&i|real[i].1!=real[j].1) {
+                            bad=Some(format!("ply {ply}: ambiguous legacy move aliases newly distinct actions; recollect targets"));break 'plies;
+                        }
+                        used[j]=true;matched.push(j);
+                    }
+                } else { for (rec, _) in &d.moves {
                     let Some(j) = (0..legal.len()).find(|&j| !used[j] && same(rec, &real[j].0, s.version)) else {
                         bad = Some(format!("ply {ply}: the recorded move {rec:?} is no legal move's code"));
                         break 'plies;
                     };
                     used[j] = true;
                     matched.push(j);
-                }
-                let mobs = d
+                } }
+                let mobs = if let Some(old)=&d.card {
+                    matched.iter().enumerate().map(|(i,&j)| {
+                        let mut m=real[j].1.clone();
+                        if preview {m.nums[move_nums(false)..].copy_from_slice(&old.moves[i].nums[move_nums(false)..]);}
+                        m
+                    }).collect()
+                } else { d
                     .moves
                     .iter()
                     .zip(&matched)
@@ -228,7 +278,7 @@ fn shard(s: &Shard, tasks: &HashMap<u64, Task>, db: &Arc<CardDb>, observer: &Obs
                         m.target = real[j].1.target;
                         m
                     })
-                    .collect();
+                    .collect() };
                 let played = matched.iter().position(|&j| j == usize::from(k)).map_or(NO_MOVE, |p| p as u16);
                 c.played_none += usize::from(played == NO_MOVE);
                 recs.push(ObsRecord {
@@ -237,12 +287,12 @@ fn shard(s: &Shard, tasks: &HashMap<u64, Task>, db: &Arc<CardDb>, observer: &Obs
                     mover: d.mover,
                     legal: d.legal,
                     root_value: d.root,
-                    z: f32::from(d.z),
+                    z: d.z,
                     played,
-                    origin: Origin::of_selfplay(force.is_some()),
+                    origin: d.card.as_ref().map_or_else(||Origin::of_selfplay(force.is_some()),|r|r.origin),
                     obs: observer.observe(&g, me),
                     moves: mobs,
-                    visits: d.moves.iter().map(|&(_, n)| n).collect(),
+                    visits: d.card.as_ref().map_or_else(||d.moves.iter().map(|&(_, n)| n).collect(),|r|r.visits.clone()),
                 });
                 di += 1;
             }
@@ -274,6 +324,7 @@ fn main() {
     let mut args = std::env::args().skip(1);
     let (mut dirs, mut task_files, mut enc, mut out) = (Vec::<PathBuf>::new(), Vec::<PathBuf>::new(), None::<PathBuf>, None::<PathBuf>);
     let (mut preview, mut limit, mut links_override) = (false, usize::MAX, None::<PathBuf>);
+    let mut output_version=None::<u8>;
     let mut threads = std::thread::available_parallelism().map(|n| n.get()).unwrap_or(4).saturating_sub(2).max(1);
     while let Some(a) = args.next() {
         let mut val = |name: &str| args.next().unwrap_or_else(|| fail(&format!("{name} needs a value\n{USAGE}")));
@@ -286,6 +337,7 @@ fn main() {
             "--limit" => limit = val("--limit").parse().unwrap_or_else(|_| fail("--limit GAMES")),
             "--threads" => threads = val("--threads").parse().unwrap_or_else(|_| fail("--threads T")),
             "--preview" => preview = true,
+            "--moves-version" => output_version=Some(val("--moves-version").parse().unwrap_or_else(|_|fail("--moves-version 4|5|6"))),
             "-h" | "--help" => {
                 println!("{USAGE}");
                 return;
@@ -293,6 +345,11 @@ fn main() {
             other => fail(&format!("unknown argument {other}\n{USAGE}")),
         }
     }
+    let output_version=output_version.unwrap_or(if preview {MOVES_V5} else {MOVES_V6});
+    if ![MOVES_V4,MOVES_V5,MOVES_V6].contains(&output_version) || (preview && output_version!=MOVES_V5) {
+        fail("output move version must be 4,5 or6; --preview requires5");
+    }
+    preview=output_version==MOVES_V5;
     let enc_path = enc.unwrap_or_else(|| fail(&format!("--encoder ENC.json is required\n{USAGE}")));
     let out = out.unwrap_or_else(|| fail(&format!("--out DIR is required\n{USAGE}")));
     if dirs.is_empty() || task_files.is_empty() {
@@ -318,14 +375,16 @@ fn main() {
     for dir in &dirs {
         let run: Value = serde_json::from_slice(&std::fs::read(dir.join("run.json")).unwrap_or_else(|e| fail(&format!("{}: {e}", dir.display()))))
             .unwrap_or_else(|e| fail(&format!("{}: {e}", dir.display())));
-        if run["format"].as_str() != Some("lorcana-az-selfplay/1") {
-            fail(&format!("{}: run.json's format is {:?}, not an AzNet's self-play (lorcana-az-selfplay/1)", dir.display(), run["format"]));
-        }
+        let cardnet=match run["format"].as_str() {
+            Some("lorcana-az-selfplay/1")=>false,
+            Some("lorcana-cardnet-selfplay/1")=>true,
+            _=>fail(&format!("{}: unsupported self-play format {:?}",dir.display(),run["format"])),
+        };
         let version = run["records"]["mov_version"].as_u64().or_else(|| run["moves"].as_u64()).unwrap_or(1) as u8;
-        if !(MOVES_V1..=MOVES_V5).contains(&version) {
+        if !(MOVES_V1..=if cardnet {MOVES_V6}else{MOVES_V5}).contains(&version) {
             fail(&format!("{}: move records version {version}", dir.display()));
         }
-        if preview && version < MOVES_V5 {
+        if preview && version != MOVES_V5 {
             fail(&format!("{}: --preview needs version 5 records (their effect previews); these are version {version}", dir.display()));
         }
         let links = match (&links_override, run["combo"]["links"].as_str()) {
@@ -343,9 +402,9 @@ fn main() {
             })
             .collect();
         nns.sort();
-        runs.push(json!({"dir": dir.display().to_string(), "records_version": version, "shards": nns.len(), "links": links.len(),
+        runs.push(json!({"dir": dir.display().to_string(), "records_version": version, "cardnet":cardnet,"shards": nns.len(), "links": links.len(),
                          "net_sha256": run["net"]["sha256"], "made_by": run["made_by"]}));
-        shards.extend(nns.into_iter().map(|nn| Shard { dir: dir.clone(), nn, version, links: links.clone() }));
+        shards.extend(nns.into_iter().map(|nn| Shard { dir: dir.clone(), nn, version, links: links.clone(),cardnet }));
     }
     std::fs::create_dir_all(&out).unwrap_or_else(|e| fail(&format!("{}: {e}", out.display())));
     let outs: Vec<PathBuf> = (0..shards.len()).map(|i| out.join(format!("obs-{i:02}.cnr"))).collect();
@@ -355,7 +414,7 @@ fn main() {
     let mut left = limit;
     if threads == 1 {
         for (i, s) in shards.iter().enumerate() {
-            let r = shard(s, &tasks, &db, &observer, preview, &outs[i], left);
+            let r = shard(s, &tasks, &db, &observer, output_version, &outs[i], left);
             if let Ok(c) = &r {
                 left = left.saturating_sub(c.games + c.failed);
             }
@@ -367,7 +426,7 @@ fn main() {
                 .map(|t| {
                     let (shards, tasks, db, observer, outs) = (&shards, &tasks, &db, &observer, &outs);
                     sc.spawn(move || {
-                        (t..shards.len()).step_by(threads).map(|i| (i, shard(&shards[i], tasks, db, observer, preview, &outs[i], usize::MAX))).collect::<Vec<_>>()
+                        (t..shards.len()).step_by(threads).map(|i| (i, shard(&shards[i], tasks, db, observer, output_version, &outs[i], usize::MAX))).collect::<Vec<_>>()
                     })
                 })
                 .collect();
@@ -394,14 +453,17 @@ fn main() {
     }
     let seconds = t0.elapsed().as_secs_f64();
     let run = json!({
-        "format": "lorcana-cardnet-reencode/1",
+        "format": "lorcana-cardnet-reencode/2",
         "sources": runs,
         "tasks": task_files.iter().map(|f| json!({"file": f.display().to_string(), "sha256": sha256_file(f).unwrap_or_default()})).collect::<Vec<_>>(),
         "encoder": {"file": enc_path.display().to_string(), "sha256": sha256_file(&enc_path).unwrap_or_default(), "schema_id": encoder.schema_id()},
         "tokens_sha256": cardnet_pilot::tokens_sha256(),
-        "observer": {"scalars": N_SCALARS, "entity_numbers": ENTITY_DYN, "zones": N_ZONES, "move_numbers": move_nums(preview), "preview": preview},
+        "observer": {"scalars": N_SCALARS, "entity_numbers": ENTITY_DYN, "zones": N_ZONES,
+            "move_numbers":if output_version==MOVES_V6 {move_nums_v6()}else{move_nums(preview)}, "moves_version":output_version,
+            "preview": preview,"effect_contract":lorcana_planner::cardnet::effects::CONTRACT,
+            "effect_vocabulary_sha256":lorcana_planner::cardnet::effects::vocabulary_sha256()},
         "records": {"format": record::FORMAT, "files": "obs-NN.cnr, one per input shard, in input order"},
-        "rule": "each finished game replayed from its task and moves (knowledge tracking on); at each recorded decision the mover's observation of the real game, each recorded move matched by code equality to a legal move (Observer::moves_of, version 4 on the real game; version 5 previews from the record), the original visits, root value and result; played from the move list; assisted by replaying forced practice",
+        "rule": "replay original tasks and moves with knowledge tracking; reconstruct generic public effects from state, retain visits/root/result, match legacy moves at recorded precision; reject ambiguous old aliases that hide newly distinct actions; current V6 move inputs by default; legacy V4/V5 explicit only",
         "games": total.games, "failed": total.failed, "skipped_without_decisions": total.skipped, "decisions": total.decisions,
         "assisted": total.assisted, "played_not_recorded": total.played_none,
         "failures": total.failures,
@@ -418,5 +480,25 @@ fn main() {
              total.games, total.decisions, total.assisted, total.played_none, total.failed, total.skipped);
     if total.failed > 0 {
         std::process::exit(1);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use lorcana_planner::cardnet::{MOVE_CARDS,NO_CARD,NO_ENTITY};
+    fn mv()->MoveObs {MoveObs{kind:0,cards:[NO_CARD;MOVE_CARDS],actor:NO_ENTITY,target:NO_ENTITY,nums:vec![0.1;move_nums(false)]}}
+    #[test]
+    fn replay_matches_recorded_precision_without_erasing_target_identity() {
+        let a=mv();let mut b=a.clone();b.nums[0]=record::half(b.nums[0]);
+        assert!(same_card_move(&a,&b,MOVES_V4));
+        b.target=0;assert!(!same_card_move(&a,&b,MOVES_V4));
+    }
+    #[test]
+    fn sampled_v5_preview_is_not_used_as_replay_identity() {
+        let mut a=mv();a.nums.resize(move_nums(true),0.0);let mut b=a.clone();
+        *b.nums.last_mut().unwrap()=1.0;
+        assert!(same_card_move(&a,&b,MOVES_V5));
+        assert!(!same_card_move(&a,&b,MOVES_V4));
     }
 }

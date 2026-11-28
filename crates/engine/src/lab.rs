@@ -916,6 +916,11 @@ pub const BOUND_UNDER: u8 = 3;
 
 #[derive(Clone, Debug)]
 pub struct LabCatalog {
+    /// Original executable definitions, aligned with compiled tables. Read-only neural semantics, never rules state.
+    pub effect_defs: Vec<Value>,
+    pub static_defs: Vec<Value>,
+    pub filter_defs: Vec<Value>,
+    pub match_defs: Vec<Value>,
     pub cards: Vec<LabCard>,
     pub by_label: HashMap<String, u16>,
     /// Each card's label exactly as our catalog prints it (the Rust card list differs in a few capitals).
@@ -948,6 +953,7 @@ pub struct LabCatalog {
 impl LabCatalog {
     pub fn empty() -> Self {
         Self {
+            effect_defs: Vec::new(), static_defs: Vec::new(), filter_defs: vec![Value::Null], match_defs: vec![Value::Null],
             cards: Vec::new(),
             by_label: HashMap::new(),
             labels: Vec::new(),
@@ -1048,6 +1054,10 @@ impl LabCatalog {
                 cat.reveals[ix].grant_n = (cat.effects.len() as u16 - first) as u8;
             }
         }
+        assert_eq!(cat.effect_defs.len(),cat.effects.len(),"public effect definition alignment");
+        assert_eq!(cat.static_defs.len(),cat.statics.len(),"public static definition alignment");
+        assert_eq!(cat.filter_defs.len(),cat.filts.len(),"public filter definition alignment");
+        assert_eq!(cat.match_defs.len(),cat.cmatch.len(),"public match definition alignment");
         cat
     }
 
@@ -1145,6 +1155,7 @@ impl LabCatalog {
             });
         let cost_amt = if cost_extra == 4 { first.and_then(|e| e.get("amount")).and_then(|n| n.as_u64()).unwrap_or(1) as u8 } else { 0 };
         let alt = v.get("alternative").and_then(|a| a.as_str()) == Some("banish_source");
+        self.effect_defs.push(v.clone());
         self.effects.push(LabEffect {
             trigger,
             listen,
@@ -1399,6 +1410,7 @@ impl LabCatalog {
                 })
             })
             .unwrap_or(0);
+        self.static_defs.push(v.clone());
         self.statics.push(LabStatic {
             kind,
             scope,
@@ -2180,6 +2192,7 @@ impl LabCatalog {
                 m.names.push(names.intern(n));
             }
         }
+        self.match_defs.push(v.unwrap().clone());
         self.cmatch.push(m);
         (self.cmatch.len() - 1) as u16
     }
@@ -2210,7 +2223,9 @@ impl LabCatalog {
                 "opposing" => f.side = 2,
                 _ => {}
             }
-            return self.push_filt(f);
+            let ix = self.push_filt(f);
+            self.filter_defs[ix as usize] = v.clone();
+            return ix;
         }
         self.parse_filt_value(v, names, classes)
     }
@@ -2355,12 +2370,15 @@ impl LabCatalog {
                 self.filt_alts.extend(ids);
             }
         }
-        self.push_filt(f)
+        let ix = self.push_filt(f);
+        self.filter_defs[ix as usize] = v.clone();
+        ix
     }
 
     fn push_filt(&mut self, f: CardFilt) -> u16 {
         let ix = self.filts.len() as u16;
         self.filts.push(f);
+        self.filter_defs.push(Value::Null);
         ix
     }
 

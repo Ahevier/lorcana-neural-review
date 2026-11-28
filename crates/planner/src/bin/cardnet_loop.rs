@@ -267,6 +267,7 @@ fn initial_net(out: &Path, init: &Option<PathBuf>, new: bool, preview: bool, ini
         }
         _ => fail(&format!("a new loop needs exactly one of --init NET.json and --new\n{USAGE}")),
     };
+    let net=net.migrate_public_effects().unwrap_or_else(|e|fail(&e));
     let extra = vec![("made_by".to_string(), J::str("cardnet_loop: the phase's initial network")), ("generation".to_string(), J::Int(0)),
                      ("init".to_string(), J::from_value(&what)), ("tokens_sha256".to_string(), J::str(cardnet_pilot::tokens_sha256()))];
     net.save(&path, extra).unwrap_or_else(|e| fail(&e));
@@ -526,13 +527,13 @@ fn main() {
         let first = g.saturating_sub(s.window - 1).max(1);
         let window: Vec<PathBuf> = (first..=g).map(|k| gen_dir(&out, k).join("selfplay")).collect();
         let t0 = Instant::now();
-        let mut net = CardNet::load(&prev).unwrap_or_else(|e| fail(&e));
+        let mut net = CardNet::load(&prev).and_then(|n|n.migrate_public_effects()).unwrap_or_else(|e| fail(&e));
         let fit = Fit { cfg: &net.cfg, tokens: &tokens };
         let records = Records::load(&window, Some(&fit), s.threads).unwrap_or_else(|e| fail(&format!("gen {g}: {e}")));
         let practice_dirs: Vec<PathBuf> = s.practice_dirs.iter().map(PathBuf::from).collect();
         let practice = (!practice_dirs.is_empty())
             .then(|| Records::load(&practice_dirs, Some(&fit), s.threads).unwrap_or_else(|e| fail(&format!("gen {g}: practice: {e}"))));
-        let ts = TrainSettings { passes: s.passes, batch: s.batch, lr: s.lr, wd: s.wd, value_weight: s.value_weight, q_weight: s.q_weight,
+        let ts = TrainSettings { allow_legacy_effects:false, passes: s.passes, batch: s.batch, lr: s.lr, wd: s.wd, value_weight: s.value_weight, q_weight: s.q_weight,
                                  seed: s.seed.wrapping_add(g as u64), threads: s.threads, held_out_every: s.held_out_every,
                                  practice_held_out_every: s.practice_held_out_every };
         say(&out, &format!("gen {g}: training {} on {} records of generations {first}-{g} ({:.0} MB){}", prev.display(), records.len(),

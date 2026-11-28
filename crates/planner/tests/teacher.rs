@@ -284,7 +284,7 @@ fn practice_share_zero_is_bit_identical_and_a_share_draws() {
     let data = Records::load(&[ddir.clone()], Some(&fit), 2).unwrap();
     let practice = Records::load(&[pdir.clone()], Some(&fit), 2).unwrap();
     assert_eq!(practice.len(), prs.len());
-    let s = TrainSettings { passes: 1.0, batch: 16, threads: 2, seed: 7, held_out_every: 4, ..TrainSettings::default() };
+    let s = TrainSettings { allow_legacy_effects:true, passes: 1.0, batch: 16, threads: 2, seed: 7, held_out_every: 4, ..TrainSettings::default() };
     let quiet = &mut |_: &str| {};
     let mut a = net0.clone();
     let ra = cardnet_train::train(&mut a, &tokens, &data, &s, quiet).unwrap();

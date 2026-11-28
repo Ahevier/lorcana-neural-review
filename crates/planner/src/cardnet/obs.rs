@@ -242,6 +242,7 @@ impl<'a> Observer<'a> {
             pending: Vec::new(),
             resolving: None,
             picked: Vec::new(),
+            effects: Some(Vec::new()),
         }
     }
 
@@ -368,6 +369,17 @@ impl<'a> Observer<'a> {
         sc[SC_FACEDOWN + 1] = (facedown[opp as usize] as f64 / COUNT_SCALE) as f32;
         let songs = g.encode_discard(me).iter().filter(|&&c| self.db.cards[c as usize].is_song).count();
         sc[SC_SONGS] = (songs as f64 / COUNT_SCALE) as f32;
+
+        // The same generic public effect snapshot enters live inference and records.
+        out.effects = Some(g.cardnet_public_effects(me).into_iter().map(|e| super::effects::Effect {
+            family: e.family.to_owned(), mine: e.controller.map(|p|p==me),
+            bindings: e.bindings.into_iter().map(|b| super::effects::Binding {
+                role:b.role.to_owned(), card:b.card.map_or(NO_CARD,ix),
+                entity:b.slot.map_or(NO_ENTITY,|s|index[s as usize]),
+            }).collect(), tokens:e.tokens, values:e.values,
+        }).collect());
+        super::effects::validate(out.effects.as_deref().unwrap(),&out.entities,self.rows)
+            .expect("complete public effect snapshot");
 
         // The bag, the ability resolving, and its picks.
         let pend = |p: lorcana_engine::CardnetPending| -> Pending {

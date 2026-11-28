@@ -16,7 +16,7 @@ pub use card::{coverage, ink_name, CardDb, CardRules, CardSpec, Coverage, Intern
 pub use lab::{narrowed_ops, LabCatalog};
 pub use effect::*;
 pub use game::{
-    CardnetPending, CardnetPick, CardnetMoveV6, Game, How, Move, MoveList, Opening, Outcome, RefereeEffect, SeenPermanent, SeenPlayer, CARDNET_HIST_KINDS,
+    CardnetPublicEffect, CardnetEffectBinding, cardnet_effect_vocabulary, CardnetPending, CardnetPick, CardnetMoveV6, Game, How, Move, MoveList, Opening, Outcome, RefereeEffect, SeenPermanent, SeenPlayer, CARDNET_HIST_KINDS,
     CARDNET_HIST_NAMES, CARDNET_NO_POSITION, CARDNET_RULES, CARDNET_RULE_NAMES, CARDNET_STEP_NAMES, ENCODE_STATUS_BITS, KNOW_DECK, KNOW_HAND,
     KNOW_INK, KNOW_REST, KNOW_UNDER, MAX_SLOTS, MAX_ZONE, PREVIEW_FIELDS, PREVIEW_NAMES, PUBLIC_COUNTS, PV_BANISHED_ME, PV_BANISHED_OPP, PV_CHARS_ME,
     PV_CHARS_OPP, PV_CHOICE_ME, PV_CHOICE_OPP, PV_DAMAGE_ME, PV_DAMAGE_OPP, PV_DECK_ME, PV_EXERTED_ME, PV_EXERTED_OPP, PV_HAND_ME,

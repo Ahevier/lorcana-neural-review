@@ -407,7 +407,7 @@ fn main() {
     while let Some(a)=args.next() {let v=args.next().unwrap_or_else(||fail("missing option value"));match a.as_str(){"--init"=>init=v.into(),"--source"=>source=v.into(),"--labels"=>labels=v.into(),"--out"=>out=v.into(),"--threads"=>threads=need(v.parse()),"--seed"=>seed=need(v.parse()),"--max-steps"=>max_steps=need(v.parse()),"--max-seconds"=>max_seconds=need(v.parse()),_=>fail("expected --init MIGRATED_V6.json --source COMPLETED_REPAIR_DATA --labels labels.jsonl --out NEWDIR [--threads2 --seedS --max-steps128 --max-seconds1600]")}}
     if [&init,&source,&labels,&out].iter().any(|p|p.as_os_str().is_empty()) || threads==0 || !CHECKPOINTS.contains(&max_steps) || max_steps>MAX_STEPS || max_seconds==0 || max_seconds>1600 {fail("missing path/invalid threads, step schedule or wall budget");}
     if out.exists() {fail("refuse to overwrite output");}
-    let tokens=CardTokens::builtin(); let mut net=need(CardNet::load(&init)); need(net.check_tokens(&tokens)); let original=net.clone(); let identity=file_identity(&init);
+    let tokens=CardTokens::builtin(); let mut net=need(CardNet::load(&init)); if net.cfg.effect_vocab==0 {fail("legacy effect inputs are forbidden for new repair fits; migrate and replay-reencode first");} need(net.check_tokens(&tokens)); let original=net.clone(); let identity=file_identity(&init);
     let src=source_contract(&source,&labels,&init,&net); let data=need(Records::load(&src.files,Some(&Fit{cfg:&net.cfg,tokens:&tokens}),threads));
     if data.len()!=src.expected_records {fail("native record loader total differs from manifest");}
     let eval=need(original.evaluator(&tokens)); let mut train=Vec::new(); let mut dev=Vec::new(); let mut keys=BTreeSet::new(); let mut manifest=Vec::new();

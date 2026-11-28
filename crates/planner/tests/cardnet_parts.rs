@@ -166,7 +166,7 @@ fn grad_table() -> CardTokens {
 
 fn grad_config(seed: u64) -> CardNetConfig {
     CardNetConfig { d_tok: 4, d_card: 5, d_ent: 6, d_known: 3, d_pend: 4, d_pick: 4, h1: 7, h2: 6, p: 5, n_scalars: 3, n_dyn: ENTITY_DYN,
-                    n_zones: N_ZONES, n_kinds: 4, move_nums: 3, vocab: 17, seed }
+                    n_zones: N_ZONES, n_kinds: 4, move_nums: 3, vocab: 17, seed , effect_vocab:0 }
 }
 
 fn parts_reader(tokens: &CardTokens, d_part: usize, d_seg: usize) -> Reader {
@@ -193,7 +193,7 @@ fn mv(r: &mut R, kind: u8, cards: [CardIx; MOVE_CARDS], actor: u16, target: u16,
 }
 
 fn obs(scalars: Vec<f32>, entities: Vec<Entity>, zones: [Vec<CardIx>; N_ZONES]) -> Obs {
-    Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] }
+    Obs { scalars, entities, zones, known: vec![], pending: vec![], resolving: None, picked: vec![] , effects: None }
 }
 
 fn zones(z: [&[CardIx]; N_ZONES]) -> [Vec<CardIx>; N_ZONES] {
@@ -318,7 +318,7 @@ fn parts_gradients_match_finite_differences() {
     println!("every array of the parts reader, the whole batch:");
     for (name, live, worst) in &checks {
         println!("  {name:<8} {live:>5} values with a gradient, max |analytic - numeric| {worst:.3e}");
-        assert!(*live > 0, "{name}: no gradient above rounding, so the check tested nothing");
+        if !net.layout.range(Layout::index(name).unwrap()).is_empty() { assert!(*live > 0, "{name}: no gradient above rounding, so the check tested nothing"); }
     }
     // rows on no card of the batch get exactly nothing: card 7's token (15) in E_full, the last row of each part kind
     let parts = tokens.parts.as_deref().unwrap();
@@ -514,7 +514,7 @@ fn realistic(r: &mut R, cfg: &CardNetConfig, tokens: &CardTokens, moves: usize) 
         })
         .collect();
     let scalars = (0..cfg.n_scalars).map(|_| if r.chance(0.4) { r.f() as f32 } else { 0.0 }).collect();
-    (Obs { scalars, entities, zones, known, pending: pending_list, resolving, picked }, moves)
+    (Obs { scalars, entities, zones, known, pending: pending_list, resolving, picked , effects: None }, moves)
 }
 
 #[test]

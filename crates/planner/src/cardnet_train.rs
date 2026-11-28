@@ -110,6 +110,11 @@ pub fn check_record(r: &ObsRecord, fit: &Fit) -> Result<(), String> {
         return Err(format!("{} scalars, the network reads {}", o.scalars.len(), cfg.n_scalars));
     }
     let ne = o.entities.len();
+    if cfg.effect_vocab>0 {
+        if cfg.effect_vocab!=crate::cardnet::effects::vocabulary().len() {return Err("public effect vocabulary mismatch".into());}
+        let effects=o.effects.as_deref().ok_or("record lacks public effects; replay re-encode before training")?;
+        crate::cardnet::effects::validate(effects,&o.entities,n_cards)?;
+    }
     let ent_ok = |e: u16| e == NO_ENTITY || usize::from(e) < ne;
     for (i, e) in o.entities.iter().enumerate() {
         if !card_ok(e.card) || !e.under.iter().all(|&c| card_ok(c)) || !ent_ok(e.at) {
@@ -312,6 +317,8 @@ impl Practice<'_> {
 /// `train`'s settings (docs/CARDNET.md 4, the P4 recipe: lr 1e-4, 4 passes, q-weight 0.5).
 #[derive(Clone, Debug)]
 pub struct TrainSettings {
+    /// Explicit opt-in for frozen legacy parity/control experiments only.
+    pub allow_legacy_effects: bool,
     /// Passes over the training decisions.
     pub passes: f64,
     pub batch: usize,
@@ -332,7 +339,7 @@ pub struct TrainSettings {
 
 impl Default for TrainSettings {
     fn default() -> Self {
-        TrainSettings { passes: 4.0, batch: 512, lr: 1e-4, wd: 1e-4, value_weight: 1.0, q_weight: 0.5, seed: 0, threads: 8,
+        TrainSettings { allow_legacy_effects:false, passes: 4.0, batch: 512, lr: 1e-4, wd: 1e-4, value_weight: 1.0, q_weight: 0.5, seed: 0, threads: 8,
                         held_out_every: HELD_OUT_EVERY, practice_held_out_every: HELD_OUT_EVERY }
     }
 }
@@ -516,6 +523,9 @@ pub fn train_full(net: &mut CardNet, tokens: &CardTokens, data: &Records, practi
     if s.batch == 0 || !(s.passes > 0.0) {
         return Err("the batch and the passes must be positive".into());
     }
+    if net.cfg.effect_vocab==0 && !s.allow_legacy_effects {
+        return Err("training with legacy missing-effect inputs is disabled; migrate_public_effects and replay-reencode records (explicit frozen controls may opt in)".into());
+    }
     net.check_tokens(tokens)?;
     r.check(&net.reader)?;
     let norms_start = net.residual_report(tokens);
@@ -666,6 +676,8 @@ pub fn train_full(net: &mut CardNet, tokens: &CardTokens, data: &Records, practi
     });
     let mut out = json!({
         "reader": reader,
+        "effect_contract": if net.cfg.effect_vocab>0 {crate::cardnet::effects::CONTRACT}else{"legacy-control"},
+        "explicit_legacy_effect_control":s.allow_legacy_effects,
         "passes": s.passes, "steps": steps, "batch": s.batch, "lr": s.lr, "wd": s.wd, "value_weight": s.value_weight,
         "q_weight": s.q_weight, "seed": s.seed, "threads": s.threads, "held_out_every": s.held_out_every,
         "records": {"files": data.files.iter().map(|(f, n)| json!({"file": f.display().to_string(), "records": n})).collect::<Vec<_>>(),
