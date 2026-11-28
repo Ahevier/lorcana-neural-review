@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "valid": true,
+  "case_file_sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c",
+  "probe_binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "same_runtime_and_cases": true,
+  "no_new_search": true,
+  "controls": [
+    {
+      "tag": "g8",
+      "wrapper": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00-check",
+      "metrics": {
+        "pair_cases": 83,
+        "proof_cases": 96,
+        "guarded_pair_score_sum": 52,
+        "pair_conditional_probability_mean": 0.47064170542892797,
+        "unguarded_proof_score_sum": 39,
+        "guarded_proof_score_sum": 96,
+        "pair_outside_untested_neutral": 9
+      }
+    },
+    {
+      "tag": "init",
+      "wrapper": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00-check",
+      "metrics": {
+        "pair_cases": 83,
+        "proof_cases": 96,
+        "guarded_pair_score_sum": 52,
+        "pair_conditional_probability_mean": 0.4707894356862792,
+        "unguarded_proof_score_sum": 39,
+        "guarded_proof_score_sum": 96,
+        "pair_outside_untested_neutral": 7
+      }
+    }
+  ]
+}

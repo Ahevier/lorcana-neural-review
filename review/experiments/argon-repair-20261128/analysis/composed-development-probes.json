@@ -1,0 +1,142 @@
+{
+  "complete": true,
+  "cases": 179,
+  "models": [
+    {
+      "model": "g8",
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.2397761314449143,
+          "cases": 96,
+          "guard_overrides": 57,
+          "live_raw_probability_mean": 0.23978303908809587,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.40625,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.47064170542892786,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47064291304758443,
+          "mean_score": 0.6265060240963856,
+          "mean_unguarded_score": 0.6265060240963856,
+          "outside_pair_untested_neutral": 9,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      },
+      "wall_seconds": 1.576249458
+    },
+    {
+      "model": "init",
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.23982750167203457,
+          "cases": 96,
+          "guard_overrides": 57,
+          "live_raw_probability_mean": 0.23983441145615492,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.40625,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.4707894356862791,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47079111328249185,
+          "mean_score": 0.6265060240963856,
+          "mean_unguarded_score": 0.6265060240963856,
+          "outside_pair_untested_neutral": 7,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      },
+      "wall_seconds": 1.731211458
+    },
+    {
+      "model": "step0032",
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.32030169734058545,
+          "cases": 96,
+          "guard_overrides": 26,
+          "live_raw_probability_mean": 0.3203041818611208,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.7291666666666666,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.4705691518654643,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47056849303887455,
+          "mean_score": 0.6024096385542169,
+          "mean_unguarded_score": 0.6024096385542169,
+          "outside_pair_untested_neutral": 9,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      },
+      "wall_seconds": 1.6930734589999998
+    },
+    {
+      "model": "step0064",
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.34711346795029024,
+          "cases": 96,
+          "guard_overrides": 24,
+          "live_raw_probability_mean": 0.3471222910323257,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.75,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.472532266982086,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.4725333749261572,
+          "mean_score": 0.6626506024096386,
+          "mean_unguarded_score": 0.6626506024096386,
+          "outside_pair_untested_neutral": 10,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      },
+      "wall_seconds": 1.670096709
+    },
+    {
+      "model": "step0128",
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.38155763155474937,
+          "cases": 96,
+          "guard_overrides": 25,
+          "live_raw_probability_mean": 0.3815524580390937,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.7395833333333334,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.47188396286595485,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47188744072685473,
+          "mean_score": 0.6144578313253012,
+          "mean_unguarded_score": 0.6144578313253012,
+          "outside_pair_untested_neutral": 8,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      },
+      "wall_seconds": 1.6592761249999999
+    }
+  ],
+  "gameplay_strength_claim": false
+}

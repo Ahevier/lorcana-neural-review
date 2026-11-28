@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/058-argon-probe-step0128/command.json",
+  "command_sha256": "c420844a54d5d40174d6a08ffd10ef3af6471e5544fd2a8f08455e66010c1801",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "058-argon-probe-step0128"
+}

@@ -1,0 +1,97 @@
+{
+  "cases": 179,
+  "complete": true,
+  "critic": "originalG8",
+  "development_games": 384,
+  "fit_result": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001-check/result.json",
+    "sha256": "1b2025b7fad0c5738df893072beaa1dcf0c52f14442d926cb225029e070a8baa"
+  },
+  "format": "lorcana-r7-fixed-evaluation-map/1",
+  "identity": {
+    "bin_sha256": "746bb709dcd263ce88ac63ee502780bce0d7ceb5742e93e5a471273779651f63",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.json",
+    "net_sha256": "24db408ec52d253e8b16e2a425c079aef8741d1c295888132219bd4099fd29c7"
+  },
+  "jobs": [
+    {
+      "argv": [
+        "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/jobs/development_eval.py",
+        "eval",
+        "--fit-result",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001-check/result.json",
+        "--out",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/development-001"
+      ],
+      "job_id": "r7-005-development",
+      "out": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/development-001",
+      "outer_pins": 2098,
+      "request": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-005-development/request.json",
+        "sha256": "6d5ad3cab87153d48a24861599361145456c52a256b1f7e40b1d40b3d6c296ea"
+      },
+      "resource": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-005-development/resource.json",
+        "sha256": "16622d14713c952d0a5eb5c5b2549e39ba2dcb4af3e142f888f7abd8f39e93f0"
+      },
+      "stage": "development"
+    },
+    {
+      "argv": [
+        "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/jobs/frozen_probe.py",
+        "eval",
+        "--command",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-006-candidate-probe/command.json",
+        "--out",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/candidate-probe-001-check"
+      ],
+      "command": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-006-candidate-probe/command.json",
+        "sha256": "fa176e52471ec81bc18b7621f0065b529d4a0a8f553a24c6584acff0826e390b"
+      },
+      "job_id": "r7-006-candidate-probe",
+      "out": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/candidate-probe-001-check",
+      "outer_pins": 2101,
+      "request": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-006-candidate-probe/request.json",
+        "sha256": "0ffad00510d71ac540b98fe1c9d4aac81992d35b4ac5658eec51a687b801cbb0"
+      },
+      "resource": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-006-candidate-probe/resource.json",
+        "sha256": "5b8ede12a08520f5f63661168cbb3876428d628a82fe834808130e97c1e93c24"
+      },
+      "stage": "probe"
+    }
+  ],
+  "mulligan": "originalG8",
+  "new_control_games": 0,
+  "promotion": false,
+  "queued": false,
+  "remaining_development_seconds": 300.0,
+  "remaining_global_seconds": 6939.899724006653,
+  "sims": 64,
+  "total_development_declaration_seconds": 190
+}

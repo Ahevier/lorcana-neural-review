@@ -1,0 +1,49 @@
+{
+  "a": "expert-apprentice-development-candidate",
+  "a_score": 0.5052083333333334,
+  "a_wins_by_seat": [
+    89,
+    105
+  ],
+  "b": "accepted-G8",
+  "definitions": {
+    "a_score": "(A wins + draws / 2) / (games won, lost or drawn); errors and unfinished games excluded",
+    "starter_wins": "games won by the side that took the first turn"
+  },
+  "draws": 0,
+  "engine": {
+    "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": true,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "errors": 0,
+  "eval_only": true,
+  "format": "lorcana-rust-eval-summary/1",
+  "games": 384,
+  "games_per_hour": 15978.094645474408,
+  "games_per_worker": [
+    86,
+    101,
+    101,
+    96
+  ],
+  "mean_plies": 123.1328125,
+  "per_worker_second": {
+    "games_per_hour": 4002.6793909088733
+  },
+  "replaced_workers": 0,
+  "run": "run.json",
+  "starter_wins": 222,
+  "unfinished": 0,
+  "verify": {
+    "checked": 384,
+    "failed": []
+  },
+  "wall_seconds": 86.518451084,
+  "wins": {
+    "a": 194,
+    "b": 190
+  }
+}

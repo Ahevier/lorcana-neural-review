@@ -1,0 +1,15 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "9b498d51e387ac31febf5e0328d1ea4d9f6a681edc5cbf85215ea615d255057c",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/prepared-requests/r2-065-full-policy-objective-diagnostic/command.json",
+  "command_sha256": "b9114e59f4c9c0fac60d2124871ea8a9a4b87f711649fdd901245407cabc353e",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "reporting_syntax": {
+    "parsed": true
+  },
+  "stage": "r2-065-full-policy-objective-diagnostic"
+}

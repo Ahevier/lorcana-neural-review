@@ -1,0 +1,73 @@
+{
+  "composition": "candidate actor + candidate SELF critic; original G8 openings; original G8 opponent actor+critic+openings",
+  "fit_launched": false,
+  "format": "lorcana-value-head-prospective-schedules/1",
+  "model_or_game_execution": false,
+  "parent": {
+    "bin_sha256": "90a88b4b5211901e9230e615628845f9b5102f577b05efd45e9ec03b57838aa2",
+    "header_sha256": "086b1c9b021781c52b43a1105cc6d0d15ebf09288792f8acee886aad6b7e0173",
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001/snapshots/step-1024/net.json"
+  },
+  "plan": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/PLAN.md",
+    "sha256": "8545ef83de8fd73f73a4499f462ad0941375a396e4ff6b956384c33310c51587"
+  },
+  "plans": [
+    {
+      "deals": 96,
+      "games_per_model": 384,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/development/manifest.json",
+      "manifest_sha256": "74f3ae366c6fda65801096df548fb1ab58af0a4651d53e6b5fc91da71a0724a6",
+      "phase": "development",
+      "sample_seed": "argon-value-head:development-001",
+      "seed_range": [
+        98200000000,
+        98200000095
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/development/all.jsonl",
+      "tasks_sha256": "19a5a37ad10ae6625de0aef7f30c5e8ec4be3baf0729196d4921d03c3b0229bf"
+    },
+    {
+      "deals": 1008,
+      "games_per_model": 4032,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/gate/manifest.json",
+      "manifest_sha256": "1e34bb5fcd41ee8bd57b03d5ec1b227b7215d781ef72e65e2773cbc97d6e50f9",
+      "phase": "gate",
+      "sample_seed": "argon-value-head:gate-001",
+      "seed_range": [
+        98210000000,
+        98210001007
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/gate/all.jsonl",
+      "tasks_sha256": "df3f395a90db5e8cf320c76a747fbd6ff9679db29f00d64d720066225c9f5568"
+    },
+    {
+      "deals": 1008,
+      "games_per_model": 4032,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/confirmation/manifest.json",
+      "manifest_sha256": "a89f32483ec0586a52f839240d1326d381ab30f541b44811f85788882d7a6004",
+      "phase": "confirmation",
+      "sample_seed": "argon-value-head:confirmation-001",
+      "seed_range": [
+        98220000000,
+        98220001007
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/confirmation/all.jsonl",
+      "tasks_sha256": "8dd1325b505495ed0ac4f46f0a6ac4c7dd6df676c6a0525fbf917660aad7fd8c"
+    }
+  ],
+  "prepared": true,
+  "promotion": false,
+  "runtime": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games",
+    "sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af"
+  },
+  "selection": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/SELECTION.md",
+    "sha256": "b6677c161d582c7656f367b2a96ab967dc0c1fc050f35a530e30979928823e79"
+  },
+  "source_bank": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+  }
+}

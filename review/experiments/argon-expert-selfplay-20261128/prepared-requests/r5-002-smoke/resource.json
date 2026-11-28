@@ -1,0 +1,8 @@
+{
+  "category": "smoke",
+  "format": "lorcana-expert-resource-job/1",
+  "global_cap_seconds": 10800,
+  "job_id": "r5-002-smoke",
+  "max_seconds": 180,
+  "native_max_seconds": 120
+}

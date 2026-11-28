@@ -1,0 +1,58 @@
+{
+  "folder": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/checkpoint-preview-20261115-161239",
+  "port": 8767,
+  "phase": "running",
+  "started_at_unix": 1794777159.3679879,
+  "training_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/output/experiments/second-window-20261115/run-r2",
+  "old_preview_preserved": true,
+  "credential_free_bundle_verified": true,
+  "unit_tests": 34,
+  "server_pid": 33114,
+  "tunnel_pid": 33115,
+  "caffeinate_pid": 33116,
+  "server_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/checkpoint-preview-20261115-161239/server.log",
+  "tunnel_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/checkpoint-preview-20261115-161239/tunnel.log",
+  "url": "https://niagara-adrian-lot-atlanta.trycloudflare.com",
+  "phone_url": "https://niagara-adrian-lot-atlanta.trycloudflare.com/?key=i0uT_s56gP1YRj0vtYh7EfVlEHHIo-vm",
+  "verification": {
+    "observed_at_unix": 1794777633.0237608,
+    "public_games": [
+      {
+        "track": "neural",
+        "checkpoint": "1a99ae847964",
+        "training_games": 149493,
+        "bot_advanced": true,
+        "hidden_hand_protected": true
+      },
+      {
+        "track": "pps",
+        "checkpoint": "cd42045899f5",
+        "training_games": 85527,
+        "bot_advanced": true,
+        "hidden_hand_protected": true
+      },
+      {
+        "track": "voyager",
+        "checkpoint": "d39b22457dac",
+        "training_games": 49490,
+        "bot_advanced": true,
+        "hidden_hand_protected": true
+      }
+    ],
+    "training_same_pids_and_sources": true,
+    "training_progress_since_setup": {
+      "neural": 588,
+      "neural_control": 1756,
+      "pps": 798,
+      "voyager": 366,
+      "switch": 0
+    },
+    "old_site_still_running": true,
+    "new_site_stays_awake": true,
+    "browser_game_verified": true,
+    "unit_tests": 34
+  },
+  "qr_path": "/Users/alexhevier/.codex/visualizations/2026/11/15/01a1e0e2-2643-77c2-96f7-e630a22b336d/trained-bots-phone-qr.png",
+  "screenshot_path": "/Users/alexhevier/.codex/visualizations/2026/11/15/01a1e0e2-2643-77c2-96f7-e630a22b336d/trained-neural-game.jpg",
+  "browser_left_open": true
+}

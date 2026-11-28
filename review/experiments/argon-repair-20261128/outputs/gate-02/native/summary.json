@@ -1,0 +1,49 @@
+{
+  "a": "argon-repair-candidate",
+  "a_score": 0.4880952380952381,
+  "a_wins_by_seat": [
+    85,
+    79
+  ],
+  "b": "accepted-G8",
+  "definitions": {
+    "a_score": "(A wins + draws / 2) / (games won, lost or drawn); errors and unfinished games excluded",
+    "starter_wins": "games won by the side that took the first turn"
+  },
+  "draws": 0,
+  "engine": {
+    "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": true,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "errors": 0,
+  "eval_only": true,
+  "format": "lorcana-rust-eval-summary/1",
+  "games": 336,
+  "games_per_hour": 13053.2710821116,
+  "games_per_worker": [
+    79,
+    88,
+    81,
+    88
+  ],
+  "mean_plies": 122.47321428571429,
+  "per_worker_second": {
+    "games_per_hour": 3271.2239122648834
+  },
+  "replaced_workers": 0,
+  "run": "run.json",
+  "starter_wins": 180,
+  "unfinished": 0,
+  "verify": {
+    "checked": 336,
+    "failed": []
+  },
+  "wall_seconds": 92.666427625,
+  "wins": {
+    "a": 164,
+    "b": 172
+  }
+}

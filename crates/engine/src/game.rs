@@ -8589,6 +8589,6 @@ mod planner_usage;
 mod planner_cardnet;
 mod planner_winning_turn;
 pub use planner_cardnet::{
-    CardnetPending, CardnetPick, CARDNET_HIST_KINDS, CARDNET_HIST_NAMES, CARDNET_NO_POSITION, CARDNET_RULES, CARDNET_RULE_NAMES, CARDNET_STEP_NAMES,
+    CardnetPending, CardnetPick, CardnetMoveV6, CARDNET_HIST_KINDS, CARDNET_HIST_NAMES, CARDNET_NO_POSITION, CARDNET_RULES, CARDNET_RULE_NAMES, CARDNET_STEP_NAMES,
 };
 mod scenario_read;

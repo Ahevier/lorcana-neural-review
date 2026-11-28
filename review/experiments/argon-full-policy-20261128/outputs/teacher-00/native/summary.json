@@ -1,0 +1,49 @@
+{
+  "a": "G8-teacher1024",
+  "a_score": 0.6041666666666666,
+  "a_wins_by_seat": [
+    24,
+    34
+  ],
+  "b": "G8-student64",
+  "definitions": {
+    "a_score": "(A wins + draws / 2) / (games won, lost or drawn); errors and unfinished games excluded",
+    "starter_wins": "games won by the side that took the first turn"
+  },
+  "draws": 0,
+  "engine": {
+    "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": true,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "errors": 0,
+  "eval_only": true,
+  "format": "lorcana-rust-eval-summary/1",
+  "games": 96,
+  "games_per_hour": 5035.775305811379,
+  "games_per_worker": [
+    22,
+    22,
+    25,
+    27
+  ],
+  "mean_plies": 117.80208333333333,
+  "per_worker_second": {
+    "games_per_hour": 1270.7087745088968
+  },
+  "replaced_workers": 0,
+  "run": "run.json",
+  "starter_wins": 48,
+  "unfinished": 0,
+  "verify": {
+    "checked": 96,
+    "failed": []
+  },
+  "wall_seconds": 68.628955625,
+  "wins": {
+    "a": 58,
+    "b": 38
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "actual_lock": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/build-workspace-002/Cargo.lock",
+    "sha256": "c99070cacc589b6e6a7a57e4e0e61a7ea29d24aeef0c260f9676526844d368ea"
+  },
+  "all_versions_sources_checksums_dependencies_unchanged": true,
+  "complete": true,
+  "only_change": {
+    "package_name": [
+      "concept-replay-report",
+      "cardnet-input-path-diagnosis"
+    ]
+  },
+  "source_lock": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/tool-v2/Cargo.lock",
+    "sha256": "b74032b8035df3c565c93131cc4170831bfe1538291457490d76440cb32911e0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "Core",
+  "as_of": "2026-11-14",
+  "source_url": "https://cards.disneylorcana.com/en-US/",
+  "source_path": "references/official-gallery-2026-11-14.html.gz",
+  "source_uncompressed_sha256": "21b585579ae0800c74b7dcfe855512839b957b66750abb4e48691a4568b05fbe",
+  "tournament_rules_url": "https://files.disneylorcana.com/Tournament-Rules-7.14.2026_Update_EN.pdf",
+  "rule": "1.6",
+  "records": {
+    "Strike a Good Match": {
+      "allowed": true,
+      "official_card_identifier": "96/204 EN 3",
+      "official_record": "card_identifier:\"96/204 EN 3\",card_sets:$R[4196]=[$R[4197]={id:\"set3\",name:\"Into the Inklands\"}],culture_invariant_id:532,deck_building_id:\"e41d63dec20f63664cf1d0fa42b721e0f7d72447\",flavor_text:\"Please bring honor to us\\nPlease bring honor to us all\",ink_convertible:!0,ink_cost:2,magic_ink_colors:$R[4198]=[\"EMERALD\"],name:\"Strike a Good Match\",rarity:\"COMMON\",rules_text:\"(A character with cost 2 or more can {E} to play this song for free.) \\n\\nDraw 2 cards, then choose and discard a card.\",searchable_keywords:$R[4199]=[\"Mulan\"],set_rotation_state:\"CoreConstructed\",sort_number:-613,subtypes:$R[4200]=[\"Song\"],",
+      "rotation_state": "CoreConstructed",
+      "contradictory_allowed_until": "2025-09-05"
+    },
+    "Distract": {
+      "allowed": true,
+      "official_card_identifier": "164/204 EN 11",
+      "official_record": "card_identifier:\"164/204 EN 11\",card_sets:$R[1350]=[$R[1351]={id:\"set11\",name:\"Winterspell\"}],culture_invariant_id:2627,deck_building_id:\"efed43f00fc8ef2ffa9a90270aa7a41a14b24f8c\",flavor_text:\"\\\"Be off with you, spirits! Can’t a man enjoy his meal in peace?”\",ink_convertible:!0,ink_cost:2,magic_ink_colors:$R[1352]=[\"SAPPHIRE\"],name:\"Distract\",rarity:\"COMMON\",rules_text:\"Chosen character gets -2 {S} this turn. Draw a card.\",searchable_keywords:$R[1353]=[\"Mickey's Christmas Carol\"],set_rotation_state:\"CoreConstructed\",sort_number:-2595,subtypes:$R[1354]=[],",
+      "rotation_state": "CoreConstructed",
+      "contradictory_allowed_until": "2025-09-05"
+    },
+    "HeiHei - Persistent Presence": {
+      "allowed": true,
+      "official_card_identifier": "43/204 EN 2",
+      "official_record": "card_identifier:\"43/204 EN 2\",card_sets:$R[30833]=[$R[30834]={id:\"set2\",name:\"Rise of the Floodborn\"}],culture_invariant_id:259,deck_building_id:\"a6b5ad0750d9770259ba18ba82b625783ad4c125\",flavor_text:\"Power. Beauty. HeiHei.\",ink_convertible:!0,ink_cost:2,magic_ink_colors:$R[30835]=[\"AMETHYST\"],name:\"HeiHei\",quest_value:1,rarity:\"UNCOMMON\",rules_text:\"\\\\He's Back!\\\\ When this character is banished in a challenge, return this card to your hand.\",searchable_keywords:$R[30836]=[\"Moana\",\"Vaiana\"],set_rotation_state:\"CoreConstructed\",sort_number:-434,strength:2,subtitle:\"Persistent Presence\",subtypes:$R[30837]=[\"Dreamborn\",\"Ally\"],",
+      "rotation_state": "CoreConstructed",
+      "contradictory_allowed_until": "2025-09-05"
+    }
+  }
+}

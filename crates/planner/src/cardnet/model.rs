@@ -392,6 +392,8 @@ pub struct MoveParts {
     pub nums: usize,
     pub actor: usize,
     pub target: usize,
+    /// V6 role-specific entity embedding blocks (none in legacy contracts).
+    pub roles: usize,
     pub len: usize,
 }
 
@@ -405,6 +407,18 @@ impl CardNetConfig {
     }
 
     /// The card layer's input: [e_h; sum_a e_a; n_abilities].
+    /// The serialized move contract. Zero means a synthetic/custom numeric layout.
+    pub fn moves_version(&self) -> u8 {
+        if self.move_nums == super::move_nums_v6() { super::MOVES_V6 }
+        else if self.move_nums == super::move_nums(false) { crate::az::MOVES_V4 }
+        else if self.move_nums == super::move_nums(true) { crate::az::MOVES_V5 } else { 0 }
+    }
+    /// Only these entries are numeric inputs. V6's remaining entries are entity references.
+    pub fn numeric_move_nums(&self) -> usize {
+        if self.moves_version() == super::MOVES_V6 { super::v6_numeric_nums() } else { self.move_nums }
+    }
+    pub fn move_roles(&self) -> usize { if self.moves_version() == super::MOVES_V6 { super::V6_ROLES } else { 0 } }
+
     pub fn card_in(&self) -> usize {
         2 * self.d_tok + 1
     }
@@ -443,9 +457,10 @@ impl CardNetConfig {
     pub fn move_parts(&self) -> MoveParts {
         let cards = self.n_kinds;
         let nums = cards + MOVE_CARDS * self.d_card;
-        let actor = nums + self.move_nums;
+        let actor = nums + self.numeric_move_nums();
         let target = actor + self.d_ent;
-        MoveParts { cards, nums, actor, target, len: target + self.d_ent }
+        let roles = target + self.d_ent;
+        MoveParts { cards, nums, actor, target, roles, len: roles + self.move_roles() * self.d_ent }
     }
 
     /// The sizes the shared types fix (`ENTITY_DYN`, `N_ZONES`, kinds as u8) and nonzero widths.
@@ -693,6 +708,7 @@ fn check_obs(cfg: &CardNetConfig, obs: &Obs, moves: &[MoveObs]) {
         assert!(usize::from(m.kind) < cfg.n_kinds, "move kind {} for a network of {} kinds", m.kind, cfg.n_kinds);
         assert_eq!(m.nums.len(), cfg.move_nums, "a move of {} numbers for a network that reads {}", m.nums.len(), cfg.move_nums);
         assert!(ok(m.actor) && ok(m.target), "a move names an entity beyond the {ne} entities: {m:?}");
+        if cfg.moves_version() == super::MOVES_V6 { super::check_v6_roles(m, ne).expect("valid V6 participant references"); }
     }
 }
 
@@ -843,6 +859,28 @@ impl CardNet<f32> {
         Ok(net)
     }
 
+    /// Expand a legacy V4 actor to the versioned V6 contract. New method and role
+    /// inputs start at zero; old learned arrays and actor/target columns are preserved.
+    /// Removing arbitrary list-choice bits is an intentional input change, so the
+    /// migrated actor is a new baseline and must be evaluated against original G8.
+    pub fn migrate_moves_v6(&self) -> Result<CardNet<f32>, String> {
+        if self.cfg.moves_version() == super::MOVES_V6 { return Ok(self.clone()); }
+        if self.cfg.moves_version() != crate::az::MOVES_V4 { return Err("V6 migration requires a V4 source actor".into()); }
+        let mut cfg=self.cfg.clone(); cfg.move_nums=super::move_nums_v6();
+        let layout=Layout::new(&cfg,&self.reader);
+        let mut out=CardNet { cfg,reader:self.reader.clone(),graph_sha256:self.graph_sha256.clone(),vocabulary:self.vocabulary.clone(),params:vec![0.0;layout.len()],layout };
+        for name in self.arrays() {
+            let k=Layout::index(name).unwrap();
+            if k!=UM { out.params[out.layout.range(k)].copy_from_slice(&self.params[self.layout.range(k)]); }
+        }
+        let p=self.cfg.p;let a=self.cfg.move_parts();let b=out.cfg.move_parts();
+        let src=&self.params[self.layout.range(UM)];let dst=&mut out.params[out.layout.range(UM)];
+        dst[..a.actor*p].copy_from_slice(&src[..a.actor*p]);
+        dst[b.actor*p..(b.actor+self.cfg.d_ent)*p].copy_from_slice(&src[a.actor*p..(a.actor+self.cfg.d_ent)*p]);
+        dst[b.target*p..(b.target+self.cfg.d_ent)*p].copy_from_slice(&src[a.target*p..(a.target+self.cfg.d_ent)*p]);
+        Ok(out)
+    }
+
     /// Writes `path` (the JSON header) and its `.bin` (the same name with .bin) and returns the header. `extra` keys
     /// (a training record, made_by, ...) follow the network's own, which they may not replace.
     pub fn save(&self, path: &Path, extra: Vec<(String, J)>) -> Result<J, String> {
@@ -874,6 +912,7 @@ impl CardNet<f32> {
             ("bin".into(), J::Str(bin_name)),
             ("bin_sha256".into(), J::Str(sha256_hex(&blob))),
         ];
+        if self.cfg.moves_version() == super::MOVES_V6 { h.push(("move_contract".into(), J::str(super::MOVE_CONTRACT_V6))); }
         for (k, v) in extra {
             if h.iter().any(|(key, _)| *key == k) {
                 return Err(format!("extra header key {k:?} is one of the network's own"));
@@ -901,6 +940,9 @@ impl CardNet<f32> {
         };
         let cfg = CardNetConfig::from_json(header.get("config").ok_or_else(|| err("no config".into()))?).map_err(err)?;
         cfg.validate().map_err(err)?;
+        if cfg.moves_version() == super::MOVES_V6 && header.get("move_contract").and_then(|v|v.as_str()) != Some(super::MOVE_CONTRACT_V6) {
+            return Err(err("V6 model missing its explicit move_contract stamp".into()));
+        }
         if let Some(z) = header.get("zone_scale") {
             if z.as_f64() != Some(ZONE_SCALE) {
                 return Err(err(format!("zone_scale {z}; this build computes {ZONE_SCALE}")));
@@ -1758,11 +1800,16 @@ fn forward_one<T: Real>(net: &CardNet<T>, cards: &Cards<T>, obs: &Obs, moves: &[
                 add(pre, cards.tab(P_SLOT + s, card));
             }
         }
-        add_rows_f32(pre, &m.nums, &um[mp.nums * p..], p);
+        add_rows_f32(pre, &m.nums[..cfg.numeric_move_nums()], &um[mp.nums * p..], p);
         for (e, part) in [(m.actor, mp.actor), (m.target, mp.target)] {
             if e != NO_ENTITY {
                 let e = usize::from(e);
                 add_rows(pre, &w.he[e * de..(e + 1) * de], &um[part * p..], p);
+            }
+        }
+        if cfg.moves_version() == super::MOVES_V6 {
+            for (role,e) in super::v6_participants(m) {
+                add_rows(pre, &w.he[e*de..(e+1)*de], &um[(mp.roles+role*de)*p..],p);
             }
         }
         let mut l = T::ZERO;
@@ -1862,12 +1909,19 @@ fn backward_one<T: Real>(net: &CardNet<T>, prep: &Prep<T>, cards: &Cards<T>, obs
                 add(cg.dtab_mut(P_SLOT + s, cards.l(card)), &w.dpre);
             }
         }
-        grad_rows_f32(&mut g[o[UM] + mp.nums * p..], &m.nums, &w.dpre, p);
+        grad_rows_f32(&mut g[o[UM] + mp.nums * p..], &m.nums[..cfg.numeric_move_nums()], &w.dpre, p);
         for (e, part) in [(m.actor, mp.actor), (m.target, mp.target)] {
             if e != NO_ENTITY {
                 let e = usize::from(e);
                 grad_rows(&mut g[o[UM] + part * p..], &w.he[e * de..(e + 1) * de], &w.dpre, p);
                 back_rows(&mut w.dhe[e * de..(e + 1) * de], &w.dpre, &prep.t[UM], md, part);
+            }
+        }
+        if cfg.moves_version() == super::MOVES_V6 {
+            for (role,e) in super::v6_participants(m) {
+                let part=mp.roles+role*de;
+                grad_rows(&mut g[o[UM]+part*p..],&w.he[e*de..(e+1)*de],&w.dpre,p);
+                back_rows(&mut w.dhe[e*de..(e+1)*de],&w.dpre,&prep.t[UM],md,part);
             }
         }
         add(&mut w.du, &w.dpre);
@@ -2519,6 +2573,7 @@ pub struct CardNetEval {
     pol: Blocks,
     act: Blocks,
     tgt: Blocks,
+    roles: Vec<Blocks>,
     zero_p: Vec<f32>,
     /// w_p, zero-padded to whole blocks (`Blocks::relu_dot` reads whole blocks).
     wp: Vec<f32>,
@@ -2544,7 +2599,8 @@ pub struct EvalScratch {
     /// (bit 1: actor, bit 2: target).
     act: Vec<f32>,
     tgt: Vec<f32>,
-    done: Vec<u8>,
+    done: Vec<u16>,
+    role_proj: Vec<f32>,
     bias: Vec<f32>,
     tmp: Vec<f32>,
 }
@@ -2789,7 +2845,7 @@ impl CardNetEval {
         let cfg = net.cfg.clone();
         let (dt, dc, de, dk, dq, dpk, h1n, h2n, p) =
             (cfg.d_tok, cfg.d_card, cfg.d_ent, cfg.d_known, cfg.d_pend, cfg.d_pick, cfg.h1, cfg.h2, cfg.p);
-        let (ns, nd, nk, nz, mn) = (cfg.n_scalars, cfg.n_dyn, cfg.n_kinds, cfg.n_zones, cfg.move_nums);
+        let (ns, nd, nk, nz, mn) = (cfg.n_scalars, cfg.n_dyn, cfg.n_kinds, cfg.n_zones, cfg.numeric_move_nums());
         let (ep, kp, qp, pp, xp, mp) = (cfg.ent_parts(), cfg.known_parts(), cfg.pend_parts(), cfg.pick_parts(), cfg.x_parts(), cfg.move_parts());
         let n = tokens.len();
         let (pr, ly) = (&net.params, &net.layout);
@@ -2921,6 +2977,7 @@ impl CardNetEval {
         });
         let act = Blocks::new(de, p, |i, out| umrow(mp.actor + i, out));
         let tgt = Blocks::new(de, p, |i, out| umrow(mp.target + i, out));
+        let roles:Vec<Blocks>=(0..cfg.move_roles()).map(|role| Blocks::new(de,p,|i,out|umrow(mp.roles+role*de+i,out))).collect();
         let w2 = &pr[ly.range(W2)];
         let uh = &pr[ly.range(UH)];
         Ok(CardNetEval {
@@ -2947,6 +3004,7 @@ impl CardNetEval {
             pol,
             act,
             tgt,
+            roles,
             zero_p: vec![0.0; p],
             wp: pad_blocks(&pr[ly.range(WP)]),
             emb,
@@ -2976,7 +3034,7 @@ impl CardNetEval {
     pub fn table_bytes(&self) -> usize {
         let vecs = [&self.emb, &self.be, &self.bk, &self.bq, &self.bpk, &self.b1, &self.b2, &self.wv, &self.bp, &self.wp];
         let blocks = [&self.ent, &self.known, &self.pend, &self.pick, &self.l1, &self.w2, &self.uh, &self.pol, &self.act, &self.tgt];
-        4 * vecs.iter().map(|v| v.len()).sum::<usize>() + blocks.iter().map(|b| b.bytes()).sum::<usize>()
+        4 * vecs.iter().map(|v| v.len()).sum::<usize>() + blocks.iter().map(|b| b.bytes()).sum::<usize>() + self.roles.iter().map(|b|b.bytes()).sum::<usize>()
     }
 
     /// The value (mover's side, in [-1, 1]) of `obs` and one logit per move (a work space per thread, reused).
@@ -3199,11 +3257,12 @@ impl CardNetEval {
         s.done.resize(ne, 0);
         s.act.resize(ne * p, 0.0);
         s.tgt.resize(ne * p, 0.0);
+        s.role_proj.resize(self.roles.len()*ne*p,0.0);
         logits.clear();
         for m in moves {
             s.bias.clear();
             s.bias.extend_from_slice(&s.u);
-            for (e, bit) in [(m.actor, 1u8), (m.target, 2u8)] {
+            for (e, bit) in [(m.actor, 1u16), (m.target, 2u16)] {
                 if e == NO_ENTITY {
                     continue;
                 }
@@ -3220,6 +3279,17 @@ impl CardNetEval {
                 let src = if bit == 1 { &s.act } else { &s.tgt };
                 add(&mut s.bias, &src[e * p..(e + 1) * p]);
             }
+            if self.cfg.moves_version()==super::MOVES_V6 {
+                for (role,e) in super::v6_participants(m) {
+                    let bit=1u16<<(role+2);let start=(role*ne+e)*p;
+                    if s.done[e]&bit==0 {
+                        s.nz.clear();s.nz.push_nonzeros(0,&s.he[e*de..(e+1)*de]);
+                        self.roles[role].affine(&self.zero_p,s.nz.get(),&mut s.tmp);
+                        s.role_proj[start..start+p].copy_from_slice(&s.tmp);s.done[e]|=bit;
+                    }
+                    add(&mut s.bias,&s.role_proj[start..start+p]);
+                }
+            }
             s.nz.clear();
             s.nz.push(usize::from(m.kind), 1.0);
             for (slot, &card) in m.cards.iter().enumerate() {
@@ -3227,7 +3297,7 @@ impl CardNetEval {
                     s.nz.push(nk + slot * n + self.card_row(card), 1.0);
                 }
             }
-            s.nz.push_nonzeros(self.rows.m_nums, &m.nums);
+            s.nz.push_nonzeros(self.rows.m_nums, &m.nums[..self.cfg.numeric_move_nums()]);
             logits.push(self.pol.relu_dot(&s.bias, s.nz.get(), &self.wp));
         }
     }

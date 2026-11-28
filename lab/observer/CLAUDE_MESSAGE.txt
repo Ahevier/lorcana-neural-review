@@ -1,0 +1,7 @@
+Codex is building the dashboard in observer/. Please read DISCOVERY_HANDOFF.md and observer/TELEMETRY.md and use them as the plan going forward
+
+Keep finishing the known Core fixes and connecting deck search to Rust in parallel. Emit the agreed telemetry from future run sources so I can follow the learning, exact deck changes, matchups and tested interactions. Preserve the active runs and leave the dashboard to Codex
+
+Your proposed loop mostly matches this. Please verify what the 252 pairs actually demonstrated before calling them confirmed combos. Keep historical opponents, but don't require a new deck to beat every past winner. Preserve exploration and revisit unfamiliar decks before cutting them permanently
+
+Run the final engine checks and a small end to end discovery test before a longer run. Show real deck descendants and comparisons in the dashboard, with honest empty states where nothing has been discovered yet. Keep held out results out of training and selection. No new open ended audit round

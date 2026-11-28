@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "deck_mutations": false,
+  "manifest": {
+    "deals": 96,
+    "deck_mutations": false,
+    "evaluation_games": 384,
+    "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/teacher/all.jsonl",
+    "pair_player_game_appearances": {
+      "Amber/Amethyst": 32,
+      "Amber/Emerald": 32,
+      "Amber/Ruby": 32,
+      "Amber/Steel": 32,
+      "Amethyst/Ruby": 32,
+      "Amethyst/Sapphire": 32,
+      "Amethyst/Steel": 32,
+      "Emerald/Ruby": 32,
+      "Emerald/Sapphire": 32,
+      "Emerald/Steel": 32,
+      "Ruby/Sapphire": 32,
+      "Sapphire/Steel": 32
+    },
+    "role": "promotion_gate",
+    "sample_seed": "argon-full-policy:teacher-001",
+    "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+    "seed_range": [
+      98150000000,
+      98150000095
+    ],
+    "selfplay_games": 192,
+    "sha256": "299c3d6e10e449c0e30ae93f7bddfe92362edff1029a416ecbf695052e8eb6cd",
+    "source_lists": 154,
+    "tasks": 192
+  },
+  "model": {
+    "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 135,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412"
+  },
+  "promotion": false,
+  "runtime_sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af"
+}

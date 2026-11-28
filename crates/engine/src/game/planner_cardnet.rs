@@ -899,3 +899,100 @@ impl Game {
             .count()
     }
 }
+
+
+/// Public move participants for CardNet V6. Bits match planner's V6_ROLE_NAMES:
+/// origin, first base, second base, singer, already-chosen singer, cost, source, selected.
+/// Reads only visible board identities and explicit move/payment parameters.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct CardnetMoveV6 {
+    pub roles: [u8; MAX_SLOTS],
+    /// 0 cast,1 shift,2 duo,3 sing,4 sing-all,5 together,255 not a play.
+    pub method: u8,
+    pub exerted: bool,
+    /// 0 hand,1 discard,2 under,3 deck,255 not a play.
+    pub zone: u8,
+    pub permission_exerted: bool,
+    /// A public discard card spent as this permission play's alternate cost.
+    pub cost_card: Option<u16>,
+}
+impl Game {
+    pub fn cardnet_move_v6(&self, mv: Move) -> CardnetMoveV6 {
+        let mut o = CardnetMoveV6 { roles: [0; MAX_SLOTS], method: 255, exerted: false, zone: 255,
+            permission_exerted: false, cost_card: None };
+        let add = |o: &mut CardnetMoveV6, slot: u8, role: usize| {
+            if (slot as usize) < MAX_SLOTS && self.occupied[slot as usize] { o.roles[slot as usize] |= 1u8 << role; }
+        };
+        let how = match mv {
+            Move::Play { how, .. } => { o.zone = 0; Some(how) },
+            Move::PlayRule { zone, how, perm, cost, .. } => {
+                o.zone = zone;
+                if zone == 2 { if let Some((src, _)) = self.under_origin(perm & 0x3f) { add(&mut o, src, 0); } }
+                if perm & 0xc0 == 0x40 {
+                    if let Some(r) = self.play_perms.get((perm & 0x3f) as usize) {
+                        o.permission_exerted = r.forced;
+                        let slot = r.source;
+                        if (slot as usize) < MAX_SLOTS && self.occupied[slot as usize] && self.slots[slot as usize].seq == r.source_seq {
+                            add(&mut o, slot, 6);
+                        }
+                    }
+                }
+                if cost < 0x80 { o.cost_card = self.zone_card(self.active, 1, cost); }
+                Some(how)
+            },
+            _ => None,
+        };
+        let mut payment_how = how;
+        if payment_how.is_none() {
+            match self.pending {
+                Pending::ShiftCost { how, zone, perm, .. } => {
+                    payment_how = Some(how); o.zone = zone;
+                    if zone == 2 { if let Some((src, _)) = self.under_origin(perm & 0x3f) { add(&mut o, src, 0); } }
+                    if perm & 0xc0 == 0x40 {
+                        if let Some(r) = self.play_perms.get((perm & 0x3f) as usize) {
+                            o.permission_exerted = r.forced;
+                            let slot=r.source;
+                            if (slot as usize)<MAX_SLOTS && self.occupied[slot as usize] && self.slots[slot as usize].seq==r.source_seq { add(&mut o,slot,6); }
+                        }
+                    }
+                },
+                Pending::Drops { mv: inner, .. } => match inner {
+                    Move::Play { how, .. } | Move::PlayRule { how, .. } => {
+                        // The nested direct play has a How, so this accessor does not
+                        // recurse into Pending::Drops again. Reuse every origin/cost/permission fact.
+                        o=self.cardnet_move_v6(inner);payment_how=Some(how);
+                    },
+                    _ => {},
+                },
+                Pending::Look if self.frame.lk_stage == PR_CHOICE => {
+                    if let Move::Choose(k) = mv {
+                        if let Some(spec) = self.db.lab.ops.get(self.frame.ip as usize).and_then(|op| self.rv_spec(op.ext)) {
+                            if let Some(p) = self.pr_options(&spec, self.frame.lk_player).get(k as usize) {
+                                payment_how=Some(p.how); o.zone=match p.zone { 1=>0,2=>1,_=>3 };
+                                for slot in 0..MAX_SLOTS { if p.singers & (1u64 << slot) != 0 { add(&mut o, slot as u8, 3); } }
+                            }
+                        }
+                    }
+                },
+                _ => {},
+            }
+        }
+        if let Some(how) = payment_how {
+            match how {
+                How::Cast { exerted } => { o.method=0; o.exerted=exerted; },
+                How::Shift { onto, exerted } => { o.method=1; o.exerted=exerted; add(&mut o,onto,1); },
+                How::Duo { a,b } => { o.method=2; add(&mut o,a,1); add(&mut o,b,2); },
+                How::Sing { a,b,c } => { o.method=3; for s in [a,b,c] { add(&mut o,s,3); } },
+                How::SingAll => { o.method=4; for slot in self.controlled_slots(self.active).filter(|s|self.can_sing(*s as u8)) { add(&mut o,slot as u8,3); } },
+                How::Together => { o.method=5; },
+            }
+        }
+        if self.pending == Pending::Singers {
+            o.method=5;o.zone=match self.trail.sing_zone { 0|1=>0,2=>1,_=>3 };
+            for slot in 0..MAX_SLOTS { if self.trail.sing_chosen & (1u64 << slot) != 0 { add(&mut o,slot as u8,4); } }
+            if let Move::Choose(k) = mv { if k < MAX_SLOTS as u16 { add(&mut o,k as u8,3); } }
+        }
+        if let Some(p) = self.cardnet_resolving() { if let Some(src)=p.source { add(&mut o,src,6); } }
+        o
+    }
+}

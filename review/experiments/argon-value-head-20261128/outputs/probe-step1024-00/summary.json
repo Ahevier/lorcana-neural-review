@@ -1,0 +1,98 @@
+{
+  "automatic_long_run": false,
+  "by_kind": {
+    "proof": {
+      "canonical_raw_probability_mean": 0.4430456173529045,
+      "cases": 96,
+      "guard_overrides": 18,
+      "live_raw_probability_mean": 0.4430403611720328,
+      "mean_score": 1.0,
+      "mean_unguarded_score": 0.8125,
+      "outside_pair_untested_neutral": 0,
+      "raw_probability_metric": "certified_set_probability_mass"
+    },
+    "verified_teacher": {
+      "canonical_raw_probability_mean": 0.4739716384099034,
+      "cases": 83,
+      "guard_overrides": 0,
+      "live_raw_probability_mean": 0.4739735781652777,
+      "mean_score": 0.5060240963855421,
+      "mean_unguarded_score": 0.5060240963855421,
+      "outside_pair_untested_neutral": 9,
+      "raw_probability_metric": "preferred_pair_conditional_probability"
+    }
+  },
+  "complete": true,
+  "completed_cases": 179,
+  "deck_mutations": false,
+  "deck_search": false,
+  "errors": 0,
+  "expected_cases": 179,
+  "format": "lorcana-value-head-development-probe/1",
+  "identity": {
+    "candidate": {
+      "bin_sha256": "8bfa0a3b6571191273cbe8f37c17672bb5e642b4591a49e544b0b0a56191cf90",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "e093f8b65087941d3265feae2f07708029b9467ae279f6453d6b92bec4da0443",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-1024/net.json"
+    },
+    "case_file_sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c",
+    "case_manifest_sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e",
+    "critic": {
+      "bin_sha256": "8bfa0a3b6571191273cbe8f37c17672bb5e642b4591a49e544b0b0a56191cf90",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "e093f8b65087941d3265feae2f07708029b9467ae279f6453d6b92bec4da0443",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-1024/net.json"
+    },
+    "engine": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "g8": {
+      "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json"
+    },
+    "initialization": {
+      "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json"
+    },
+    "original_source_run_sha256": "28ed207b427c0359fd7836a48b47e14c2c165f423d40d262d441795dc3dddb49",
+    "original_source_summary_sha256": "7b8f078010288aca93205a8b036003fa20461e8bbe69a23709e6d10ecab7f83e",
+    "settings": {
+      "cpuct": 0.75,
+      "critic": "candidate:self",
+      "fpu": 0.20000000298023224,
+      "guard_depth": 32,
+      "guard_nodes": 1024,
+      "guard_version": "certified-winning-turn/2",
+      "known_worlds": 1,
+      "mulligan": "originalG8 value:4,4,32",
+      "noise": false,
+      "per_case_seed": 98080000000,
+      "sims": 64,
+      "temperature_moves": 0
+    },
+    "shard_index": 0,
+    "shards": 1
+  },
+  "mean_score": 0.770949720670391,
+  "mean_unguarded_score": 0.6703910614525139,
+  "promotion": false,
+  "replay_failures": 0,
+  "score_semantics": "proof:membership in whole certified root set=1 else0; verifiedpair:preferred+1,nonpreferred-1,outsidepair0untested",
+  "stop_reason": "complete",
+  "strength_claim": false,
+  "valid": true,
+  "wall_seconds": 1.6812521249999999
+}

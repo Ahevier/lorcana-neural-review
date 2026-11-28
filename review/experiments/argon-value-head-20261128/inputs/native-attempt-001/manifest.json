@@ -1,0 +1,27 @@
+{
+  "failed_job": "r4-001-native-build",
+  "files": [
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner/src/bin/chain_value_head_fit.rs",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/native-attempt-001/chain_value_head_fit.rs",
+      "sha256": "c1ae97492a66e52c37ace2bdff35fded932545d9bec1c7af1209911c381c46e7"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner/src/bin/chain_value_head_probe.rs",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/native-attempt-001/chain_value_head_probe.rs",
+      "sha256": "aed3292cf445660bca8c83be367f30408ff5f385004e07d4399faa7e52562ae9"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/source-manifest.json",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/native-attempt-001/source-manifest.json",
+      "sha256": "9589fd2c0d3a18a31ac535be9e42c8dba23c0c5438aa5d547a9a3a563bb394c9"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/build_value_heads.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/native-attempt-001/build_value_heads.py",
+      "sha256": "6e00b00b612216c4e21a0fc88a937b2e87a4645e75cd6e50b2bfedd08c94d79d"
+    }
+  ],
+  "change_reason": "fixture-only json macro parentheses",
+  "production_recipe_changes": false
+}

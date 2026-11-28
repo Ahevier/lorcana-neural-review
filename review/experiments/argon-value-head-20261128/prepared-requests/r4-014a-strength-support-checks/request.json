@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_strength_support.py",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/strength-support-checks-001"
+  ],
+  "automatic_long_run": false,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs",
+  "deck_mutations": false,
+  "deck_search": false,
+  "id": "r4-014a-strength-support-checks",
+  "immutable_paths": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/strength_eval.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_strength_eval.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_strength_support.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/teacher_check.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/lifecycle.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/fit_validation.py"
+  ],
+  "kind": "read_only",
+  "promote": false,
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+  "timeout_seconds": 360
+}

@@ -1,0 +1,53 @@
+{
+  "prepared": true,
+  "authorized_by_root": true,
+  "phase": "gate",
+  "games": 4032,
+  "shards": 12,
+  "games_per_shard": 336,
+  "distinct_deal_clusters": 1008,
+  "candidate": {
+    "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+    "net_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2"
+  },
+  "requests": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/060-argon-gate-00.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/061-argon-gate-01.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/062-argon-gate-02.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/063-argon-gate-03.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/064-argon-gate-04.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/065-argon-gate-05.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/066-argon-gate-06.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/067-argon-gate-07.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/068-argon-gate-08.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/069-argon-gate-09.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/070-argon-gate-10.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/requests/071-argon-gate-11.json"
+  ],
+  "confirmation_started": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "promotion": false
+}

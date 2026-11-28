@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "-m",
+    "unittest",
+    "-v"
+  ],
+  "complete": true,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab",
+  "deck_mutations": false,
+  "promotion": false,
+  "seconds": 209.241,
+  "tests": 3356
+}

@@ -1,0 +1,121 @@
+{
+  "by_ink_pair": {
+    "Amber/Amethyst": {
+      "draws": 0,
+      "games": 336,
+      "losses": 157,
+      "score": 0.5327380952380952,
+      "wins": 179
+    },
+    "Amber/Emerald": {
+      "draws": 0,
+      "games": 336,
+      "losses": 148,
+      "score": 0.5595238095238095,
+      "wins": 188
+    },
+    "Amber/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 152,
+      "score": 0.5476190476190477,
+      "wins": 184
+    },
+    "Amber/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 131,
+      "score": 0.6101190476190477,
+      "wins": 205
+    },
+    "Amethyst/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 150,
+      "score": 0.5535714285714286,
+      "wins": 186
+    },
+    "Amethyst/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 152,
+      "score": 0.5476190476190477,
+      "wins": 184
+    },
+    "Amethyst/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 148,
+      "score": 0.5595238095238095,
+      "wins": 188
+    },
+    "Emerald/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 233,
+      "score": 0.30654761904761907,
+      "wins": 103
+    },
+    "Emerald/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 144,
+      "score": 0.5714285714285714,
+      "wins": 192
+    },
+    "Emerald/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 135,
+      "score": 0.5982142857142857,
+      "wins": 201
+    },
+    "Ruby/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 209,
+      "score": 0.37797619047619047,
+      "wins": 127
+    },
+    "Sapphire/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 195,
+      "score": 0.41964285714285715,
+      "wins": 141
+    }
+  },
+  "by_start": {
+    "first": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 849,
+      "score": 0.5788690476190477,
+      "wins": 1167
+    },
+    "second": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 1105,
+      "score": 0.45188492063492064,
+      "wins": 911
+    }
+  },
+  "complete": true,
+  "games_per_hour": 12347.250322439671,
+  "native_wall_seconds": 1175.581576541,
+  "no_new_games": true,
+  "overall": {
+    "draws": 0,
+    "games": 4032,
+    "losses": 1954,
+    "score": 0.5153769841269841,
+    "wins": 2078
+  },
+  "reporting_only": true,
+  "scope": "fixed twelve supplied ink pairs; descriptive outcomes, not separate improvement/strategy hypothesis tests",
+  "source_score": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/analysis/gate-score.json",
+    "sha256": "39efa8097c6ac84bb56753b8c3a3ab9eee08d0e4844ba2394e4c51c0b51d6902"
+  }
+}

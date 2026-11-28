@@ -1,0 +1,54 @@
+{
+  "automatic_long_run": false,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-003-policy-only-fit/command.json",
+    "sha256": "1ba8c5a86b498e7f64f83cec028f11973199ad35bacce4d76ce4e3fc3d5dcf2f"
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "finite_weights": true,
+  "format": "lorcana-policy-only-generic-fit/1",
+  "header": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.json",
+    "sha256": "24db408ec52d253e8b16e2a425c079aef8741d1c295888132219bd4099fd29c7"
+  },
+  "identity": {
+    "bin_sha256": "746bb709dcd263ce88ac63ee502780bce0d7ceb5742e93e5a471273779651f63",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.json",
+    "net_sha256": "24db408ec52d253e8b16e2a425c079aef8741d1c295888132219bd4099fd29c7"
+  },
+  "policy_ce": true,
+  "promotion": false,
+  "stats": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/train.stats.json",
+    "sha256": "87e8efd808023af7fdb45b6ef2fed3c063aa7ee10f51f81819dde9853fca9a0e"
+  },
+  "steps": 2130,
+  "total_draws": 1090560,
+  "value_weight": 0,
+  "weights": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.bin",
+    "sha256": "746bb709dcd263ce88ac63ee502780bce0d7ceb5742e93e5a471273779651f63"
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "automatic_long_run": false,
+  "candidate": {
+    "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+    "net_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2"
+  },
+  "candidates": [
+    {
+      "eligibility": {
+        "eligible": false,
+        "guarded_proof_drop_case_ids": [],
+        "pair_conditional_probability_gain_over_initial": -0.00022028382081507036,
+        "proof_only": false,
+        "reasons": [
+          "guarded pair score is below original G8",
+          "guarded pair score is below migrated initialization"
+        ],
+        "unguarded_proof_score_gain_over_initial": 31
+      },
+      "identity": {
+        "bin_sha256": "2c56089eb8128e3a102babc50699d53bc31d841b007125a47982e315c763541e",
+        "config": {
+          "d_card": 48,
+          "d_ent": 64,
+          "d_known": 32,
+          "d_pend": 48,
+          "d_pick": 32,
+          "d_tok": 32,
+          "h1": 256,
+          "h2": 128,
+          "move_nums": 188,
+          "n_dyn": 40,
+          "n_kinds": 19,
+          "n_scalars": 235,
+          "n_zones": 5,
+          "p": 64,
+          "seed": 0,
+          "vocab": 5231
+        },
+        "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+        "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0032/net.json",
+        "net_sha256": "dbf78fe1037aafb85c81eecdf17b22fc3d03b2700e197dc313e325a4ced8fa75"
+      },
+      "metrics": {
+        "guarded_pair_score_sum": 50,
+        "guarded_proof_score_sum": 96,
+        "pair_cases": 83,
+        "pair_conditional_probability_mean": 0.4705691518654641,
+        "pair_outside_untested_neutral": 9,
+        "proof_cases": 96,
+        "unguarded_proof_score_sum": 70
+      },
+      "probes": [
+        {
+          "binary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+            "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+          },
+          "command": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/056-argon-probe-step0032/command.json",
+            "sha256": "54c9494cdcbee0bcc36882046ea1466e817f3e8062ff385ca927eb80e56ec086"
+          },
+          "native_cases": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0032-00/cases.jsonl",
+            "sha256": "23f2b78bdecbfd5d4d0555201dded46c29a005aeef48a8b6908bd161b9d83cfb"
+          },
+          "native_run": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0032-00/run.json",
+            "sha256": "6ea1c6c404c58db5e6806630d4964baf610ebf71e5710dcf38c9000dd3a5005e"
+          },
+          "native_summary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0032-00/summary.json",
+            "sha256": "b036200211fe389d12d0318952b43ea5e4a95341becf2de5ab096322e6ab1594"
+          },
+          "wrapper_result": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0032-00-check/result.json",
+            "sha256": "ad5520ff112f1b06ae03b0cbe6dfcc12760c8011cc6a9ac9bc782ae0420d6830"
+          }
+        }
+      ],
+      "step": 32
+    },
+    {
+      "eligibility": {
+        "eligible": true,
+        "guarded_proof_drop_case_ids": [],
+        "pair_conditional_probability_gain_over_initial": 0.0017428312958069347,
+        "proof_only": false,
+        "reasons": [],
+        "unguarded_proof_score_gain_over_initial": 33
+      },
+      "identity": {
+        "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+        "config": {
+          "d_card": 48,
+          "d_ent": 64,
+          "d_known": 32,
+          "d_pend": 48,
+          "d_pick": 32,
+          "d_tok": 32,
+          "h1": 256,
+          "h2": 128,
+          "move_nums": 188,
+          "n_dyn": 40,
+          "n_kinds": 19,
+          "n_scalars": 235,
+          "n_zones": 5,
+          "p": 64,
+          "seed": 0,
+          "vocab": 5231
+        },
+        "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+        "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+        "net_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2"
+      },
+      "metrics": {
+        "guarded_pair_score_sum": 55,
+        "guarded_proof_score_sum": 96,
+        "pair_cases": 83,
+        "pair_conditional_probability_mean": 0.4725322669820861,
+        "pair_outside_untested_neutral": 10,
+        "proof_cases": 96,
+        "unguarded_proof_score_sum": 72
+      },
+      "probes": [
+        {
+          "binary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+            "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+          },
+          "command": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/057-argon-probe-step0064/command.json",
+            "sha256": "861f6fd31ca1054f1176ff60e419896fba745d47418e88a5aca3885bd2144b63"
+          },
+          "native_cases": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0064-00/cases.jsonl",
+            "sha256": "571b4ed193912c4b08a1eca70db80d1b96623bcbd748bc1964f2891365174a92"
+          },
+          "native_run": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0064-00/run.json",
+            "sha256": "5d729c0f80373233ca8e782efba66d4af6d5980cf53ce382d6728ff990218a75"
+          },
+          "native_summary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0064-00/summary.json",
+            "sha256": "3e70dfb7d6c435059dfff4473d1d55cf969c220fcc3fbe16961644efef0ff44f"
+          },
+          "wrapper_result": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0064-00-check/result.json",
+            "sha256": "2c6e8a6204bcdad44e4e0d17be3225a680a74caf6eed0533f9e4eaf66b2ef27d"
+          }
+        }
+      ],
+      "step": 64
+    },
+    {
+      "eligibility": {
+        "eligible": false,
+        "guarded_proof_drop_case_ids": [],
+        "pair_conditional_probability_gain_over_initial": 0.001094527179675675,
+        "proof_only": false,
+        "reasons": [
+          "guarded pair score is below original G8",
+          "guarded pair score is below migrated initialization"
+        ],
+        "unguarded_proof_score_gain_over_initial": 32
+      },
+      "identity": {
+        "bin_sha256": "3f817ee7a8b0548ca5c6ddee5fa59d0e1803fde9a8ac637e6dda47d330b24e83",
+        "config": {
+          "d_card": 48,
+          "d_ent": 64,
+          "d_known": 32,
+          "d_pend": 48,
+          "d_pick": 32,
+          "d_tok": 32,
+          "h1": 256,
+          "h2": 128,
+          "move_nums": 188,
+          "n_dyn": 40,
+          "n_kinds": 19,
+          "n_scalars": 235,
+          "n_zones": 5,
+          "p": 64,
+          "seed": 0,
+          "vocab": 5231
+        },
+        "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+        "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0128/net.json",
+        "net_sha256": "fdbf2766cab4e47fc10a49482c2a3419fcd9edca2e23a10601a8ab2f3fc11ac5"
+      },
+      "metrics": {
+        "guarded_pair_score_sum": 51,
+        "guarded_proof_score_sum": 96,
+        "pair_cases": 83,
+        "pair_conditional_probability_mean": 0.47188396286595485,
+        "pair_outside_untested_neutral": 8,
+        "proof_cases": 96,
+        "unguarded_proof_score_sum": 71
+      },
+      "probes": [
+        {
+          "binary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+            "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+          },
+          "command": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/058-argon-probe-step0128/command.json",
+            "sha256": "c420844a54d5d40174d6a08ffd10ef3af6471e5544fd2a8f08455e66010c1801"
+          },
+          "native_cases": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0128-00/cases.jsonl",
+            "sha256": "36106be2016b4bd896f1b3c771bc0f238867756e63c8f080668a83376e5fa9cc"
+          },
+          "native_run": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0128-00/run.json",
+            "sha256": "59d0d68c3ee470f8c08fee953aca7b8fe12e0703344e847ca53e00bbc675c2ea"
+          },
+          "native_summary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0128-00/summary.json",
+            "sha256": "bfff626018d812cca944a338ee61f7c505636ba97fe7da69a15512e7184a11d5"
+          },
+          "wrapper_result": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-step0128-00-check/result.json",
+            "sha256": "fa581b3d25372131a57401edca01387691030af920084f19f7f8a935d5bb7855"
+          }
+        }
+      ],
+      "step": 128
+    }
+  ],
+  "case_counts": {
+    "proof": 96,
+    "verified_teacher": 83
+  },
+  "case_file": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl",
+    "sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c"
+  },
+  "case_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl.manifest.json",
+    "sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e"
+  },
+  "cases": 179,
+  "complete": true,
+  "controls": {
+    "migrated_initialization": {
+      "identity": {
+        "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+        "config": {
+          "d_card": 48,
+          "d_ent": 64,
+          "d_known": 32,
+          "d_pend": 48,
+          "d_pick": 32,
+          "d_tok": 32,
+          "h1": 256,
+          "h2": 128,
+          "move_nums": 188,
+          "n_dyn": 40,
+          "n_kinds": 19,
+          "n_scalars": 235,
+          "n_zones": 5,
+          "p": 64,
+          "seed": 0,
+          "vocab": 5231
+        },
+        "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+        "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+        "net_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522"
+      },
+      "metrics": {
+        "guarded_pair_score_sum": 52,
+        "guarded_proof_score_sum": 96,
+        "pair_cases": 83,
+        "pair_conditional_probability_mean": 0.4707894356862792,
+        "pair_outside_untested_neutral": 7,
+        "proof_cases": 96,
+        "unguarded_proof_score_sum": 39
+      },
+      "probes": [
+        {
+          "binary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+            "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+          },
+          "command": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/055-argon-probe-init/command.json",
+            "sha256": "c733c16828266570c7605fe0a8edea0e9c3cd2bb1998bc176c9ed981bfa36426"
+          },
+          "native_cases": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/cases.jsonl",
+            "sha256": "cd2a78560484b4eb546b00665f5f10a7cbebd36b41d1663632eaa1ed32fb20f1"
+          },
+          "native_run": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/run.json",
+            "sha256": "7ef50dba883e0102e22db8a66ef4f11544c2a6d3fe984bf884d36d46b323161c"
+          },
+          "native_summary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/summary.json",
+            "sha256": "a2d64629fc019c41fdac1aad42300e4f6d190b7fe305068750b579d4d2eb072a"
+          },
+          "wrapper_result": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00-check/result.json",
+            "sha256": "dc493659520bca91dadd9d18110b18128849f26e6c337faa85ab69d9464a2cad"
+          }
+        }
+      ]
+    },
+    "original_g8": {
+      "identity": {
+        "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+        "config": {
+          "d_card": 48,
+          "d_ent": 64,
+          "d_known": 32,
+          "d_pend": 48,
+          "d_pick": 32,
+          "d_tok": 32,
+          "h1": 256,
+          "h2": 128,
+          "move_nums": 135,
+          "n_dyn": 40,
+          "n_kinds": 19,
+          "n_scalars": 235,
+          "n_zones": 5,
+          "p": 64,
+          "seed": 0,
+          "vocab": 5231
+        },
+        "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+        "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+        "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412"
+      },
+      "metrics": {
+        "guarded_pair_score_sum": 52,
+        "guarded_proof_score_sum": 96,
+        "pair_cases": 83,
+        "pair_conditional_probability_mean": 0.47064170542892797,
+        "pair_outside_untested_neutral": 9,
+        "proof_cases": 96,
+        "unguarded_proof_score_sum": 39
+      },
+      "probes": [
+        {
+          "binary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+            "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+          },
+          "command": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/054-argon-probe-g8/command.json",
+            "sha256": "c1d86ee0aafb5683dbeb2338f340184fc09b391a3450228855553f0be31af3a9"
+          },
+          "native_cases": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/cases.jsonl",
+            "sha256": "33aad71baad25991fe16218e45526354c9a746d0abf724ab3643b4b0e6794167"
+          },
+          "native_run": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/run.json",
+            "sha256": "a5e7914fc9bbe33b821c5967aea073fac55facb2b861ac6f2f92b1c878ccd037"
+          },
+          "native_summary": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/summary.json",
+            "sha256": "eceb4d25d5a89fbe683c2059c20edba6c0a1879dc3c1cbdccf448a536eab5d13"
+          },
+          "wrapper_result": {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00-check/result.json",
+            "sha256": "b93e6e14a6c800700b8e46b55a932fe11ea580ec1f1d24b44efc14efc8fe522a"
+          }
+        }
+      ]
+    }
+  },
+  "criteria": {
+    "empty_pair_cohort": "valid: proof-only candidate requires positive unguarded proof gain; report no pair evidence",
+    "gain": "positive mean canonical within-pair conditional probability gain OR positive unguarded proof-score gain over initialization",
+    "guarded_pair": "summed guarded pair score >= both original G8 and migrated initialization",
+    "guarded_proof": "no per-case score below original G8",
+    "interpretation": "development proxies only; no CE/global raw argmax selection; fresh games establish strength",
+    "rank": "greatest summed guarded pair score, then mean canonical within-pair probability, then earliest step"
+  },
+  "decision_before_fresh_gate": true,
+  "decision_written_utc": "2026-11-28T07:46:46.716485+00:00",
+  "deck_mutations": false,
+  "deck_search": false,
+  "fit": {
+    "binary": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_onpolicy_fit_v3",
+      "sha256": "ad81fb6e2705222452ccb0f668f8883818041fa71dc3707af234dd8aff392ee4"
+    },
+    "command": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/prepared-requests/052-argon-first-bounded-fit/command.json",
+      "sha256": "6d81a4c123c2cd2b245c82abd47171abb5e13fffb769d29856c48878523890ef"
+    },
+    "result": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/result.json",
+      "sha256": "f7b9d81bc269a3ea99adea99e420460459d8dcb5ce9752e00641dfea1f4d36a4"
+    },
+    "wrapper_result": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001-check/result.json",
+      "sha256": "52aba4ee3a616af163f57150bc4c08f5f62deabb9025ef7b3ec97e42ff29b641"
+    }
+  },
+  "format": "lorcana-argon-repair-development-selection/1",
+  "fresh_gate_passed": false,
+  "fresh_gate_started": false,
+  "gameplay_strength_claim": false,
+  "promotion": false,
+  "selected_eligibility": {
+    "eligible": true,
+    "guarded_proof_drop_case_ids": [],
+    "pair_conditional_probability_gain_over_initial": 0.0017428312958069347,
+    "proof_only": false,
+    "reasons": [],
+    "unguarded_proof_score_gain_over_initial": 33
+  },
+  "selected_metrics": {
+    "guarded_pair_score_sum": 55,
+    "guarded_proof_score_sum": 96,
+    "pair_cases": 83,
+    "pair_conditional_probability_mean": 0.4725322669820861,
+    "pair_outside_untested_neutral": 10,
+    "proof_cases": 96,
+    "unguarded_proof_score_sum": 72
+  },
+  "selected_step": 64,
+  "selection_protocol": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/SELECTION.md",
+    "sha256": "c0004057f82cbe63819fcac4948b57313177259b0829f757ef65c8861f8448c8"
+  },
+  "selection_source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/select_candidate.py",
+    "sha256": "1c421344a655900599e7ce463090f9220c946ea74a24c7b005fd31ec06daeec9"
+  },
+  "status": "selected",
+  "valid": true
+}

@@ -1,0 +1,20 @@
+{
+  "all_development_games": 1536,
+  "all_proof_models": 5,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-r6-090-fixed-selection/command.json",
+    "sha256": "f4dfb20b1c6f61b95fa6d69797e32c41da5ae05db4012f1b4513a812b39499f8"
+  },
+  "immutable_files": 2255,
+  "launched": false,
+  "prepared": true,
+  "proof_cases_per_model": 179,
+  "request": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-r6-090-fixed-selection/request.json",
+    "sha256": "21d8d89ae106261842ab86793e836b9ad192acb88411c23f3008c2014a5502a7"
+  },
+  "resource": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-r6-090-fixed-selection/resource.json",
+    "sha256": "707cf6c5df5cdffe1a3c118055252048c4f19a70de5ed05d7570d4d185b01294"
+  }
+}

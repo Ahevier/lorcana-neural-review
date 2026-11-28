@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_interfaces.py",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/interface-checks-002"
+  ],
+  "automatic_long_run": false,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs",
+  "deck_mutations": false,
+  "deck_search": false,
+  "id": "r4-006-interface-checks-retry",
+  "immutable_paths": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_select_games_candidate.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_prepare_learning_command.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_core_runtime_binding.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/development_eval.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_fit_validation.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_interfaces.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/teacher_check.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_development_eval.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/fit_validation.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/select_games_candidate.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/test_runtime_composition.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/prepare_learning_command.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/lifecycle.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/build-checks-002/result.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_fit",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_probe",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/core-runtime-binding.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/CORE_BINDING.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/paired_pilot_effect_v2.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/onpolicy_supervised_job.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/prepare_fixed_tasks.py"
+  ],
+  "kind": "read_only",
+  "promote": false,
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+  "timeout_seconds": 360
+}

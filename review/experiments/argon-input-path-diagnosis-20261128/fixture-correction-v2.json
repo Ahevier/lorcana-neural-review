@@ -1,0 +1,9 @@
+{
+  "format": "lorcana-input-fixture-correction/1",
+  "new_source_sha256": "f1157a82d9edb1fd7e02f0ae193ae6ccc959830596437526b8baa048c9ce7255",
+  "only_source_change": "fixture character name",
+  "original_source_sha256": "1cb8ba7a38cec844a02b6157695e800a9fa266cc408f9acd66986df1290fcfe7",
+  "reason": "First attempt failed before encoding because Goofy - Flying Goof is outside the current CardNet Core table. Replace only that fixture name with current-Core vanilla Sergeant Tibbs - Courageous Cat. Preserve original failed source/result.",
+  "sequence_or_expected_result_changed": false,
+  "training": false
+}

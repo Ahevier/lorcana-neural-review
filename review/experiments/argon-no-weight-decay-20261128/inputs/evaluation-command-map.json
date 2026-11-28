@@ -1,0 +1,97 @@
+{
+  "cases": 179,
+  "complete": true,
+  "critic": "originalG8",
+  "development_games": 384,
+  "fit_result": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001-check/result.json",
+    "sha256": "38bad7f1bc74e3ebdaac24e10bb153b484f594435c6238b7fb1d6c50e0e7181c"
+  },
+  "format": "lorcana-r8-fixed-evaluation-map/1",
+  "identity": {
+    "bin_sha256": "d5cabef94a65bd4b87a5eeb5f1d682eb1c2de11b02c2f7a38e902b6b309668c9",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/net.json",
+    "net_sha256": "799c5b7a8c6e229d64359ed1d982740c4debcafe6027da5ecdfcd953faa6ef64"
+  },
+  "jobs": [
+    {
+      "argv": [
+        "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/jobs/development_eval.py",
+        "eval",
+        "--fit-result",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001-check/result.json",
+        "--out",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/development-001"
+      ],
+      "job_id": "r8-003-development",
+      "out": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/development-001",
+      "outer_pins": 2132,
+      "request": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-003-development/request.json",
+        "sha256": "6bd1b51a8b80b047052e9de0505e507f9da3839d81f04dbca90a2c764b0d2a6f"
+      },
+      "resource": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-003-development/resource.json",
+        "sha256": "6817d4404a6ab4ebe07264cb77c39f8d5e30ce971c7af4f93c5926386960a899"
+      },
+      "stage": "development"
+    },
+    {
+      "argv": [
+        "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/jobs/frozen_probe.py",
+        "eval",
+        "--command",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-004-candidate-probe/command.json",
+        "--out",
+        "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/candidate-probe-001-check"
+      ],
+      "command": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-004-candidate-probe/command.json",
+        "sha256": "7869b7a2dd1540d9b44316f69b827f549f2d3194319cb08d9dbcd48fe129fa3a"
+      },
+      "job_id": "r8-004-candidate-probe",
+      "out": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/candidate-probe-001-check",
+      "outer_pins": 2135,
+      "request": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-004-candidate-probe/request.json",
+        "sha256": "a5a97a6825844f6f3a0a75bcfff8fdab0b2497fb58256c66dfe28b9fa286e445"
+      },
+      "resource": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-004-candidate-probe/resource.json",
+        "sha256": "e12bd49202c97631b89b6c4b0fdb2be4a8ef844ab98813ad21ecb4cc300bb6a0"
+      },
+      "stage": "probe"
+    }
+  ],
+  "mulligan": "originalG8",
+  "new_control_games": 0,
+  "promotion": false,
+  "queued": false,
+  "remaining_development_seconds": 300.0,
+  "remaining_global_seconds": 5507.988043785095,
+  "sims": 64,
+  "total_development_declaration_seconds": 190
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ink &amp; Lore · Table</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/table.css">
+</head>
+<body class="mode-table">
+<header class="top">
+  <div class="brand"><span class="brand-mark">✦</span> Ink <i>&amp;</i> Lore</div>
+  <span id="local-status" class="local-status" role="status" title="The game and neural bot run on this Mac, without internet.">Connecting to local bot…</span>
+  <div class="seg" role="group" aria-label="Table style">
+    <button type="button" data-mode="table">Tabletop</button>
+    <button type="button" data-mode="lab">Lab</button>
+  </div>
+  <label class="speed">Speed
+    <select id="speed">
+      <option value="0.5">Slow</option>
+      <option value="1">Normal</option>
+      <option value="2">Fast</option>
+      <option value="0">Instant</option>
+    </select>
+  </label>
+  <div class="top-links">
+    <a id="watch-bots" href="http://127.0.0.1:8775/#watch" class="ghost" target="_blank" rel="noopener noreferrer">Watch bot vs bot</a>
+    <a id="champion-decks" href="http://127.0.0.1:8774/#discovery-gallery" class="ghost" target="_blank" rel="noopener noreferrer">Champion &amp; decks</a>
+    <button type="button" id="seen-cards-btn" class="ghost hidden">Seen cards</button>
+    <button type="button" id="save-your-deck" class="ghost hidden">Save your deck</button>
+    <button type="button" id="deck-lists-btn" class="ghost hidden">View decklists</button>
+    <button type="button" id="new-game" class="ghost">New game</button>
+    <a href="http://127.0.0.1:8770/classic" class="ghost" target="_blank" rel="noopener noreferrer" title="Build or export decks on the earlier site">Deck builder</a>
+  </div>
+</header>
+
+<main>
+  <section id="setup" class="setup hidden" aria-labelledby="setup-title">
+    <div class="setup-card">
+      <div class="setup-intro">
+        <div>
+          <span class="setup-eyebrow">YOUR LORCANA LAB</span>
+          <h1 id="setup-title">Take a seat</h1>
+          <p class="local-note">Play the neural bot and explore the decks it discovered. The game, rules and card pictures run locally on this Mac.</p>
+          <a id="jump-discovery" class="setup-gallery-jump" href="#discovery-gallery">See the top 10 decks and their cards ↓</a>
+        </div>
+        <article id="champion-card" class="champion-card" aria-labelledby="champion-title">
+          <span class="setup-eyebrow">STRONGEST VALIDATED BOT</span>
+          <h2 id="champion-title">Loading the current champion…</h2>
+          <p id="champion-evidence" class="muted">Checking the saved checkpoint and comparison result.</p>
+          <button type="button" id="use-recommended-model" class="primary" disabled>Use strongest bot</button>
+        </article>
+      </div>
+      <p class="muted hidden" id="offline-art-note"></p>
+      <p class="muted" id="record-line"></p>
+      <aside id="play-upgrade" class="play-upgrade hidden"><strong>The newest bot and top ten decks have a new table.</strong><p>Your current matches stay on this page.</p><a href="http://127.0.0.1:8774/" class="ghost" target="_blank" rel="noopener noreferrer">Open the newest bot and decks →</a></aside>
+      <div class="experience-tabs" role="group" aria-label="Play or watch">
+        <button type="button" id="mode-play" aria-pressed="true">Play against the bot</button>
+        <button type="button" id="mode-watch" aria-pressed="false">Watch bot vs bot</button>
+      </div>
+      <section id="watch-setup" class="watch-setup hidden" aria-labelledby="watch-title">
+        <h2 id="watch-title">Watch Air G8 play itself</h2>
+        <p class="muted">Put a bot-discovered deck against a collected tournament list, or choose any two decks. Both hands are visible to you; each bot uses only its own legal information. This is a live exhibition, with no training.</p>
+        <p id="watch-unavailable" class="watch-unavailable hidden">Watch mode has its own table, so your current game stays here. <a href="http://127.0.0.1:8775/#watch" target="_blank" rel="noopener noreferrer">Open bot vs bot →</a></p>
+        <form id="watch-form" class="hidden">
+          <div class="watch-deck-grid">
+            <article class="watch-deck-choice" aria-labelledby="watch-left-title">
+              <h3 id="watch-left-title">Bot A</h3>
+              <label>Bot A’s deck source<select id="watch-left-source"><option value="discovered">Bot-discovered decks</option><option value="tournament">Collected tournament decks</option></select></label>
+              <label>Find Bot A’s deck<input id="watch-left-search" type="search" placeholder="Player, event or ink pair" autocomplete="off"></label>
+              <label>Bot A’s deck<select id="watch-left-deck"></select></label>
+              <p id="watch-left-results" class="watch-deck-results muted" aria-live="polite"></p>
+              <div id="watch-left-provenance" class="watch-deck-provenance"></div>
+              <div id="watch-left-cards" class="watch-deck-preview"></div>
+              <button type="button" id="watch-left-view" class="ghost">View Bot A’s full deck</button>
+            </article>
+            <article class="watch-deck-choice" aria-labelledby="watch-right-title">
+              <h3 id="watch-right-title">Bot B</h3>
+              <label>Bot B’s deck source<select id="watch-right-source"><option value="discovered">Bot-discovered decks</option><option value="tournament" selected>Collected tournament decks</option></select></label>
+              <label>Find Bot B’s deck<input id="watch-right-search" type="search" placeholder="Player, event or ink pair" autocomplete="off"></label>
+              <label>Bot B’s deck<select id="watch-right-deck"></select></label>
+              <p id="watch-right-results" class="watch-deck-results muted" aria-live="polite"></p>
+              <div id="watch-right-provenance" class="watch-deck-provenance"></div>
+              <div id="watch-right-cards" class="watch-deck-preview"></div>
+              <button type="button" id="watch-right-view" class="ghost">View Bot B’s full deck</button>
+            </article>
+          </div>
+          <p id="watch-bank-note" class="muted"></p>
+          <div class="watch-first"><label>Who goes first<select id="watch-first"><option value="random">Coin flip</option><option value="you">Bot A</option><option value="bot">Bot B</option></select></label></div>
+          <p id="watch-model-note" class="muted">Both sides use the current champion at the same search settings. New exhibitions start at Normal speed.</p>
+          <div class="setup-actions"><button type="submit" id="start-watch" class="primary">Watch this match</button><button type="button" id="watch-resume" class="ghost hidden">Back to the current match</button></div>
+        </form>
+      </section>
+      <form id="setup-form">
+        <fieldset>
+          <legend>Your deck</legend>
+          <div class="choice-row">
+            <label><input type="radio" name="deck-source" value="random" checked> Random deck</label>
+            <label><input type="radio" name="deck-source" value="saved"> Saved deck</label>
+            <label><input type="radio" name="deck-source" value="paste"> Paste a list</label>
+          </div>
+          <div id="deck-random" class="deck-pane">
+            <p class="muted">Pick two ink colors.</p>
+            <div id="colors" class="colors"></div>
+          </div>
+          <div id="deck-saved" class="deck-pane hidden">
+            <select id="saved-deck"></select>
+            <p class="muted" id="saved-note">Decks saved on this page appear here. To use an older deck, export it from Deck builder, paste the list here, then save it during the game.</p>
+          </div>
+          <div id="deck-paste" class="deck-pane hidden">
+            <textarea id="deck-text" rows="6" placeholder="4 Elsa - Snow Queen&#10;4 Stitch - Rock Star"></textarea>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Opponent</legend>
+          <select id="opponent">
+            <option value="az_mirror">Neural bot, playing a copy of your deck</option>
+            <option value="az_random">Neural bot, on a different random deck</option>
+            <option value="az_discovery" selected>Neural bot, on a discovered finalist deck</option>
+          </select>
+          <div id="model-controls" class="model-controls">
+            <label for="model-track">Bot model</label>
+            <select id="model-track"><option value="">Loading local models…</option></select>
+            <p class="muted" id="model-note">Loading model information…</p>
+          </div>
+          <p class="muted" id="strongest-note">Both decklists are public. Each match keeps its chosen checkpoint fixed.</p>
+          <div id="discovery-controls" class="hidden">
+            <label for="discovery-deck">Opponent’s discovered deck</label>
+            <select id="discovery-deck"><option value="">Loading saved decks…</option></select>
+            <p class="muted" id="discovery-note">Loading the saved discovery finalists. Decklists and card pictures are stored on this Mac.</p>
+            <button type="button" id="preview-discovery" class="ghost">See this deck’s cards</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Who goes first</legend>
+          <div class="choice-row">
+            <label><input type="radio" name="first" value="random" checked> Coin flip</label>
+            <label><input type="radio" name="first" value="you"> You</label>
+            <label><input type="radio" name="first" value="bot"> The bot</label>
+          </div>
+        </fieldset>
+        <div class="setup-actions">
+          <button type="submit" class="primary" id="start">Shuffle and play</button>
+          <button type="button" id="resume" class="ghost hidden">Back to your game</button>
+        </div>
+      </form>
+      <section id="discovery-gallery" class="discovery-gallery" aria-labelledby="discovery-gallery-title">
+        <div class="discovery-gallery-heading">
+          <div><span class="setup-eyebrow">THE DECK NOTEBOOK</span><h2 id="discovery-gallery-title">Top 10 discovered decks</h2></div>
+          <span id="discovery-gallery-count" class="gallery-count">Loading decks</span>
+        </div>
+        <p id="discovery-gallery-note" class="muted">Loading the latest completed discovery field.</p>
+        <p class="gallery-method">Scores describe the saved development matches, not tournament results. A draw counts as half a win.</p>
+        <div id="discovery-gallery-grid" class="discovery-gallery-grid"><p class="muted">Reading saved decklists and card pictures…</p></div>
+      </section>
+    </div>
+  </section>
+
+  <section id="game" class="game hidden">
+    <div class="arena" id="arena">
+      <div id="watch-hand-top" class="watch-hand-wrap hidden"><span class="watch-hand-label" id="watch-hand-top-label">Bot B’s hand</span><div class="watch-hand" id="watch-hand-1"></div></div>
+      <div class="hud hud-opp" id="hud-1"></div>
+      <div class="board board-opp" id="board-1"><div class="lane lane-other"></div><div class="lane lane-chars"></div></div>
+      <div class="midline">
+        <div class="caption" id="caption" aria-live="polite"></div>
+      </div>
+      <div class="board board-me" id="board-0"><div class="lane lane-chars"></div><div class="lane lane-other"></div></div>
+      <div class="hud hud-me" id="hud-0"></div>
+      <div class="hand" id="hand"></div>
+      <div class="actionbar">
+        <div class="prompt" id="prompt"></div>
+        <div id="watch-controls" class="watch-controls hidden" role="group" aria-label="Watch playback">
+          <button type="button" id="watch-pause" class="primary">Pause</button>
+          <button type="button" id="watch-step" class="ghost">Next move</button>
+          <button type="button" id="watch-stop" class="ghost">Stop watching</button>
+        </div>
+        <button type="button" id="skip" class="ghost hidden">Skip <kbd>Space</kbd></button>
+        <button type="button" id="quest-all" class="ghost hidden"></button>
+        <button type="button" id="end-turn" class="primary">End turn</button>
+      </div>
+      <div class="viewing hidden" id="viewing"></div>
+    </div>
+    <aside class="rail" id="rail" aria-label="Lab">
+      <div class="rail-head">
+        <h2>Moves</h2>
+        <button type="button" id="replay-bot" class="ghost">Replay bot's turn</button>
+      </div>
+      <ol class="moves" id="moves"></ol>
+      <p class="muted rail-foot" id="rail-foot">Use View to inspect the board after any move. Your games do not train the bot.</p>
+    </aside>
+  </section>
+
+  <div class="fx" id="fx" aria-hidden="true"></div>
+  <div class="panel hidden" id="panel" role="dialog" aria-modal="false"></div>
+  <div class="zoom hidden" id="zoom" aria-hidden="true"></div>
+  <div class="review hidden" id="review" role="dialog" aria-modal="true" aria-labelledby="review-title"></div>
+  <div class="review hidden" id="deck-lists" role="dialog" aria-modal="true" aria-labelledby="deck-lists-title"></div>
+  <div class="toast" id="toast" role="status"></div>
+</main>
+<script src="/catalog.js"></script>
+<script src="/table.js"></script>
+</body>
+</html>

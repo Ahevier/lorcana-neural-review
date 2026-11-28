@@ -184,3 +184,38 @@ pub fn move_nums(preview: bool) -> usize {
     use crate::az::{CTX, EXTRAS, EXTRAS2, EXTRAS3, EXTRAS4, EXTRAS5};
     EXTRAS + CTX + EXTRAS2 + EXTRAS3 + EXTRAS4 + if preview { EXTRAS5 } else { 0 }
 }
+
+
+/// Version 6: role-labelled participant links and explicit play-method semantics.
+/// The CNR wire layout remains /5: the exact number of numeric entries identifies this
+/// contract and a model header must explicitly stamp MOVE_CONTRACT_V6.
+pub const MOVES_V6: u8 = 6;
+pub const MOVE_CONTRACT_V6: &str = "role-participants/6";
+pub const V6_METHOD_NAMES: [&str; 13] = ["how_cast", "how_shift", "how_duo", "how_sing", "how_sing_all", "how_together",
+    "entry_exerted", "zone_hand", "zone_discard", "zone_under", "zone_deck", "permission_exerted", "semantic_choice_index"];
+pub const V6_METHOD_NUMS: usize = V6_METHOD_NAMES.len();
+pub const V6_ROLE_NAMES: [&str; 8] = ["origin", "base_first", "base_second", "singer", "chosen_singer", "cost", "source", "selected"];
+pub const V6_ROLES: usize = V6_ROLE_NAMES.len();
+pub const V6_ROLE_SLOTS: usize = lorcana_engine::MAX_SLOTS;
+/// Serialized width; the last MAX_SLOTS entries are reference bitmasks, NOT numeric inputs.
+pub fn move_nums_v6() -> usize { move_nums(false) + V6_METHOD_NUMS + V6_ROLE_SLOTS }
+pub fn v6_numeric_nums() -> usize { move_nums(false) + V6_METHOD_NUMS }
+
+/// Validate V6 role references. Masks are exact f16 integers (0..255); entry e
+/// names entity e in Obs, never a referee slot. Unused entity entries must be 0.
+pub fn check_v6_roles(m: &MoveObs, entities: usize) -> Result<(), String> {
+    if m.nums.len() != move_nums_v6() { return Err("V6 move width differs".into()); }
+    if entities > V6_ROLE_SLOTS { return Err("V6 entity count exceeds engine capacity".into()); }
+    for (e, &x) in m.nums[v6_numeric_nums()..].iter().enumerate() {
+        if !x.is_finite() || x < 0.0 || x > 255.0 || x.fract() != 0.0 || (e >= entities && x != 0.0) {
+            return Err(format!("invalid V6 participant mask {x} at entity {e}/{entities}"));
+        }
+    }
+    Ok(())
+}
+
+/// Every selected role/entity association, including every singer; no truncation.
+pub fn v6_participants(m: &MoveObs) -> impl Iterator<Item = (usize, usize)> + '_ {
+    m.nums[v6_numeric_nums()..].iter().enumerate().flat_map(|(e, &mask)|
+        (0..V6_ROLES).filter_map(move |role| (((mask as u8) & (1u8 << role)) != 0).then_some((role, e))))
+}

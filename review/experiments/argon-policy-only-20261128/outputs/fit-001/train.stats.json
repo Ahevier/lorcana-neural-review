@@ -1,0 +1,831 @@
+{
+  "bin_sha256": "746bb709dcd263ce88ac63ee502780bce0d7ceb5742e93e5a471273779651f63",
+  "command": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/cardnet_train",
+    "--init",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "--data",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.json",
+    "--stats",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/train.stats.json",
+    "--passes",
+    "12",
+    "--batch",
+    "512",
+    "--lr",
+    "0.0001",
+    "--wd",
+    "0.0001",
+    "--q-weight",
+    "0",
+    "--value-weight",
+    "0",
+    "--residual-decay",
+    "1",
+    "--residual-drop",
+    "0.25",
+    "--practice-share",
+    "0",
+    "--threads",
+    "2",
+    "--seed",
+    "98330000000",
+    "--held-out-every",
+    "20"
+  ],
+  "config": {
+    "d_card": 48,
+    "d_ent": 64,
+    "d_known": 32,
+    "d_pend": 48,
+    "d_tok": 32,
+    "h1": 256,
+    "h2": 128,
+    "move_nums": 188,
+    "n_scalars": 235,
+    "p": 64,
+    "parameters": 734897,
+    "reader": "parts",
+    "vocab": 5231
+  },
+  "data": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert"
+  ],
+  "engine": {
+    "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": false,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "format": "lorcana-cardnet-train/1",
+  "init": {
+    "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "generation": null,
+    "made_by": null,
+    "sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522"
+  },
+  "out": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/fit-001/net.json",
+  "out_sha256": "24db408ec52d253e8b16e2a425c079aef8741d1c295888132219bd4099fd29c7",
+  "practice": [],
+  "practice_share": 0.0,
+  "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead",
+  "training": {
+    "batch": 512,
+    "definitions": {
+      "examples_per_hour": "decisions trained (steps x batch) per hour of training steps, the held-out evaluations excluded",
+      "held_out": "value against the games' results alone, policy against the visit shares (crate::az_train evaluate)",
+      "train": "the mean of the pass's batch statistics (value against (1 - q_weight) z + q_weight q)"
+    },
+    "examples_per_hour": 116921796.24504073,
+    "held_out_end": {
+      "decisions": 5639,
+      "policy_entropy": 1.067202126637356,
+      "policy_loss": 1.0650808399725744,
+      "target_entropy": 0.8240087258281097,
+      "top1_agree": 0.7265472601525093,
+      "value_loss": 0.5995381515177071
+    },
+    "held_out_every": 20,
+    "held_out_start": {
+      "decisions": 5639,
+      "policy_entropy": 1.1498588920966453,
+      "policy_loss": 1.0894471031541664,
+      "target_entropy": 0.8240087258281097,
+      "top1_agree": 0.740911509132825,
+      "value_loss": 0.5137084075759893
+    },
+    "lr": 0.0001,
+    "passes": 12.0,
+    "per_pass": [
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.1042033934987996,
+          "policy_loss": 1.0709238363887483,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7332860436247561,
+          "value_loss": 0.5474853569355068
+        },
+        "pass": 1,
+        "seconds": 2.731897375,
+        "steps": [
+          1,
+          177
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.1001551021335445,
+          "policy_loss": 1.067918209965694,
+          "target_entropy": 0.8344506166848973,
+          "top1_agree": 0.7481682556497176,
+          "value_loss": 0.6820340676014147
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0943682552468892,
+          "policy_loss": 1.0675554031930155,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7345273984749069,
+          "value_loss": 0.6135931137721615
+        },
+        "pass": 2,
+        "seconds": 2.763344625,
+        "steps": [
+          178,
+          355
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.0896643595423288,
+          "policy_loss": 1.0590341663999736,
+          "target_entropy": 0.8375946261185742,
+          "top1_agree": 0.7467740519662921,
+          "value_loss": 0.6876879023636508
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0873307150209146,
+          "policy_loss": 1.067806275656989,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7350594076964001,
+          "value_loss": 0.5612097172189534
+        },
+        "pass": 3,
+        "seconds": 2.819182375,
+        "steps": [
+          356,
+          532
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.0819921974556714,
+          "policy_loss": 1.0529909006197833,
+          "target_entropy": 0.836125180761242,
+          "top1_agree": 0.7489075741525424,
+          "value_loss": 0.6937213368238591
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0891895858739482,
+          "policy_loss": 1.0665880652646447,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7322220251817698,
+          "value_loss": 0.5718937767602401
+        },
+        "pass": 4,
+        "seconds": 2.784371042,
+        "steps": [
+          533,
+          710
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.073336029673255,
+          "policy_loss": 1.0450455404951342,
+          "target_entropy": 0.831271566556243,
+          "top1_agree": 0.7534234550561798,
+          "value_loss": 0.691111515505432
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.079806786129229,
+          "policy_loss": 1.0649331549947612,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7290299698528108,
+          "value_loss": 0.595349685829639
+        },
+        "pass": 5,
+        "seconds": 2.772331833,
+        "steps": [
+          711,
+          887
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.0794996504358443,
+          "policy_loss": 1.050568741680304,
+          "target_entropy": 0.8406430769605534,
+          "top1_agree": 0.7497682733050848,
+          "value_loss": 0.6832396964666385
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0832569354127717,
+          "policy_loss": 1.0652348890140912,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7281432878169888,
+          "value_loss": 0.5540327910071344
+        },
+        "pass": 6,
+        "seconds": 2.8650909159999998,
+        "steps": [
+          888,
+          1065
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.0755529021033712,
+          "policy_loss": 1.048394773113333,
+          "target_entropy": 0.8401656161759006,
+          "top1_agree": 0.7519860428370787,
+          "value_loss": 0.673544164763078
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0642189399845836,
+          "policy_loss": 1.065176769178713,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.732754034403263,
+          "value_loss": 0.6032988515529851
+        },
+        "pass": 7,
+        "seconds": 2.789386791,
+        "steps": [
+          1066,
+          1242
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.06865371857594,
+          "policy_loss": 1.040682141883587,
+          "target_entropy": 0.8369475122298439,
+          "top1_agree": 0.7566317973163842,
+          "value_loss": 0.6815430296745533
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.065885004860563,
+          "policy_loss": 1.0644584881598511,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7270792693740025,
+          "value_loss": 0.5604926603066777
+        },
+        "pass": 8,
+        "seconds": 2.801454,
+        "steps": [
+          1243,
+          1420
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.072826101469474,
+          "policy_loss": 1.0458111418105909,
+          "target_entropy": 0.8404460222533809,
+          "top1_agree": 0.7513276860955056,
+          "value_loss": 0.6866964614013891
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0704992523981205,
+          "policy_loss": 1.0648217572392127,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7270792693740025,
+          "value_loss": 0.5886108708649758
+        },
+        "pass": 9,
+        "seconds": 2.7856372499999997,
+        "steps": [
+          1421,
+          1597
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.0652219672776448,
+          "policy_loss": 1.0389295092572637,
+          "target_entropy": 0.8377055463920905,
+          "top1_agree": 0.7576028425141242,
+          "value_loss": 0.6748087196721102
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0646379773333599,
+          "policy_loss": 1.0641111625405675,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7313353431459478,
+          "value_loss": 0.5773730395942049
+        },
+        "pass": 10,
+        "seconds": 2.875704958,
+        "steps": [
+          1598,
+          1775
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.0582606440226618,
+          "policy_loss": 1.031338323785679,
+          "target_entropy": 0.8332781734222272,
+          "top1_agree": 0.7558154845505618,
+          "value_loss": 0.6753692302680746
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.0690451220841495,
+          "policy_loss": 1.0639215293922093,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7267245965596737,
+          "value_loss": 0.5955766126595948
+        },
+        "pass": 11,
+        "seconds": 2.784701709,
+        "steps": [
+          1776,
+          1952
+        ],
+        "train": {
+          "decisions": 90624,
+          "policy_entropy": 1.0635028332450236,
+          "policy_loss": 1.0375538373561861,
+          "target_entropy": 0.8415838303788352,
+          "top1_agree": 0.7580331920903954,
+          "value_loss": 0.6805846795742819
+        }
+      },
+      {
+        "held_out": {
+          "decisions": 5639,
+          "policy_entropy": 1.067202126637356,
+          "policy_loss": 1.0650808399725744,
+          "target_entropy": 0.8240087258281097,
+          "top1_agree": 0.7265472601525093,
+          "value_loss": 0.5995381515177071
+        },
+        "pass": 12,
+        "seconds": 2.805033334,
+        "steps": [
+          1953,
+          2130
+        ],
+        "train": {
+          "decisions": 91136,
+          "policy_entropy": 1.0608352229325047,
+          "policy_loss": 1.0348809171662479,
+          "target_entropy": 0.841111546051837,
+          "top1_agree": 0.7598972963483146,
+          "value_loss": 0.672955218738055
+        }
+      }
+    ],
+    "q_weight": 0.0,
+    "reader": {
+      "d_part": 16,
+      "d_seg": 16,
+      "kind": "parts",
+      "leaf_norms": "the mean L2 norm of a leaf's shared encoding relu(W_l ...) and of its residual row E_full[token], over every leaf of every ability of the card token table",
+      "leaf_norms_end": {
+        "residual": 0.047381252535689346,
+        "shared": 0.48254719151427644
+      },
+      "leaf_norms_start": {
+        "residual": 0.03990026100468018,
+        "shared": 0.4576897543654934
+      },
+      "parts_sha256": "e4f993c0080815a5533b827600ed65b72f184d4cf6a8d6d6b2c5ce9d1dd89354",
+      "residual_decay": 1.0,
+      "residual_drop": 0.25
+    },
+    "records": {
+      "bytes": 103603205,
+      "decisions": 96500,
+      "files": [
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-00.cnr",
+          "records": 1061
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-01.cnr",
+          "records": 1053
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-02.cnr",
+          "records": 1124
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-03.cnr",
+          "records": 1250
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-00.cnr",
+          "records": 955
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-01.cnr",
+          "records": 971
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-02.cnr",
+          "records": 970
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-03.cnr",
+          "records": 1023
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-00.cnr",
+          "records": 811
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-01.cnr",
+          "records": 1085
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-02.cnr",
+          "records": 971
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-03.cnr",
+          "records": 1047
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-00.cnr",
+          "records": 911
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-01.cnr",
+          "records": 932
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-02.cnr",
+          "records": 886
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-03.cnr",
+          "records": 784
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-00.cnr",
+          "records": 906
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-01.cnr",
+          "records": 895
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-02.cnr",
+          "records": 952
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-03.cnr",
+          "records": 888
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-00.cnr",
+          "records": 1088
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-01.cnr",
+          "records": 1059
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-02.cnr",
+          "records": 911
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-03.cnr",
+          "records": 997
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-00.cnr",
+          "records": 929
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-01.cnr",
+          "records": 904
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-02.cnr",
+          "records": 1020
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-03.cnr",
+          "records": 890
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-00.cnr",
+          "records": 835
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-01.cnr",
+          "records": 953
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-02.cnr",
+          "records": 941
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-03.cnr",
+          "records": 984
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-00.cnr",
+          "records": 963
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-01.cnr",
+          "records": 861
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-02.cnr",
+          "records": 1014
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-03.cnr",
+          "records": 1349
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-00.cnr",
+          "records": 1187
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-01.cnr",
+          "records": 931
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-02.cnr",
+          "records": 1066
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-03.cnr",
+          "records": 829
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-00.cnr",
+          "records": 994
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-01.cnr",
+          "records": 1120
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-02.cnr",
+          "records": 1084
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-03.cnr",
+          "records": 1233
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-00.cnr",
+          "records": 1035
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-01.cnr",
+          "records": 1274
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-02.cnr",
+          "records": 884
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-03.cnr",
+          "records": 1043
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-00.cnr",
+          "records": 1276
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-01.cnr",
+          "records": 1429
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-02.cnr",
+          "records": 1160
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-03.cnr",
+          "records": 1068
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-00.cnr",
+          "records": 1015
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-01.cnr",
+          "records": 1122
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-02.cnr",
+          "records": 1214
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-03.cnr",
+          "records": 1131
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-00.cnr",
+          "records": 946
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-01.cnr",
+          "records": 956
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-02.cnr",
+          "records": 1193
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-03.cnr",
+          "records": 1006
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-00.cnr",
+          "records": 1162
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-01.cnr",
+          "records": 919
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-02.cnr",
+          "records": 850
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-03.cnr",
+          "records": 955
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-00.cnr",
+          "records": 893
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-01.cnr",
+          "records": 834
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-02.cnr",
+          "records": 1057
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-03.cnr",
+          "records": 983
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-00.cnr",
+          "records": 820
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-01.cnr",
+          "records": 1112
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-02.cnr",
+          "records": 1012
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-03.cnr",
+          "records": 961
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-00.cnr",
+          "records": 1015
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-01.cnr",
+          "records": 924
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-02.cnr",
+          "records": 795
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-03.cnr",
+          "records": 896
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-00.cnr",
+          "records": 944
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-01.cnr",
+          "records": 993
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-02.cnr",
+          "records": 913
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-03.cnr",
+          "records": 1128
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-00.cnr",
+          "records": 875
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-01.cnr",
+          "records": 1021
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-02.cnr",
+          "records": 1067
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-03.cnr",
+          "records": 872
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-00.cnr",
+          "records": 1162
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-01.cnr",
+          "records": 869
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-02.cnr",
+          "records": 1137
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-03.cnr",
+          "records": 1203
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-00.cnr",
+          "records": 984
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-01.cnr",
+          "records": 823
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-02.cnr",
+          "records": 1070
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-03.cnr",
+          "records": 989
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-00.cnr",
+          "records": 947
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-01.cnr",
+          "records": 1065
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-02.cnr",
+          "records": 950
+        },
+        {
+          "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-03.cnr",
+          "records": 931
+        }
+      ],
+      "held_out": 5639,
+      "train": 90861,
+      "train_assisted": 0,
+      "usable": 96500
+    },
+    "running": {
+      "decisions": 1090560,
+      "policy_entropy": 1.060233037219273,
+      "policy_loss": 1.0337777168546387,
+      "target_entropy": 0.8404618901025362,
+      "top1_agree": 0.7595397025450228,
+      "value_loss": 0.6722344437872814
+    },
+    "seconds": 34.320710291,
+    "seed": 98330000000,
+    "steps": 2130,
+    "threads": 2,
+    "train_seconds": 33.578136208,
+    "trainer": {
+      "build": {
+        "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+        "crate": "lorcana-planner 0.1.0",
+        "dirty": false,
+        "profile": "release (opt-level 3)",
+        "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+      },
+      "program": "crates/planner/src/cardnet_train.rs",
+      "threads": 2
+    },
+    "value_weight": 0.0,
+    "wd": 0.0001
+  }
+}

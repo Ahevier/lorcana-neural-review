@@ -1,0 +1,79 @@
+{
+  "all768_required_before_fit": true,
+  "collection_started": false,
+  "deals": 384,
+  "deck_mutations": false,
+  "deck_search": false,
+  "deck_seat_appearances": {
+    "Amber/Amethyst": 64,
+    "Amber/Emerald": 64,
+    "Amber/Ruby": 64,
+    "Amber/Steel": 64,
+    "Amethyst/Ruby": 64,
+    "Amethyst/Sapphire": 64,
+    "Amethyst/Steel": 64,
+    "Emerald/Ruby": 64,
+    "Emerald/Sapphire": 64,
+    "Emerald/Steel": 64,
+    "Ruby/Sapphire": 64,
+    "Sapphire/Steel": 64
+  },
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/production/all.jsonl",
+  "format": "lorcana-expert-selfplay-fixed-tasks/1",
+  "games_per_shard": 32,
+  "generator": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/prepare_production.py",
+    "sha256": "97318f871155aa25703186944be8631af59a227869fb0d463df56da5886f4c1b"
+  },
+  "ink_pairs": [
+    "Amber/Amethyst",
+    "Amber/Emerald",
+    "Amber/Ruby",
+    "Amber/Steel",
+    "Amethyst/Ruby",
+    "Amethyst/Sapphire",
+    "Amethyst/Steel",
+    "Emerald/Ruby",
+    "Emerald/Sapphire",
+    "Emerald/Steel",
+    "Ruby/Sapphire",
+    "Sapphire/Steel"
+  ],
+  "mirror_deals": 48,
+  "nonmirror_deals": 336,
+  "player_game_appearances": {
+    "Amber/Amethyst": 128,
+    "Amber/Emerald": 128,
+    "Amber/Ruby": 128,
+    "Amber/Steel": 128,
+    "Amethyst/Ruby": 128,
+    "Amethyst/Sapphire": 128,
+    "Amethyst/Steel": 128,
+    "Emerald/Ruby": 128,
+    "Emerald/Sapphire": 128,
+    "Emerald/Steel": 128,
+    "Ruby/Sapphire": 128,
+    "Sapphire/Steel": 128
+  },
+  "role": "training",
+  "sample_seed": "argon-expert-selfplay:train-001",
+  "seed_range": [
+    98230000000,
+    98230000383
+  ],
+  "selfplay_games": 768,
+  "sha256": "b008dae2ab20b96c793652d50fc39fab77751a78416e6252f8d9411fa27b5d00",
+  "shard_assignment": "original task ordinal modulo24",
+  "shards": 24,
+  "source_bank": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+  },
+  "source_deal_generator": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/prepare_fixed_tasks.py",
+    "sha256": "73edfebd733ac290c60410e77f031f88f6e36c6f986d49129832e5686dfe3398"
+  },
+  "tasks": 768,
+  "training_started": false,
+  "unordered_nonmirror_matchups": 66
+}

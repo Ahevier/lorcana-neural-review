@@ -1,0 +1,68 @@
+{
+  "active_jobs": [],
+  "after_challenge": {
+    "x_lore": 20,
+    "x_outcome": "Win(0)",
+    "y_lore": 19,
+    "y_outcome": "Ongoing"
+  },
+  "checks": {
+    "all_v6_move_obs_equal": true,
+    "challenge_rewards_differ": true,
+    "expected_lore_20_vs_19": true,
+    "full_obs_equal": true,
+    "identical_legal_rows": true,
+    "neural_inference": false,
+    "no_checkpoint_loaded": true,
+    "v6": 6
+  },
+  "compiled_binary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/target-002/release/cardnet-input-path-diagnosis",
+    "sha256": "c57cf9225e54e9e28376a81cf8ffe2a5844b26df8c3ea0a16184f68570c2d11d"
+  },
+  "complete": true,
+  "core_files_verified_unchanged": 770,
+  "experiment_succeeded": true,
+  "fixture_correction": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/fixture-correction-v2.json",
+    "sha256": "efc8f7140d4981cbcdc6b027aeb550e1da298b85fe50d53581080246ee52486a"
+  },
+  "format": "lorcana-model-free-alias-attempt/1",
+  "model_or_engine_source_modified": false,
+  "neural_models_loaded": 0,
+  "new_matches": 0,
+  "observed_epoch": 1795888901.5668979,
+  "outer_execution": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-008-input-alias-diagnostic-v2/execution.json",
+    "sha256": "b3eb4da9ba8254722c30cd45a3caf302f6e56bb125dd3d324a7d4e9f8b2d4d4f"
+  },
+  "outer_outcome": "complete",
+  "outer_returncode": 0,
+  "queues": {
+    "pending": [],
+    "running": []
+  },
+  "remaining_global_seconds": 5358.728746891022,
+  "remaining_reporting_seconds": 154.13101863861084,
+  "reproduction": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-002/reproduction.json",
+    "sha256": "d9f997d7e48c08eb89da886052a0f57fb3f5daf810796b3a22f5b81e2ad4576b"
+  },
+  "resource_snapshot": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/analysis/resource-after-attempt-002.json",
+    "sha256": "eafade85514d543449b43ef5c8e9e00b48e82fe23636495fb90ba70e3d6b2f9b"
+  },
+  "scope": "One constructed rules fixture establishes an exact current-input alias; no claim about frequency in collected games or causal impact on training strength.",
+  "searches": 0,
+  "source_and_failure_attempt001_preserved": true,
+  "supervised_result": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-002/result.json",
+    "sha256": "75715b9f5dc7fce84ee520bb587ba0298a3e37c5e4a0edfae4dabbb054672cfa"
+  },
+  "tool_source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/tool-v2/src/main.rs",
+    "sha256": "f1157a82d9edb1fd7e02f0ae193ae6ccc959830596437526b8baa048c9ce7255"
+  },
+  "training_updates": 0,
+  "wall_seconds": 10.332773208618164
+}

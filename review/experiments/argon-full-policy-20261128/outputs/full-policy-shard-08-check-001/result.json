@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "2d8e4d16e9776a66ae16337c362e5084b0b81836e385c549a4a66191179e4171",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/commands/r2-020-full-policy-shard-08.json",
+  "command_sha256": "42d5100afd086fe48def990b5b34d2aa70b34c598a1e694a8b6e5fc77b02ecb3",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "full-policy-label-shard-08"
+}

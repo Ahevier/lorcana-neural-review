@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch Lorcana players learn, decks evolve, and card interactions take shape through self-play.">
+  <title>Lorcana • Discovery lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/evolution.css">
+  <link rel="stylesheet" href="/moments.css">
+  <link rel="stylesheet" href="/transfer.css">
+  <link rel="stylesheet" href="/learning-story.css">
+  <script src="/evolution.js" defer></script>
+  <script src="/moments.js" defer></script>
+<script src="/transfer.js" defer></script>
+<script src="/repair.js" defer></script>
+<script src="/chain.js" defer></script>
+  <script src="/learning-story.js" defer></script>
+  <script src="/deck-transfer.js" defer></script>
+  <script src="/explorer.js" defer></script>
+  <script src="/air-eval.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the experiment</a>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Lorcana discovery lab home"><span class="brand-mark" aria-hidden="true">L</span><span><strong>LORCANA</strong><small>DISCOVERY LAB</small></span></a>
+    <div class="sidebar-label">FOLLOW THE EXPERIMENT</div>
+    <nav aria-label="Experiment views">
+      <button id="tab-overview" data-tab="overview" aria-controls="content" aria-selected="true"><span class="nav-icon" aria-hidden="true">◈</span>Overview</button>
+      <button id="tab-learning" data-tab="learning" aria-controls="content" aria-selected="false"><span class="nav-icon" aria-hidden="true">↗</span>Learning</button>
+      <button id="tab-watch" data-tab="watch" aria-controls="content" aria-selected="false"><span class="nav-icon" aria-hidden="true">▷</span>Watch</button>
+      <button id="tab-decks" data-tab="decks" aria-controls="content" aria-selected="false"><span class="nav-icon" aria-hidden="true">▤</span>Decks</button>
+      <button id="tab-discoveries" data-tab="discoveries" aria-controls="content" aria-selected="false"><span class="nav-icon" aria-hidden="true">⌘</span>Combos</button>
+      <button id="tab-activity" data-tab="activity" aria-controls="content" aria-selected="false"><span class="nav-icon" aria-hidden="true">≋</span>Activity</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="small-label">THE IDEA</span><p>Rules and card text in.<br>Games, decks and discoveries out.</p><span class="read-only">Read-only notebook</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="run-picker"><label for="run-select">EXPERIMENT</label><select id="run-select" aria-label="Choose an experiment"><option>Loading experiments…</option></select></div>
+      <div class="header-tools"><a href="http://127.0.0.1:8774/" class="button light" style="text-decoration:none" target="_blank" rel="noopener noreferrer" aria-label="Play the champion and explore its top ten decks" title="Play the selected champion and browse its discovered decks locally"><span aria-hidden="true">✦</span> Champion &amp; top 10 decks</a><a href="http://127.0.0.1:8775/#watch" class="button light" style="text-decoration:none" target="_blank" rel="noopener noreferrer">Watch bot vs bot</a><label class="auto"><input id="auto" type="checkbox" checked><span>Live updates</span></label><button id="refresh" class="button light" type="button"><span aria-hidden="true">↻</span> Refresh</button></div>
+    </header>
+    <div id="notice" class="notices" hidden></div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <main id="content" tabindex="-1" aria-labelledby="tab-overview"><div class="loading"><span class="eyebrow">OPENING THE NOTEBOOK</span><h1>Reading the latest games.</h1><p>Gathering saved results from your local experiments.</p></div></main>
+    <footer><p id="asof">Reading local experiment records…</p><p>Evaluation results stay separate from training. This dashboard never controls the bot.</p></footer>
+  </div>
+  <dialog id="card-dialog" aria-labelledby="card-dialog-title"><button id="close-card" class="close-button" aria-label="Close card details">×</button><div id="card-dialog-body"></div></dialog>
+  <p id="announcement" class="sr-only" aria-live="polite"></p>
+</body>
+</html>

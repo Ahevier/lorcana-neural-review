@@ -1,0 +1,355 @@
+{
+  "accepted_bot": "G8",
+  "accepted_checkpoint": "G8",
+  "active_job": null,
+  "adapter_tests": 69,
+  "aggregate_complete": true,
+  "automatic_long_run": false,
+  "collection_games_completed": 768,
+  "collection_games_planned": 768,
+  "collection_records_completed": 96500,
+  "collection_records_planned": 96500,
+  "collection_resource_seconds": 1153.9360156059265,
+  "collection_shards": [
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 50.648073875,
+      "records": 4488,
+      "shard": 0,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-000/summary.json",
+        "sha256": "eac2e6bd8501ecd6b0e41cd6d2845ceb637d41e961ff43ed0a7308a5b0589775"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 42.084575625,
+      "records": 3919,
+      "shard": 1,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-001/summary.json",
+        "sha256": "15da4c639a13a1f1f75e252d93157b6a86b87a798928531a384954345d32a98f"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 40.062794375,
+      "records": 3914,
+      "shard": 2,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-002/summary.json",
+        "sha256": "87aa44067f4905703ea86ae604862c7ccf95b52d0e06b55f918e6c5d83c54729"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 35.743444791,
+      "records": 3513,
+      "shard": 3,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-003/summary.json",
+        "sha256": "63eca21552414f1928d7a886b6d0a8766fd2fbd00fdb46e1da72a9f5f382203b"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 36.54992275,
+      "records": 3641,
+      "shard": 4,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-004/summary.json",
+        "sha256": "6184057dfcb564c80736f4fe9e514e295e34aa061ea3d6d8af03f6a80604ac4f"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 43.183526208,
+      "records": 4055,
+      "shard": 5,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-005/summary.json",
+        "sha256": "1cfb2be1ec74b57efb0c071fe801e21deb4245cc835884015d5c4d893c645a84"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 40.3535735,
+      "records": 3743,
+      "shard": 6,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-006/summary.json",
+        "sha256": "e5c94ceb3d3d56db66507498007644f4f91bed40984c80aa560c269589bf9104"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 40.374686292,
+      "records": 3713,
+      "shard": 7,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-007/summary.json",
+        "sha256": "8bab17e29083d7ac4c1b74ade52e85d7eb779676e560bcb5d5b327e569cbb077"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 49.889209125,
+      "records": 4187,
+      "shard": 8,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-008/summary.json",
+        "sha256": "1b93ed8c0cc32d8e63429d424ef27bb45eecfee36411067f0d74ba941b82f8c5"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 41.793253084,
+      "records": 4013,
+      "shard": 9,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-009/summary.json",
+        "sha256": "bf52b84c5fece7848bdda0de86fa303ebfb60750a801992bca044ad511d01898"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 50.579508042,
+      "records": 4431,
+      "shard": 10,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-010/summary.json",
+        "sha256": "bb8fa3ec280b7b2a1c4915a1468016c96e207d23b954355d54173f76ea97b2d2"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 48.778432417,
+      "records": 4236,
+      "shard": 11,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-011/summary.json",
+        "sha256": "82dbc0377167a35e465cc4ff13cb9d128ccedea3651d019287f96116e6c58914"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 64.7265755,
+      "records": 4933,
+      "shard": 12,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-012/summary.json",
+        "sha256": "7311fe5986c28771c2d6cb50dc676a72dee841e5f204563e9c2f574ab7b92fe5"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 53.61356325,
+      "records": 4482,
+      "shard": 13,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-013/summary.json",
+        "sha256": "b505f563f62ce26cdb1fe4870899d180e2aff33388de3fc749536f1adc6d6a6c"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 44.135982,
+      "records": 4101,
+      "shard": 14,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-014/summary.json",
+        "sha256": "f44c91b1517d5a4bf84f4d9779e6554e7c275268bc58247c4c4da9bcc83a8276"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 37.329571875,
+      "records": 3886,
+      "shard": 15,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-015/summary.json",
+        "sha256": "58524bb96ae310d27d1425046421d86ffce421fb9c8583903e1de1907bc74a66"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 37.882000958,
+      "records": 3767,
+      "shard": 16,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-016/summary.json",
+        "sha256": "b08106baa3afa134e49f2c4ad51edcf28ca854450ddea11ef9741beb2e94fe2a"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 42.525681833,
+      "records": 3905,
+      "shard": 17,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-017/summary.json",
+        "sha256": "6abc748c2eb67a05076176a9a707e966096cf75bf23fa3467dac55b90753a0e8"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 43.087484417,
+      "records": 3630,
+      "shard": 18,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-018/summary.json",
+        "sha256": "0659f147253642d7f3a9f32da94a77030a063b77572540df85d889e37fb9c2db"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 48.685005875,
+      "records": 3978,
+      "shard": 19,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-019/summary.json",
+        "sha256": "042cb9a20a2cc7b33671386b35eba0a30ae9eea46f536baccbe21ef37e82cd93"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 40.4254545,
+      "records": 3835,
+      "shard": 20,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-020/summary.json",
+        "sha256": "1d81d9b484320cf9cdf9909132edcc56e1a922ee1a0b5febf76de5d58868fec0"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 51.131097125,
+      "records": 4371,
+      "shard": 21,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-021/summary.json",
+        "sha256": "f6f90b7a37e0c795ea8be581cdfc5a42028ddea9698e814030a57957cb1080c5"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 41.870751292,
+      "records": 3866,
+      "shard": 22,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-022/summary.json",
+        "sha256": "ce5d4c31864fa80fa4e50e924ff2100d60a462abea8fbe00413302343574716e"
+      },
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 32,
+      "native_wall_seconds": 47.292177417,
+      "records": 3893,
+      "shard": 23,
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/collection/shard-023/summary.json",
+        "sha256": "1478d4b08b3dd66e4c7e1924a1c0376ee22e1abcf0dc6acf0687de0ef39c34f6"
+      },
+      "valid": true
+    }
+  ],
+  "collection_shards_complete": 24,
+  "collection_shards_planned": 24,
+  "corpus_aggregate_complete": true,
+  "current_failure": null,
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_cases_completed": 895,
+  "development_games_completed": 1536,
+  "development_games_planned": 1536,
+  "development_models_completed": 4,
+  "development_models_planned": 4,
+  "development_probes_completed": 5,
+  "development_probes_planned": 5,
+  "development_resource_seconds": 520.0363004207611,
+  "fit_passes_completed": [
+    1,
+    4,
+    12
+  ],
+  "fit_status": "all3 fits and all9 fixed evaluations complete; none beats original V6 parent or G8",
+  "format": "lorcana-expert-selfplay-status/1",
+  "historical_operational_failures": [
+    {
+      "job": "r5-060-development-parent",
+      "preserved": true,
+      "reason": "audit command log filename mismatch",
+      "recovery": "new identical parent retry validated"
+    },
+    {
+      "preserved": true,
+      "reason": "sampled supervisor claim before immutable map publication",
+      "recovery": "bounded pre-start wait; native/resource guards unchanged",
+      "scope": "metadata-controller"
+    }
+  ],
+  "knowledge_control_games": 336,
+  "last_failure": "expected knowledge-command.json; actual log knowledge-audit-command.json",
+  "last_failure_historical": true,
+  "native_auditor_tests": 8,
+  "new_gameplay_games": 1536,
+  "observed_epoch": 1795875273.253093,
+  "observed_timestamp": "2026-11-28T13:47:05Z",
+  "owned_child_alive": false,
+  "production_collection_authorized": true,
+  "promotion": false,
+  "resource_seconds": 1881.964416027069,
+  "selection_status": "no_candidate",
+  "stage": "complete-no-candidate",
+  "strength_qualified": false,
+  "supervisor_alive": true,
+  "training_updates": 3017,
+  "weights_updated": 3017
+}

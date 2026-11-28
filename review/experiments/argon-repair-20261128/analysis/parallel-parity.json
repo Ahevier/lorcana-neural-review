@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "identical_result_bytes": true,
+  "positions": 1,
+  "worlds": 4,
+  "sims_per_world": 256,
+  "min_visits": 64,
+  "result_sha256": "066905bfb51418d7e0859228b05a3b2d5c39d373eb02d44cab06fb22b5856a54",
+  "serial_seconds": 0.404249542,
+  "parallel_seconds": 0.3944735,
+  "data_use": "parity only, excluded from training assembly",
+  "policy_updates": 0
+}

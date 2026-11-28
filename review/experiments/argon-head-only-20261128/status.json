@@ -1,0 +1,199 @@
+{
+  "accepted_bot": "G8",
+  "active_job": null,
+  "automatic_long_run": false,
+  "confirmation_started": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_games_completed": 2688,
+  "development_games_planned": 2688,
+  "development_models": [
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "init",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0032",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0064",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0128",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0256",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0512",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step1024",
+      "validated_complete": true
+    }
+  ],
+  "development_models_complete": 7,
+  "development_models_planned": 7,
+  "fit_complete": true,
+  "fit_started": true,
+  "fit_status": "complete; selected step1024 failed independent strength gate",
+  "focused_interface_tests": 43,
+  "focused_native_tests": 23,
+  "format": "lorcana-head-only-run-status/1",
+  "fresh_gate_started": true,
+  "frozen_parameters": 659569,
+  "gate_complete": true,
+  "gate_draws": 0,
+  "gate_games_completed": 4032,
+  "gate_games_planned": 4032,
+  "gate_losses": 2003,
+  "gate_lower95": 0.49064649189440634,
+  "gate_one_sided95_lower": 0.4926686556335167,
+  "gate_passed": false,
+  "gate_score": 0.5032242063492064,
+  "gate_shards": [
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 0,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 1,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 2,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 3,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 4,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 5,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 6,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 7,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 8,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 9,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 10,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 11,
+      "validated_complete": true
+    }
+  ],
+  "gate_shards_completed": 12,
+  "gate_upper95": 0.5158019208040064,
+  "gate_wins": 2029,
+  "new_gameplay_games": 6720,
+  "new_gameplay_games_scope": "fixed R3 development and fresh strength-gate games",
+  "nonpolicy_arrays_bitwise_unchanged": true,
+  "observed_at": "2026-11-28T11:27:01Z",
+  "observed_epoch": 1795865221.666888,
+  "optimizer_steps": 1024,
+  "owned_child_alive": false,
+  "promotion": false,
+  "selected_candidate": {
+    "bin_sha256": "90a88b4b5211901e9230e615628845f9b5102f577b05efd45e9ec03b57838aa2",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001/snapshots/step-1024/net.json",
+    "net_sha256": "086b1c9b021781c52b43a1105cc6d0d15ebf09288792f8acee886aad6b7e0173"
+  },
+  "selected_step": 1024,
+  "selection_complete": true,
+  "source_manifest_sha256": "ec8bdab8f4a47108671a12ce76a48c1a3a237d56e682122349db5a976ba6a3d5",
+  "source_sha256": "ced30e7dd0168942465621f829bdf6eac4ae97198d0dc3f845204395f098abb1",
+  "stage": "gate-failed-awaiting-root-review",
+  "supervisor_alive": true,
+  "trainable_parameters": 75328,
+  "training_draws": 131072
+}

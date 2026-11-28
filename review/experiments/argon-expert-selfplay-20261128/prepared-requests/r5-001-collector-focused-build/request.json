@@ -1,0 +1,42 @@
+{
+  "argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/build_collector.py",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/build-checks-001"
+  ],
+  "automatic_long_run": false,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs",
+  "deck_mutations": false,
+  "deck_search": false,
+  "id": "r5-001-collector-focused-build",
+  "immutable_paths": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/DATA_CONTRACT.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/PLAN.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/SELECTION.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/SMOKE_PLAN.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/build_collector.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/launch.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/lifecycle.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/all.jsonl",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_fit",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_probe",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0064/net.bin",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.bin",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/cargo",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/rustc",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner/src/bin/chain_expert_selfplay.rs"
+  ],
+  "kind": "read_only",
+  "promote": false,
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+  "timeout_seconds": 1800
+}

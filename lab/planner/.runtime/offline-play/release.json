@@ -1,0 +1,40 @@
+{
+  "mode": "local-only",
+  "url": "http://127.0.0.1:8773/",
+  "checkpoint": "T39-D-net-008",
+  "binary_sha256": "b783d77413dc7d0e6d46b82fb47d11342779711aa2e91feb5294f7a2a9636a38",
+  "tests": {
+    "python_focused": 27,
+    "rust_protocol_and_parity": 9,
+    "rust_view_privacy": 6,
+    "native_games_network_denied": 2,
+    "browser_game": "passed"
+  },
+  "offline": {
+    "mode": "local",
+    "internet_required": false,
+    "local_server_required": true,
+    "cards": 1227,
+    "art_available": 1227,
+    "art_missing": 0
+  },
+  "dashboard_link_updated": true,
+  "old_service_preserved": true,
+  "training_modified": false,
+  "offline_readiness": {
+    "model": "T39-D-net-008",
+    "cards": 1227,
+    "art_available": 1227,
+    "art_missing": 0,
+    "discovery_decks": 11
+  },
+  "choice_presentation": {
+    "presentation_tests": 10,
+    "protocol_and_parity_tests": 9,
+    "full_games": 2,
+    "printed_modal_cards": 17,
+    "browser_payment_preview": "passed",
+    "existing_matches_restarted": false
+  },
+  "default_finalist_current_runtime": "passed"
+}

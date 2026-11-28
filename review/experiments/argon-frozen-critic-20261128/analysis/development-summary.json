@@ -1,0 +1,118 @@
+{
+  "format": "lorcana-frozen-critic-development-curve/1",
+  "models": [
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4668267341330272,
+      "model_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+      "paired_self_critic": {
+        "deal_clusters": 96,
+        "games": 384,
+        "lower95": 0.0,
+        "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+        "reporting_only": true,
+        "reused_development": true,
+        "score_difference_frozen_minus_self": 0.0,
+        "standard_error": 0.0,
+        "upper95": 0.0
+      },
+      "passes": null,
+      "score": 0.5052083333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/development-parent/result.json",
+        "sha256": "eeeb7debd329fba2d3c72a84cb67b079a1c651a5101a4ce8abdd5b3ebfaf69c0"
+      },
+      "step": null,
+      "tag": "parent",
+      "upper95": 0.5435899325336395,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4863827523735301,
+      "model_sha256": "192c419bb208d2d1009831acab62133548e490b47ea3557dd46d7d737d92d1d9",
+      "paired_self_critic": {
+        "deal_clusters": 96,
+        "games": 384,
+        "lower95": 0.030722411861845905,
+        "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+        "reporting_only": true,
+        "reused_development": true,
+        "score_difference_frozen_minus_self": 0.08072916666666667,
+        "standard_error": 0.025514119238551153,
+        "upper95": 0.13073592147148744
+      },
+      "passes": 1,
+      "score": 0.5234375,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/development-pass01/result.json",
+        "sha256": "65ee0fdb8cee059b17fead63c94a906469410ca3b29d5c7d36d277cabe040efe"
+      },
+      "step": 1,
+      "tag": "pass01",
+      "upper95": 0.5604922476264699,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4658439441747524,
+      "model_sha256": "6a94959e2edaee277ff69815d2331dccb3b65268786b230f9013385a6e2c7501",
+      "paired_self_critic": {
+        "deal_clusters": 96,
+        "games": 384,
+        "lower95": 0.041336886486870505,
+        "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+        "reporting_only": true,
+        "reused_development": true,
+        "score_difference_frozen_minus_self": 0.09114583333333333,
+        "standard_error": 0.02541319495631014,
+        "upper95": 0.14095478017979615
+      },
+      "passes": 4,
+      "score": 0.5078125,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/development-pass04/result.json",
+        "sha256": "58f0a90c57b86504e65a743424da8b610dd7df364ec5a4b57c78c0b04aca09a3"
+      },
+      "step": 4,
+      "tag": "pass04",
+      "upper95": 0.5497810558252476,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4967286176954127,
+      "model_sha256": "8258ff30969b5377a7dadd3da50107f8cd03cda719f3c69837a41023f7a2c652",
+      "paired_self_critic": {
+        "deal_clusters": 96,
+        "games": 384,
+        "lower95": 0.09434243786634894,
+        "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+        "reporting_only": true,
+        "reused_development": true,
+        "score_difference_frozen_minus_self": 0.1484375,
+        "standard_error": 0.027600028653764052,
+        "upper95": 0.20253256213365106
+      },
+      "passes": 12,
+      "score": 0.5364583333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/development-pass12/result.json",
+        "sha256": "acf36c9cdc67dc10d0cb257e14f784ab2c82b3816f7f5aed8bb9612e2f775132"
+      },
+      "step": 12,
+      "tag": "pass12",
+      "upper95": 0.5761880489712541,
+      "valid": true
+    }
+  ],
+  "reporting_only": true,
+  "reused_development": true,
+  "selection_truth": false,
+  "strength_claim": false,
+  "updated_epoch": 1795876512.285181
+}

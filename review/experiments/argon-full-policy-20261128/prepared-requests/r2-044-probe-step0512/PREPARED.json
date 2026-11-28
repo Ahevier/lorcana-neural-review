@@ -1,0 +1,22 @@
+{
+  "automatic_long_run": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "expected_sampling": null,
+  "format": "lorcana-full-policy-games-prepared-learning-request/1",
+  "launch_argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/jobs/launch.py",
+    "--request",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/prepared-requests/r2-044-probe-step0512/request.json"
+  ],
+  "launched": false,
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/probe-step0512-00",
+  "prepared": true,
+  "promotion": false,
+  "queued": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/prepared-requests/r2-044-probe-step0512/request.json",
+  "request_sha256": "7d23b65dc6be7d08f9cf5c7fc6dfe6c2c3f985ce290d1aa12e52f1d699c9cc12",
+  "stage": "probe",
+  "wrapper_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/probe-step0512-00-check"
+}

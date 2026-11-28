@@ -1,0 +1,278 @@
+{
+  "candidate_bin_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+  "card_table_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead",
+  "case_change_counts": {
+    "guarded_verified_pair_preference_improved": 1,
+    "guarded_verified_pair_preference_regressed": 0,
+    "unchanged_or_unclassified": 152,
+    "unguarded_finish_improved_guard_already_correct": 25,
+    "unguarded_finish_regressed": 1
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "examples": [
+    {
+      "available_steps": 8,
+      "benefit_established": false,
+      "cards": [
+        {
+          "card": "Mirage - Super Recruiter",
+          "id": "card:2768",
+          "name": "Mirage - Super Recruiter"
+        }
+      ],
+      "comparison": {
+        "available": true,
+        "baseline": {
+          "action": "end turn",
+          "checkpoint": "G8 guarded",
+          "move_index": 3
+        },
+        "candidate": {
+          "action": "quest with Mirage - Super Recruiter",
+          "checkpoint": "Full-policy update 32 guarded",
+          "move_index": 0
+        },
+        "changed": true,
+        "cpuct": 0.75,
+        "fpu": 0.2,
+        "interpretation": "Guarded deployed choices",
+        "noise": false,
+        "position_ply": 54,
+        "seed": 2445422312007338370,
+        "simulations": 64,
+        "source_recorded_action": "end turn"
+      },
+      "concept": "guarded_verified_pair_preference_improved",
+      "focus_ply": 54,
+      "gameplay_strength_claim": false,
+      "guard_already_correct": false,
+      "id": "afp28-1e2275c62d610f469a83",
+      "replay": "observer/replays/afp28-1e2275c62d610f469a83.json",
+      "replay_url": "/?run=argon-full-policy-20261128&view=watch&moment=afp28-1e2275c62d610f469a83",
+      "source": {
+        "compared_checkpoint": "Full-policy update 32",
+        "focus_ply": 54,
+        "game": 193280000138,
+        "model_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+        "perspective": "mover legitimate observation only",
+        "played_checkpoint": "Original frozen G8 student64",
+        "played_weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+        "player": 0,
+        "ply": 54,
+        "record_sha256": "6f373e94c8b477ddc16e666db1637eedea011cee577dec7a46e74283bdf05859",
+        "replay_verified": true,
+        "run": "argon-full-policy-20261128",
+        "selection": "Diagnostic illustration for the model selected by fixed development games; never a final strength result",
+        "source_record_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/games-00.jsonl",
+        "source_record_line": 11
+      },
+      "status": "changed_decision",
+      "summary": "G8 and the V6 initialization selected the nonpreferred member of this tested pair. The trained guarded player selects the preferred member. Four fresh hidden-world searches supported this pairwise preference; full-game benefit remains separate.",
+      "title": "The deployed player follows the verified pair preference"
+    },
+    {
+      "available_steps": 4,
+      "benefit_established": false,
+      "cards": [
+        {
+          "card": "Merlin - Profoundly Curious",
+          "id": "card:3322",
+          "name": "Merlin - Profoundly Curious"
+        },
+        {
+          "card": "Hamm - Piggy Bank",
+          "id": "card:2726",
+          "name": "Hamm - Piggy Bank"
+        }
+      ],
+      "comparison": {
+        "available": true,
+        "baseline": {
+          "action": "ink Hamm - Piggy Bank",
+          "checkpoint": "G8 without guard",
+          "move_index": 1
+        },
+        "candidate": {
+          "action": "quest with Merlin - Profoundly Curious",
+          "checkpoint": "Full-policy update 32 without guard",
+          "move_index": 11
+        },
+        "changed": true,
+        "cpuct": 0.75,
+        "fpu": 0.2,
+        "interpretation": "Unguarded 64-simulation choices; certified guard assistance removed from this comparison",
+        "noise": false,
+        "position_ply": 91,
+        "seed": 14247241106593886185,
+        "simulations": 64,
+        "source_recorded_action": "quest with Merlin - Profoundly Curious"
+      },
+      "concept": "unguarded_finish_improved_guard_already_correct",
+      "focus_ply": 91,
+      "gameplay_strength_claim": false,
+      "guard_already_correct": true,
+      "id": "afp28-151f50c670e1e3b97c6b",
+      "replay": "observer/replays/afp28-151f50c670e1e3b97c6b.json",
+      "replay_url": "/?run=argon-full-policy-20261128&view=watch&moment=afp28-151f50c670e1e3b97c6b",
+      "source": {
+        "compared_checkpoint": "Full-policy update 32",
+        "focus_ply": 91,
+        "game": 193280000068,
+        "model_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+        "perspective": "mover legitimate observation only",
+        "played_checkpoint": "Original frozen G8 student64",
+        "played_weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+        "player": 0,
+        "ply": 91,
+        "record_sha256": "e844d18c9181cada4398c13d19cf1cfec2be880010e3c159471d897c7459a499",
+        "replay_verified": true,
+        "run": "argon-full-policy-20261128",
+        "selection": "Diagnostic illustration for the model selected by fixed development games; never a final strength result",
+        "source_record_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-03.jsonl",
+        "source_record_line": 15
+      },
+      "status": "changed_decision",
+      "summary": "G8 and the V6 initialization selected an action outside the recorded certified root set before guard assistance. The trained checkpoint selects a certified root itself. The guard selected a certified win for all three models.",
+      "title": "The search chooses a certified finish without rescue"
+    },
+    {
+      "available_steps": 6,
+      "benefit_established": false,
+      "cards": [
+        {
+          "card": "Vixey - Forest Friend",
+          "id": "card:2549",
+          "name": "Vixey - Forest Friend"
+        },
+        {
+          "card": "Woolter & Jesse - Bellwether's Henchmen",
+          "id": "card:3443",
+          "name": "Woolter & Jesse - Bellwether's Henchmen"
+        }
+      ],
+      "comparison": {
+        "available": true,
+        "baseline": {
+          "action": "quest with Vixey - Forest Friend",
+          "checkpoint": "G8 without guard",
+          "move_index": 2
+        },
+        "candidate": {
+          "action": "quest with Woolter & Jesse - Bellwether's Henchmen",
+          "checkpoint": "Full-policy update 32 without guard",
+          "move_index": 3
+        },
+        "changed": true,
+        "cpuct": 0.75,
+        "fpu": 0.2,
+        "interpretation": "Unguarded 64-simulation choices; certified guard assistance removed from this comparison",
+        "noise": false,
+        "position_ply": 129,
+        "seed": 15990308511158220302,
+        "simulations": 64,
+        "source_recorded_action": "quest with Vixey - Forest Friend"
+      },
+      "concept": "unguarded_finish_regressed",
+      "focus_ply": 129,
+      "gameplay_strength_claim": false,
+      "guard_already_correct": true,
+      "id": "afp28-4e942efa19f31eae14b8",
+      "replay": "observer/replays/afp28-4e942efa19f31eae14b8.json",
+      "replay_url": "/?run=argon-full-policy-20261128&view=watch&moment=afp28-4e942efa19f31eae14b8",
+      "source": {
+        "compared_checkpoint": "Full-policy update 32",
+        "focus_ply": 129,
+        "game": 193280000278,
+        "model_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+        "perspective": "mover legitimate observation only",
+        "played_checkpoint": "Original frozen G8 student64",
+        "played_weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+        "player": 0,
+        "ply": 129,
+        "record_sha256": "1a8ac0e80369f5a4ad19f101150f51bf1fd66c8c5df0a35fcfc440b02d051943",
+        "replay_verified": true,
+        "run": "argon-full-policy-20261128",
+        "selection": "Diagnostic illustration for the model selected by fixed development games; never a final strength result",
+        "source_record_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/games-00.jsonl",
+        "source_record_line": 23
+      },
+      "status": "changed_decision",
+      "summary": "The selected checkpoint moves away from the available case evidence here. This is retained alongside positive examples; selection on aggregate development scores does not prevent individual regressions.",
+      "title": "A counterexample: this decision regressed"
+    }
+  ],
+  "examples_representative": false,
+  "format": "lorcana-full-policy-learning-examples/1",
+  "model_or_game_execution": false,
+  "promotion": false,
+  "run": "argon-full-policy-20261128",
+  "script_sha256": "a6be2c266148e3f195cf8272d744dad459b2a7a80f458172d649bf35f7a75512",
+  "selected_development_metrics": {
+    "deal_clusters": 96,
+    "draws": 0,
+    "games": 384,
+    "losses": 175,
+    "lower95": 0.49838195970371213,
+    "score": 0.5442708333333334,
+    "standard_error": 0.023413120848947647,
+    "upper95": 0.5901597069629546,
+    "wins": 209
+  },
+  "selected_step": 32,
+  "selection_basis": "Fixed development games select the checkpoint; these same-position diagnostics illustrate its choices.",
+  "selection_rule": "One fixed-hash case per evidence category, preferring different source games; improvement, finish recognition, and a regression if available.",
+  "source_case_file": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl",
+    "sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c"
+  },
+  "source_case_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl.manifest.json",
+    "sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e"
+  },
+  "source_probe_cases": 179,
+  "source_probes": {
+    "baseline": [
+      {
+        "cases": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/cases.jsonl",
+        "cases_sha256": "33aad71baad25991fe16218e45526354c9a746d0abf724ab3643b4b0e6794167",
+        "run": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/run.json",
+        "run_sha256": "a5e7914fc9bbe33b821c5967aea073fac55facb2b861ac6f2f92b1c878ccd037",
+        "summary_sha256": "eceb4d25d5a89fbe683c2059c20edba6c0a1879dc3c1cbdccf448a536eab5d13"
+      }
+    ],
+    "candidate": [
+      {
+        "cases": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/probe-step0032-00/cases.jsonl",
+        "cases_sha256": "7940c2d0db589a9f1f77cf0a1f54463e91b0184fe273a8d0659762205f10882a",
+        "run": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/probe-step0032-00/run.json",
+        "run_sha256": "6b6b8e6a60ce33f8ea5ce5b283f6d5b29bd449204baeccff4a1ab4b91ec6f504",
+        "summary_sha256": "f9a742459807f9a8884e257fd3f542b8d6a67d9aed2408af35385965d3a64768"
+      }
+    ],
+    "initialization": [
+      {
+        "cases": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/cases.jsonl",
+        "cases_sha256": "cd2a78560484b4eb546b00665f5f10a7cbebd36b41d1663632eaa1ed32fb20f1",
+        "run": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/run.json",
+        "run_sha256": "7ef50dba883e0102e22db8a66ef4f11544c2a6d3fe984bf884d36d46b323161c",
+        "summary_sha256": "a2d64629fc019c41fdac1aad42300e4f6d190b7fe305068750b579d4d2eb072a"
+      }
+    ]
+  },
+  "source_record_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/final/obs.cnr",
+      "records": 30393,
+      "sha256": "9c6229a0db1266dfa9310adee81059b8882d43e618b5371c324703a1e651dbe6"
+    }
+  ],
+  "source_selection": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/analysis/selected-candidate.json",
+    "sha256": "8a5fac8791f8bf273293caf092f897ccdaef732212eabe1ee6a9205eb596d942"
+  },
+  "status": "complete",
+  "training_modified": false,
+  "updated_at": "2026-11-28T10:01:19.178153+00:00"
+}

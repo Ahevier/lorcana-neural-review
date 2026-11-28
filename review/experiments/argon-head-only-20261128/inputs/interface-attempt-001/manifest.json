@@ -1,0 +1,86 @@
+{
+  "failed_job": "r3-002-interface-checks",
+  "source_files": [
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/build_head_only.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/build_head_only.py",
+      "sha256": "06f6ff4a763180d77accdf45daa563f355bc050bab63989f24c02d07af651d96"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/check_interfaces.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/check_interfaces.py",
+      "sha256": "7a9d8c35475b88642634635fba5d5dc9426c9fe22f12de216945cf8c6dd2ca93"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/development_eval.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/development_eval.py",
+      "sha256": "2a97cb150035234f4661802845a56ecf695ab46683cf61e4117ea2ef5f8387e3"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/fit_validation.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/fit_validation.py",
+      "sha256": "552fe3f1e6e6e6f1b124ca508074ac3f03447995005f5a8c503ae42f3dc88daf"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/launch.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/launch.py",
+      "sha256": "b4ff5916217a3e1b35680a142b1503e66ae018c435d79fe7d3807fa0e83709de"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/lifecycle.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/lifecycle.py",
+      "sha256": "11e85c323a65eddd06b728dbcd1cb421707a87a23d2e49097db4a23c964e52af"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/prepare_learning_command.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/prepare_learning_command.py",
+      "sha256": "628d92a9f5af74d938fab7a7d06bac3306ac3e92c9bfdb3adfbf6a2aa44ed4b0"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/run_native.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/run_native.py",
+      "sha256": "86f7d8c2239c5d334d69a86e52c881f7ec2d067c61949234115b2d9cd9bfce63"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/select_games_candidate.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/select_games_candidate.py",
+      "sha256": "58a3df8532d2d672f50f7fcc3b422475505be3ea4f995951a51d7426ad1d9105"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/selection_fixture.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/selection_fixture.py",
+      "sha256": "5be950f74845e3dc0c35d5f393393239d30018d399687beb39a3cd2f2e94f839"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/teacher_check.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/teacher_check.py",
+      "sha256": "6853fb4073c62675f408275ddf4041c25fc45a122a35a93954a99f972a5adcfb"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/test_development_eval.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/test_development_eval.py",
+      "sha256": "1159f9251afc426c55154863480774cc3eedc6d78b9df57d69d63a929c453e4c"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/test_lifecycle.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/test_lifecycle.py",
+      "sha256": "80e6f590fbea5d4aed5de351b1ea83b2d8d7e29a667c6d2598a742a1168f5dc3"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/test_prepare_learning_command.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/test_prepare_learning_command.py",
+      "sha256": "5e4e94dce589a199367676398bca4b8df680ef72b63505eca090b7a6f8cb1ba6"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/test_run_native.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/test_run_native.py",
+      "sha256": "f269c636f393e78fabdccf9559985e2cd0d5517aecab90d5972d32c6cfe38488"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/test_select_games_candidate.py",
+      "archive": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/interface-attempt-001/test_select_games_candidate.py",
+      "sha256": "128c9867ab7e7245b523659ffb0d81983c1cef40c5b861474cdaedb10da4b788"
+    }
+  ],
+  "native_source_or_models_changed": false
+}

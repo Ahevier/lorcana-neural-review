@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "deal_clusters": 96,
+  "deck_mutations": false,
+  "development_only": true,
+  "games": 384,
+  "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/development/manifest.json",
+  "manifest_sha256": "023cdcded76cb9ad78cce7bdc477288ae13f1b5ae452172aed40fbe58d621d42",
+  "model_or_game_execution": false,
+  "prepared_by": "3fc1e13e488fbfea3e89bd15f44a529bacb977954597a7f24490bb886032889a",
+  "promotion": false,
+  "source_bank_sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557",
+  "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/development/all.jsonl",
+  "tasks_sha256": "8c63daf513521a452a20d6fb5408dd5386985b0086a0d695b9494e81b7bebb56"
+}

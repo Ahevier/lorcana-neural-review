@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/commands/038-argon-load-v6.json",
+  "command_sha256": "e7656a47e12e187da58314ac510719ad8b01068b3655b56f108a3f369086e7df",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "zero_game_composed_load"
+}

@@ -1,0 +1,92 @@
+{
+  "automatic_long_run": false,
+  "complete": true,
+  "completed": 1,
+  "decisions": 194,
+  "deck_mutations": false,
+  "deck_search": false,
+  "errors": 0,
+  "expected_games": 1,
+  "format": "lorcana-expert-selfplay-data/1",
+  "game_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/games-00.jsonl",
+      "sha256": "9303ae46ec6900632783cd633436ac42c61c19d4bc9a814b0ccedb11abcc3382"
+    }
+  ],
+  "games": 1,
+  "knowledge_failures": 0,
+  "missing_games": 0,
+  "policy": {
+    "all_card_actions": true,
+    "cpuct": 0.75,
+    "critic": "originalG8",
+    "fast_sims": 0,
+    "fpu": 0.20000000298023224,
+    "full_prob": 1.0,
+    "guard": {
+      "enabled": true,
+      "max_depth": 32,
+      "max_nodes": 1024,
+      "version": "certified-winning-turn/2"
+    },
+    "hidden_worlds": 1,
+    "independent_four_world_teacher": false,
+    "mulligan": "value:4,4,32",
+    "noise": false,
+    "opening": "originalG8",
+    "redeal": "known",
+    "rng_rule": "mix64(3*2^62 | ((2*task.seed)&~(3<<62)) | physical_seat)",
+    "sims": 1024,
+    "temperature_moves": 0,
+    "trajectory_owner": "originalG8 EXPERT1024 both physical seats"
+  },
+  "policy_updates": 0,
+  "promotion": false,
+  "record_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/obs-00.cnr",
+      "records": 194,
+      "sha256": "1d6057196fd385ecf4a0f232819fdb06fc8fadb66347459f791f121ea214d2db"
+    }
+  ],
+  "reference_v6": {
+    "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+    "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+    "moves_version": 6,
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "reading": {
+      "reader": "parts",
+      "residual": "on"
+    },
+    "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+    "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead"
+  },
+  "shard_index": 0,
+  "shards": 24,
+  "tasks_sha256": "733d70c5d59e8c5ae6b9533253c3bb946096be5d9a437390268235b9dabb4fc8",
+  "teacher": {
+    "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+    "moves_version": 4,
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "reading": {
+      "reader": "parts",
+      "residual": "on"
+    },
+    "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+    "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead"
+  },
+  "training_data": true,
+  "unfinished": 0,
+  "valid": true,
+  "verified_games": 1,
+  "verify_failed": 0,
+  "wall_seconds": 5.395899083
+}

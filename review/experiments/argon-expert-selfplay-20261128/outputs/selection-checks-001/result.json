@@ -1,0 +1,18 @@
+{
+  "automatic_long_run": false,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-090-fixed-selection/command.json",
+    "sha256": "77c4dd43120e5762c71783e77563e3d45bdc895ab8109a56612ad0a78c9cb7ff"
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "format": "lorcana-expert-selection-wrapper/1",
+  "gameplay_strength_claim": false,
+  "promotion": false,
+  "selected_passes": null,
+  "selection": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/analysis/selected-candidate.json",
+    "sha256": "32525953e5fce29d003865bd5f6c3796e1353883c60ed8c125919ad86060b91f"
+  },
+  "status": "no_candidate"
+}

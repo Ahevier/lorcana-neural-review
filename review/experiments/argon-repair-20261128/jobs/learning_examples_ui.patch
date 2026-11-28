@@ -1,0 +1,252 @@
+--- /dev/null
++++ b/observer/argon_examples.py
+@@ -0,0 +1,77 @@
++"""Present small exported repair examples; never open models, games or corpora."""
++from pathlib import Path
++import re
++
++from observer.transfer_reader import cards, comparison, frame, number, obj, read, safe, seq, source, text
++
++RUN = "argon-repair-20261128"
++MOMENT = re.compile(r"arp28-[0-9a-f]{20}\Z")
++
++
++def folder_for(root):
++    root = Path(root).resolve()
++    folder = root / "planner/runs" / RUN
++    if folder.is_symlink() or not folder.resolve().is_relative_to(root):
++        raise ValueError("Repair examples must stay inside the lab")
++    return folder
++
++
++def moments_index(root):
++    folder = folder_for(root)
++    data = obj(read(folder, "observer/learning-examples.json", {}, limit=2 * 1024 * 1024))
++    selected = obj(read(folder, "analysis/selected-candidate.json", {}, limit=2 * 1024 * 1024))
++    current = (data.get("format") == "lorcana-repair-learning-examples/1"
++               and data.get("run") == RUN and data.get("complete") is True
++               and selected.get("valid") is True and selected.get("status") == "selected"
++               and data.get("selected_step") == selected.get("selected_step")
++               and data.get("candidate_bin_sha256") == obj(selected.get("candidate")).get("bin_sha256")
++               and isinstance(data.get("candidate_bin_sha256"), str))
++    result = []
++    for row in seq(data.get("examples"))[:3] if current else []:
++        row = obj(row)
++        mid = text(row.get("id"), 80)
++        if (not MOMENT.fullmatch(mid) or row.get("replay") != "observer/replays/" + mid + ".json"
++                or safe(folder, row["replay"]) is None or obj(row.get("source")).get("run") != RUN):
++            continue
++        result.append({"id": mid, "title": text(row.get("title")), "description": text(row.get("summary")),
++                       "summary": text(row.get("summary")), "family": text(row.get("concept")),
++                       "concept": text(row.get("concept")), "source_run": RUN, "source": source(row.get("source")),
++                       "status": "changed_decision", "phase": "development_illustration", "kind": "game_replay",
++                       "available_steps": number(row.get("available_steps")), "focus_ply": number(row.get("focus_ply")),
++                       "cards": cards(row.get("cards")), "comparison": comparison(row.get("comparison")),
++                       "gameplay_strength_claim": False, "benefit_established": False})
++    return {"format": "lorcana-learning-moments/1", "moments": result, "requested_run": RUN,
++            "updated_at": text(data.get("updated_at")), "status": "ready" if result else "awaiting_examples",
++            "notes": ["Fixed development examples used to select this update; these are illustrations, not independent final tests.",
++                      "The replay follows the actual G8 source game. Candidate alternatives are compared at one position, not simulated here.",
++                      "An unguarded finish improvement can occur while the guarded player was already choosing a certified win."]}
++
++
++def moment_detail(root, moment_id):
++    if not isinstance(moment_id, str) or not MOMENT.fullmatch(moment_id):
++        raise ValueError("Invalid repair replay id")
++    index = moments_index(root)
++    row = next((v for v in index["moments"] if v["id"] == moment_id), None)
++    raw = obj(read(folder_for(root), "observer/replays/" + moment_id + ".json", {}, limit=2 * 1024 * 1024))
++    if (row is None or raw.get("format") != "lorcana-concept-replay/1" or raw.get("id") != moment_id
++            or obj(raw.get("source")).get("run") != RUN
++            or raw.get("replay_scope") != "recorded_decision_window"):
++        raise FileNotFoundError("Current repair replay is incomplete")
++    frames = seq(raw.get("frames"))
++    if not 1 <= len(frames) <= 8:
++        raise ValueError("Invalid repair board window")
++    actions = [{k: v[k] for k in ("ply", "player", "label", "kind", "before_frame", "after_frame", "turn")
++                if k in v and type(v[k]) in (str, int, float, bool, type(None))}
++               for v in seq(raw.get("actions"))[:7] if isinstance(v, dict)]
++    comparisons = [comparison(v) for v in seq(raw.get("comparisons"))[:3] if isinstance(v, dict)]
++    return {"format": "lorcana-learning-moments/1", **row,
++            "frames": [frame(v) for v in frames], "actions": actions,
++            "available_steps": len(frames), "focus_ply": number(raw.get("focus_ply")),
++            "setup_ply": number(raw.get("setup_ply")), "effect_ply": number(raw.get("effect_ply")),
++            "replay_scope": "recorded_decision_window", "comparisons": comparisons,
++            "comparison": comparison(raw.get("comparison")), "source": source(raw.get("source")),
++            "generated_at": text(raw.get("generated_at")), "outcome": {},
++            "explanation": text(raw.get("summary")),
++            "facts": [text(v) for v in seq(raw.get("facts"))[:16] if isinstance(v, str)],
++            "limitations": [text(v) for v in seq(raw.get("limitations"))[:16] if isinstance(v, str)] + index["notes"],
++            "gameplay_strength_claim": False, "benefit_established": False}
+--- /dev/null
++++ b/observer/test_argon_examples.py
+@@ -0,0 +1,71 @@
++"""Run the draft adapter tests on the Air; no model or engine work."""
++import importlib.util
++import json
++from pathlib import Path
++import tempfile
++import unittest
++
++SPEC = importlib.util.spec_from_file_location("argon_examples_draft", Path(__file__).with_name("argon_examples.py"))
++M = importlib.util.module_from_spec(SPEC)
++SPEC.loader.exec_module(M)
++MID = "arp28-" + "a" * 20
++
++
++def save(path, value):
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(value))
++
++
++class RepairExamplePresentation(unittest.TestCase):
++    def fixture(self, root):
++        folder = root / "planner/runs" / M.RUN
++        source = {"run": M.RUN, "game": 12, "ply": 7, "model_sha256": "candidate"}
++        c = {"available": True, "interpretation": "Unguarded 64-simulation choices",
++             "baseline": {"checkpoint": "G8 without guard", "action": "end turn"},
++             "candidate": {"checkpoint": "V6 update without guard", "action": "quest"}}
++        clip = {"format": "lorcana-concept-replay/1", "id": MID, "source": source,
++                "replay_scope": "recorded_decision_window", "frames": [{"player": 0,
++                    "hand": [{"name": "Own card", "player": 0}, {"name": "Hidden opponent", "player": 1}],
++                    "unseen_pool": ["Secret card"]}], "comparisons": [c, {**c, "interpretation": "Guarded deployed choices"}],
++                "facts": ["The guard was already correct"], "limitations": [], "comparison": c}
++        index = {"format": "lorcana-repair-learning-examples/1", "run": M.RUN, "complete": True,
++                 "selected_step": 64, "candidate_bin_sha256": "candidate", "examples": [{"id": MID,
++                    "replay": "observer/replays/" + MID + ".json", "source": source, "comparison": c}]}
++        save(folder / "analysis/selected-candidate.json", {"status": "selected", "valid": True,
++             "selected_step": 64, "candidate": {"bin_sha256": "candidate"}})
++        save(folder / "observer/learning-examples.json", index)
++        save(folder / "observer/replays" / (MID + ".json"), clip)
++        return folder, index, clip
++
++    def test_empty_sources_never_substitute_old_examples(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            index = M.moments_index(Path(tmp))
++            self.assertEqual(index["moments"], [])
++            self.assertEqual(index["status"], "awaiting_examples")
++
++    def test_distinct_guarded_and_unguarded_comparisons_survive_without_hidden_hand(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            self.fixture(root)
++            detail = M.moment_detail(root, MID)
++            self.assertEqual(len(detail["comparisons"]), 2)
++            self.assertEqual(detail["replay_scope"], "recorded_decision_window")
++            self.assertEqual([c["name"] for c in detail["frames"][0]["hand"]], ["Own card"])
++            self.assertNotIn("Secret card", str(detail))
++            self.assertFalse(detail["gameplay_strength_claim"])
++
++    def test_changed_candidate_and_traversing_paths_are_not_current_examples(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            folder, index, _ = self.fixture(root)
++            index["candidate_bin_sha256"] = "other"
++            save(folder / "observer/learning-examples.json", index)
++            self.assertEqual(M.moments_index(root)["moments"], [])
++            index["candidate_bin_sha256"] = "candidate"
++            index["examples"][0]["replay"] = "../../bad.json"
++            save(folder / "observer/learning-examples.json", index)
++            self.assertEqual(M.moments_index(root)["moments"], [])
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- a/observer/moments.py
++++ b/observer/moments.py
+@@ -248,6 +248,9 @@
+ def moments_index(root, run_id=None):
+     if run_id is not None and (not isinstance(run_id, str) or not RUN_ID.fullmatch(run_id)):
+         raise ValueError("Invalid run id")
++    if run_id == 'argon-repair-20261128':
++        from observer.argon_examples import moments_index as repair_examples
++        return repair_examples(root)
+     if run_id == 'air-learning-chain-20261127':
+         from observer.chain_reader import moments_index as chain_index
+         return chain_index(root)
+@@ -284,6 +287,9 @@
+ 
+ 
+ def moment_detail(root, moment_id):
++    if isinstance(moment_id, str) and moment_id.startswith('arp28-'):
++        from observer.argon_examples import moment_detail as repair_example
++        return repair_example(root, moment_id)
+     if isinstance(moment_id,str) and moment_id.startswith('lc27-'):
+         from observer.chain_reader import moment_detail as chain_moment
+         return chain_moment(root,moment_id)
+--- a/observer/argon_reader.py
++++ b/observer/argon_reader.py
+@@ -2,6 +2,7 @@
+ from datetime import datetime, timezone
+ from pathlib import Path
+ from observer.transfer_reader import obj, seq, number, text, read, safe
++from observer.argon_examples import moments_index as repair_examples
+ 
+ RUN = 'argon-repair-20261128'
+ PARENT = 'air-learning-chain-20261127'
+@@ -130,7 +131,8 @@
+                       **take(value, ('phase', 'games', 'deal_clusters', 'score', 'standard_error', 'lower95',
+                                      'upper95', 'one_sided95_lower', 'passed', 'errors', 'unfinished', 'missing', 'replay_failures', 'valid'))})
+     cases = load(folder, 'inputs/development-cases.jsonl.manifest.json')
+-    data = {'run_id': RUN, 'stage': phase, 'status': bounded(status), 'observation': observed,
++    examples = repair_examples(root)
++    data = {'examples': examples['moments'], 'run_id': RUN, 'stage': phase, 'status': bounded(status), 'observation': observed,
+             'prepared': take(prepared, ('complete', 'valid', 'games', 'records', 'candidates', 'counts', 'errors', 'unfinished', 'verify_failed')),
+             'sample': take(obj(prepared_run.get('sample')), ('selection', 'pool', 'max_positions')),
+             'verification': verification, 'pair_coverage': list(pair_counts.values()),
+@@ -159,7 +161,7 @@
+     return {'format': 'lorcana-observer/1', 'generated_at': datetime.now(timezone.utc).isoformat(), 'run': run,
+             'argon': data, 'curves': [], 'training': [], 'champions': [], 'decks': [], 'packages': [],
+             'pair_coverage': None, 'events': [], 'discoveries': [], 'matchups': [], 'handoff': {},
+-            'capabilities': {'deck_evolution': False, 'learning_curves': bool(snapshots), 'training_metrics': bool(fit), 'current_replays': False},
++            'capabilities': {'deck_evolution': False, 'learning_curves': bool(snapshots), 'training_metrics': bool(fit), 'current_replays': bool(examples['moments'])},
+             'warnings': warnings}
+ 
+ 
+--- a/observer/static/chain.js
++++ b/observer/static/chain.js
+@@ -104,7 +104,10 @@
+     box.append(el('p',a.strength_confirmed?'Both recorded blocks passed. Deliberate review and adoption remain separate; this dashboard has not deployed a model.':'Accepted G8 remains unchanged. No replacement has qualified in this repair yet.','subtle'));parent.append(box);
+   }
+   function repairRender(parent,detail,tab){
+-    const a=detail.argon;repairHeader(parent,a);
++    const a=detail.argon;
++    if(tab==='watch'&&list(a.examples).length&&window.TransferView){window.TransferView.render(parent,{...detail,transfer:{run_id:detail.run.id,report_url:a.report_url}},'watch');return true;}
++    repairHeader(parent,a);
++    if(tab==='discoveries'&&list(a.examples).length){const box=panel('Inspect actual before-and-after decisions','The exported examples compare the same source position under G8, the migrated initialization and the selected update. The recorded window follows the original G8 trajectory; it is not a candidate continuation.','DEVELOPMENT EXAMPLES');box.append(button('Watch the decision examples',()=>switchTab('watch'),'button dark'));parent.append(box);repairGates(parent,a);return true;}
+     if(tab==='decks'){const box=panel('The source decks do not change','The player practices on the supplied coherent meta decks. This repair does not mutate decks, evolve lists, or claim new combos.','DECK SEARCH OFF'),link=el('a','Inspect the unchanged source deck bank','button light');link.href='/?run=meta-learning-repair-20261127&view=decks';box.append(link);parent.append(box);repairLessons(parent,a);return true;}
+     if(tab==='watch'||tab==='discoveries'){const box=panel('Replayable evidence comes after the repair','Current verification compares alternatives on the same positions. It is not yet a newly learned gameplay moment or discovered combo.','EVIDENCE STATUS');empty(box,'No new repair gameplay replay has been exported','Original diagnostic cases remain available, clearly labelled as earlier evidence.');const link=el('a','Inspect the earlier learning-chain cases','button light');link.href='/?run=air-learning-chain-20261127&view=watch';box.append(link);parent.append(box);repairGates(parent,a);return true;}
+     repairWorker(parent,a);if(tab==='learning'){repairFit(parent,a);repairGates(parent,a);repairLessons(parent,a);}else{repairLessons(parent,a);repairFit(parent,a);repairGates(parent,a);}
+--- a/observer/static/transfer.js
++++ b/observer/static/transfer.js
+@@ -235,6 +235,7 @@
+     const box = panel('What changed after training?', 'Both checkpoints are asked to choose in the same saved position, with the recorded search settings.', 'CHECKPOINT COMPARISON');
+     if (!comparisons.length) empty(box, 'A checkpoint comparison is not available yet', detail.comparison?.reason || 'The replay shows an observed sequence. It does not yet establish that training taught this concept.');
+     comparisons.forEach(c => {
++      if(c.interpretation)box.append(el('p',c.interpretation,'transfer-note'));
+       const base = obj(c.baseline), later = obj(c.candidate), grid = el('div', null, 'transfer-choices');
+       [[base, 'Starting checkpoint'], [later, 'Later checkpoint']].forEach(([who, title]) => {
+         const choice = el('article');choice.append(el('span', title, 'small-label'), el('h3', who.checkpoint || 'Recorded checkpoint'), el('strong', moveLabel(who.move || who.action), 'transfer-choice'));
+@@ -288,8 +289,9 @@
+     if (detail.explanation && detail.explanation !== detail.summary) box.append(el('p', detail.explanation, 'transfer-note'));
+     if (!frames.length) {empty(box, 'No board frames were recorded', 'The source record may still contain the action evidence.');parent.append(box);comparisonBox(parent, detail);return;}
+     const jump = el('div', null, 'transfer-replay-jumps');
+-    const mode = button(m.fullGame ? 'Show concept clip' : 'Explore full game', () => {m.fullGame = !m.fullGame;m.playing = false;change(m.fullGame ? 0 : clipStart);}, 'button small light');
+-    jump.append(button('Setup', () => {m.playing = false;change(setup);}, 'button small light'), button('Key decision', () => {m.playing = false;change(focus);}, 'button small dark'), button(detail.recognition?.scope === 'RAW_NETWORK_NO_SEARCH' ? 'See source-game result' : 'See result', () => {m.playing = false;change(result);}, 'button small light'), mode);box.append(jump);
++    const recordedWindow = detail.replay_scope === 'recorded_decision_window';
++    const mode = button(m.fullGame ? 'Show concept clip' : recordedWindow ? 'Explore recorded window' : 'Explore full game', () => {m.fullGame = !m.fullGame;m.playing = false;change(m.fullGame ? 0 : clipStart);}, 'button small light');
++    jump.append(button('Setup', () => {m.playing = false;change(setup);}, 'button small light'), button('Key decision', () => {m.playing = false;change(focus);}, 'button small dark'), button(recordedWindow ? 'See later source position' : detail.recognition?.scope === 'RAW_NETWORK_NO_SEARCH' ? 'See source-game result' : 'See result', () => {m.playing = false;change(result);}, 'button small light'), mode);box.append(jump);
+     const controls = el('div', null, 'transfer-play-controls'), previous = button('← Previous', () => change(m.frame - 1), 'button light'), play = button(m.playing ? 'Pause' : '▶ Play sequence', () => {m.playing = !m.playing;syncPlay();}, 'button dark'), next = button('Next →', () => change(m.frame + 1), 'button light');
+     const sliderLabel = el('label', null, 'transfer-slider-label'), caption = el('span');
+     const slider = el('input');slider.type = 'range';slider.min = String(m.fullGame ? 0 : clipStart);slider.max = String(m.fullGame ? frames.length - 1 : clipEnd);slider.step = '1';slider.value = String(m.frame);slider.setAttribute('aria-label', 'Replay step');
+@@ -327,8 +329,8 @@
+     function draw() {
+       const f = frames[m.frame], action = actions.find(a => a.after_frame === m.frame || a.after_frame === f.id) || actions[m.frame - 1];
+       const start = m.fullGame ? 0 : clipStart, end = m.fullGame ? frames.length - 1 : clipEnd;
+-      slider.min = String(start);slider.max = String(end);slider.value = String(m.frame);caption.textContent = (m.fullGame ? 'Full game' : 'Concept clip') + ' · step ' + (m.frame - start + 1) + ' of ' + (end - start + 1) + (num(f.turn) ? ' · turn ' + f.turn : '');
+-      mode.textContent = m.fullGame ? 'Show concept clip' : 'Explore full game';
++      slider.min = String(start);slider.max = String(end);slider.value = String(m.frame);caption.textContent = (m.fullGame ? recordedWindow ? 'Recorded window' : 'Full game' : 'Concept clip') + ' · step ' + (m.frame - start + 1) + ' of ' + (end - start + 1) + (num(f.turn) ? ' · turn ' + f.turn : '');
++      mode.textContent = m.fullGame ? 'Show concept clip' : recordedWindow ? 'Explore recorded window' : 'Explore full game';
+       previous.disabled = m.frame === start;next.disabled = m.frame === end;
+       [...steps.children].forEach((node, i) => {const target = num(actions[i]?.after_frame) ? actions[i].after_frame : i + 1;node.hidden = !m.fullGame && (target < start || target > end);});
+       const atDecision = m.frame === focus;

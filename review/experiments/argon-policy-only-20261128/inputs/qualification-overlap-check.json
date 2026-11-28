@@ -1,0 +1,633 @@
+{
+  "base_inventory": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/production-overlap-check.json",
+    "sha256": "736c8fa9026f54ea5e167190444af52298fc707273a0c030b6ae21a8dcc8705c"
+  },
+  "complete": true,
+  "format": "lorcana-r7-qualification-overlap/1",
+  "games_run": 0,
+  "gate_confirmation_disjoint": true,
+  "historical_ranges": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-checkpoint-skills-20261126/tasks/checkpoint/manifest.json",
+      "seed_range": [
+        92626100000,
+        92626101007
+      ],
+      "sha256": "f9b6ca6f8743d29c58248ae6860094627ef42208c5e28f625f23b37623ddf53c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-checkpoint-skills-20261126/tasks/guard/manifest.json",
+      "seed_range": [
+        92626200000,
+        92626201007
+      ],
+      "sha256": "d8035b526c8fd7b8d219120c14c6d06b168cfc4f766a3eefe61faa355fc0967c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/final/seed1/manifest.json",
+      "seed_range": [
+        93300000000,
+        93300001499
+      ],
+      "sha256": "d8e02435200b99a6e4aee487acf749bfd4eb9ebdee003b25799285f5ed964e27"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/gate/seed1/gen-002/manifest.json",
+      "seed_range": [
+        93202000000,
+        93202001007
+      ],
+      "sha256": "7308a922697a42ecdf1fac0dab215fc72447a258b2fdd0a67b213625b074e364"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/gate/seed1/gen-004/manifest.json",
+      "seed_range": [
+        93204000000,
+        93204001007
+      ],
+      "sha256": "d7d68e64ff0f5d42d7b97295c00d6f8ee6c25812e0fcab1270f748a22b4c92fb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/tasks/seed1/gen-001/manifest.json",
+      "seed_range": [
+        93101000000,
+        93101001919
+      ],
+      "sha256": "ffed5a3bc04e25d524f123f314f61f44dc83c5206ec6bd8b7e25bd0db8e2f806"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/tasks/seed1/gen-002/manifest.json",
+      "seed_range": [
+        93102000000,
+        93102001919
+      ],
+      "sha256": "931f0f734054d52780e0f1c2dd7ad4ac6518e5ea0797895c0a4c59c2f255af2d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/tasks/seed1/gen-003/manifest.json",
+      "seed_range": [
+        93103000000,
+        93103001919
+      ],
+      "sha256": "5a7535cca35bbd1038da0dd3f7611b27e67471f6ea5ad0483afd45302dd0271c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-g8-continue-20261126/tasks/seed1/gen-004/manifest.json",
+      "seed_range": [
+        93104000000,
+        93104001919
+      ],
+      "sha256": "72ef790cbc081624338d7d84751314d66c7ce2824f08993f1578493abd57e49f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/confirmation/manifest.json",
+      "seed_range": [
+        96520000000,
+        96520001007
+      ],
+      "sha256": "02b7daf645c62df2c4a81af9c0cbbfe8f8385078434185ddaaaaa54bb81cc09c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/gate/manifest.json",
+      "seed_range": [
+        96510000000,
+        96510001007
+      ],
+      "sha256": "0a19d43343009f8317bbb2591a91edb9dd40d836b1a0d54ca05ecd7a8de25e60"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-confirmation/manifest.json",
+      "seed_range": [
+        96670000000,
+        96670001007
+      ],
+      "sha256": "c443036bcf02eb66e3585aa829c16e90d42b5f50f00fca97e7dfeecf7a292c9f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-gate/manifest.json",
+      "seed_range": [
+        96660000000,
+        96660001007
+      ],
+      "sha256": "6208e23287cd0169f9f802a15f3da5fa36b2126d7db0d485f75cef3561468708"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/manifest.json",
+      "seed_range": [
+        96640000000,
+        96640000143
+      ],
+      "sha256": "1c4ec04b0a87b6c79d69055957dce3d89fc593983c10d51be5d7b6f2ffbb1e33"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/route-confirmation/manifest.json",
+      "seed_range": [
+        96620000000,
+        96620001007
+      ],
+      "sha256": "fde47d57fb7511f413b1a82de669e8549825f3255533e349b8ac81b879a15da7"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/route-gate/manifest.json",
+      "seed_range": [
+        96610000000,
+        96610001007
+      ],
+      "sha256": "1191f9d0c94b150f875789c97415d0de7c621550b4dbfadd88f22bdc0cadfa28"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/teacher-depth/manifest.json",
+      "seed_range": [
+        96630000000,
+        96630000095
+      ],
+      "sha256": "d1ea2730a6724c8bfbea59a0606018bdb224411c1fc669ce47ffd50aebfe7655"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/teacher-depth-confirmation/manifest.json",
+      "seed_range": [
+        96631000000,
+        96631000287
+      ],
+      "sha256": "da6c815c38b503ebf6a291a19cbc1e59e91f259b8210cc8c36faa111c49c4739"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/manifest.json",
+      "seed_range": [
+        98229000000,
+        98229000011
+      ],
+      "sha256": "fa40b3f61848d6219e80ef804d5c9d656477fe7dbba0254b6071cdd3edd6b5a6"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98140000000,
+        98140001007
+      ],
+      "sha256": "ef207d190ff40fc7968d1012d6f20d34d69b3b7b637338ec5b477281ddf75aeb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/development/manifest.json",
+      "seed_range": [
+        98160000000,
+        98160000095
+      ],
+      "sha256": "023cdcded76cb9ad78cce7bdc477288ae13f1b5ae452172aed40fbe58d621d42"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98130000000,
+        98130001007
+      ],
+      "sha256": "ecbeec5f17afaa5b55a1ee3335f4611200b0ca21a6233c38cb2784f988a8c7f7"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/teacher/manifest.json",
+      "seed_range": [
+        98150000000,
+        98150000095
+      ],
+      "sha256": "cd729614d3a0dc90903783992e0641de07603e0649408c1b0b9f1192fcf50043"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98190000000,
+        98190001007
+      ],
+      "sha256": "5d0cb5ba74f444417b5696e1605216ddcdbd311de4c3a1e7b2cc6494c172647b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/tasks/development/manifest.json",
+      "seed_range": [
+        98170000000,
+        98170000095
+      ],
+      "sha256": "32e095f60238a615759f8628d7635afddf2869b39e5f77da925333b07d645eb0"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98180000000,
+        98180001007
+      ],
+      "sha256": "5a6a9646f2b5cb21a0cfbc5c99f3b5925840e021a202dcfd2c1ba5d15725e5ab"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/calibration/manifest.json",
+      "seed_range": [
+        98090000000,
+        98090000023
+      ],
+      "sha256": "5c3f0da36523ced6e365eb375acb1a029b9418692999a271d05d8a456a87de3b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98120000000,
+        98120001007
+      ],
+      "sha256": "2123f07ff99ec8ae1887fc181e6c42a18dc2e0a5972644a9f54693e071fcf63f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98110000000,
+        98110001007
+      ],
+      "sha256": "d6dfb74a4e01256dee34ea58e1b628f8652d10c862aaea361d5935ecd5e80c38"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/migration/manifest.json",
+      "seed_range": [
+        98100000000,
+        98100000095
+      ],
+      "sha256": "cb6cf3cc296221b4d67dfa55cffc5cdb2ca0b838d152d1b9f3673bc74e71107e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98220000000,
+        98220001007
+      ],
+      "sha256": "a89f32483ec0586a52f839240d1326d381ab30f541b44811f85788882d7a6004"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/development/manifest.json",
+      "seed_range": [
+        98200000000,
+        98200000095
+      ],
+      "sha256": "74f3ae366c6fda65801096df548fb1ab58af0a4651d53e6b5fc91da71a0724a6"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98210000000,
+        98210001007
+      ],
+      "sha256": "1e34bb5fcd41ee8bd57b03d5ec1b227b7215d781ef72e65e2773cbc97d6e50f9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-actor-critic-20261127/gate/manifest.json",
+      "seed_range": [
+        96300000000,
+        96300001007
+      ],
+      "sha256": "cdbe1c52c4781a567512730a2933211cbc4bb74fda8ad7966e01ae52661ef0f3"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/diagnostics/frozen-opening/manifest.json",
+      "seed_range": [
+        95420000000,
+        95420001007
+      ],
+      "sha256": "62f07e5c35b1f3855cb5b7bb27a2bf79858eed3e998640e774df09a0a2eef935"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/diagnostics/instinct/manifest.json",
+      "seed_range": [
+        95410000000,
+        95410001007
+      ],
+      "sha256": "6711a58958ae3b2c5d4d33e05037220de7ce9a220966f219f57d145ca99ce723"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/followup/gate/manifest.json",
+      "seed_range": [
+        95400000000,
+        95400001007
+      ],
+      "sha256": "0e59a7ea42f071a1dac8d62046f8966550ea212a475de806d0bf7dc413ca2d5a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/followup/sharp-gate/manifest.json",
+      "seed_range": [
+        95500000000,
+        95500001007
+      ],
+      "sha256": "bdf3f2357e62c2f37da4d07a4cd011177db7f4c1714ae783100f69a474c85fa5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-margin-repair-20261127/deployment/manifest.json",
+      "seed_range": [
+        96200000000,
+        96200001007
+      ],
+      "sha256": "022a375e324cab2abc806ac982a6ec2d8256c4360e9e2df88b3f5164ee11221f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-margin-repair-20261127/gate/manifest.json",
+      "seed_range": [
+        96100000000,
+        96100001007
+      ],
+      "sha256": "df125195236dca8a0a935b3aa14dd01b4ba7cf42e7748e173635e01eeaa2319d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/gate/seed1/gen-010/manifest.json",
+      "seed_range": [
+        9660000000,
+        9660000511
+      ],
+      "sha256": "ae4010d2ffa378f6039966643b53001daf5211c0144f5ee2dd88c7fa72c4c58a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/gate/seed1/gen-012/manifest.json",
+      "seed_range": [
+        9662000000,
+        9662000511
+      ],
+      "sha256": "1709f5bc221245968372ab83e23f3b49aeafade823cb64133c2809e93b049077"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/gate/seed1/gen-014/manifest.json",
+      "seed_range": [
+        9664000000,
+        9664000511
+      ],
+      "sha256": "e410033a082903b3c995dd8b630c16b216541a77b97954a00e0de5dc67e6a1f7"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/gate/seed1/gen-016/manifest.json",
+      "seed_range": [
+        9666000000,
+        9666000511
+      ],
+      "sha256": "7203722f7955ae9e46aa9615fd5cad4dc6f92ccfe1c879e1cd8213ef35dae0fb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-009/manifest.json",
+      "seed_range": [
+        9400000000,
+        9400001919
+      ],
+      "sha256": "cc83f584be1d2f48c398208b588c00bfeb12aad7fadde2d258db8c966e7c3f6e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-010/manifest.json",
+      "seed_range": [
+        9401000000,
+        9401001919
+      ],
+      "sha256": "de0d0c1df746ebf71293fbdf2568c7feeac490fb8ce48382f7dc844e9d1625e4"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-011/manifest.json",
+      "seed_range": [
+        9402000000,
+        9402001919
+      ],
+      "sha256": "44e3889d8186116c64699c89a4e85436eee1e8dd169cc3205c5791e3715865fc"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-012/manifest.json",
+      "seed_range": [
+        9403000000,
+        9403001919
+      ],
+      "sha256": "ffdd501894b160bd7cf025512eb4b10421159e7294a1001cc3cca261eb32b477"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-013/manifest.json",
+      "seed_range": [
+        9404000000,
+        9404001919
+      ],
+      "sha256": "9e3944c0606f3aedc2ea08b5d002394853325280d5c0e98e40f49cc84d114859"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-014/manifest.json",
+      "seed_range": [
+        9405000000,
+        9405001919
+      ],
+      "sha256": "ee3dae17eac16562087cc4b3fc5b432621956e2333abc0894c8621b526fecbed"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-015/manifest.json",
+      "seed_range": [
+        9406000000,
+        9406001919
+      ],
+      "sha256": "03c6a8e1b6c2416aa8f6c0676c79991febd5f4e4795091854772a90369e169aa"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/adaptive/tasks/seed1/gen-016/manifest.json",
+      "seed_range": [
+        9407000000,
+        9407001919
+      ],
+      "sha256": "73609b4dc95c62f395bed1a60e2a6e012914227b60f461b937bca0e0994e7182"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/data/smoke-tasks/manifest.json",
+      "seed_range": [
+        8100000000,
+        8100000007
+      ],
+      "sha256": "0dff7a5203f70b68ffdef2d7b52b3e33a63adc130e2b0777af0c8a4ff766858e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/final/seed1/manifest.json",
+      "seed_range": [
+        8850000000,
+        8850001499
+      ],
+      "sha256": "a40df9bdce1514f19924c56957c488b27d41256ba2ec6d91a48fb604d17d86fd"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/gate/seed1/gen-002/manifest.json",
+      "seed_range": [
+        8652000000,
+        8652000511
+      ],
+      "sha256": "95b006dfa5bbfb837e801b4068452445c6d4b5dc24c2b7c9464bbc2ac4246b8c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/gate/seed1/gen-004/manifest.json",
+      "seed_range": [
+        8654000000,
+        8654000511
+      ],
+      "sha256": "184cba5fc67817dfadcfe4f7f4d4ecd5d4d877d50356f5f5ddbbb636f25c7fbf"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/gate/seed1/gen-006/manifest.json",
+      "seed_range": [
+        8656000000,
+        8656000511
+      ],
+      "sha256": "808e7d480b337ebe00f80c766c12f9ab9141ee432104f8b5a57eb60b2b86b4a7"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/gate/seed1/gen-008/manifest.json",
+      "seed_range": [
+        8658000000,
+        8658000511
+      ],
+      "sha256": "86e67dcd152fb29f49e5a2040ffa86bb600e00810c4c15abfec1139495d42e6f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-001/manifest.json",
+      "seed_range": [
+        8400000000,
+        8400001919
+      ],
+      "sha256": "eadd314db33b9343b373fcaaf979078f4c41d3927a5eeb482500366cf7e30cea"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-002/manifest.json",
+      "seed_range": [
+        8401000000,
+        8401001919
+      ],
+      "sha256": "b9a27a5edd6edb81c538d8bf1f0cd2e36c38a584adb344e5e547567b7ea2506c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-003/manifest.json",
+      "seed_range": [
+        8402000000,
+        8402001919
+      ],
+      "sha256": "33a6f3c12424a62c8943364673671d6a2049dedfec31d1229cdee1a37b546e90"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-004/manifest.json",
+      "seed_range": [
+        8403000000,
+        8403001919
+      ],
+      "sha256": "74b20f568a3a1ff0321dca7cdd2f5611457d895fcd321ba12cd706d2a0ac6fc0"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-005/manifest.json",
+      "seed_range": [
+        8404000000,
+        8404001919
+      ],
+      "sha256": "4fa6937085ab098cc09f9cb63f7de03b91262e5a24fa656aca374b4c80e07672"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-006/manifest.json",
+      "seed_range": [
+        8405000000,
+        8405001919
+      ],
+      "sha256": "a2f251f27eaebfe25311a22c75617ba8cb798d8cd095d09d5e83351e811cc18f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-007/manifest.json",
+      "seed_range": [
+        8406000000,
+        8406001919
+      ],
+      "sha256": "3c642306cc66324585c99e2f29e8fbebe5e4206a55567478145469beb5a022ed"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-transfer-20261125/tasks/seed1/gen-008/manifest.json",
+      "seed_range": [
+        8407000000,
+        8407001919
+      ],
+      "sha256": "558f6a803f1fa569face389b0a6a96f8cc8079b51f2f1fd2859bc2be847daba8"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/manifest.json",
+      "seed_range": [
+        98240000000,
+        98240000095
+      ],
+      "sha256": "383ffa1f5329967ebf764da81787d740da2020c06a1d9c7399ae0187a440342e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98260000000,
+        98260001007
+      ],
+      "sha256": "db00b62d0d93848bc24dfcce9374ae69ce0efd6852278b0caed535762a8490d8"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/production/manifest.json",
+      "seed_range": [
+        98230000000,
+        98230000383
+      ],
+      "sha256": "19bb07069b14270dadd9dcba854dd40031d6a5f4c3a6f3efb81f922be2407a1b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98250000000,
+        98250001007
+      ],
+      "sha256": "e8020f7f34f5ba6620e8e583409a2ead5d36af8cb33b95f15f55cb941c041578"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/tasks/confirmation/manifest.json",
+      "seed_range": [
+        98290000000,
+        98290001007
+      ],
+      "sha256": "1052f3ab0e065a06f6a132993034d3c5d14a6fbad4dc36094d352608d5cda281"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/tasks/gate/manifest.json",
+      "seed_range": [
+        98280000000,
+        98280001007
+      ],
+      "sha256": "cef0229fd1c4998d135d4add29514167a3d008023d0b1fa670dd781568715948"
+    }
+  ],
+  "historical_ranges_checked": 72,
+  "phases": [
+    {
+      "deals": 1008,
+      "game_cells": 4032,
+      "manifest": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/tasks/gate/manifest.json",
+        "sha256": "6edf1161bad10f2d62006f4de82ae2cbbe6b1f83c96b6f143dda88aeff4f1653"
+      },
+      "overlaps": [],
+      "phase": "gate",
+      "seed_range": [
+        98300000000,
+        98300001007
+      ],
+      "task_rows": 2016,
+      "tasks": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/tasks/gate/all.jsonl",
+        "sha256": "5a96e00c0f0aa69016f1f0b5d915fe6157eb3122178442e2cb8ef6f68c4dd0ef"
+      }
+    },
+    {
+      "deals": 1008,
+      "game_cells": 4032,
+      "manifest": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/tasks/confirmation/manifest.json",
+        "sha256": "a7da9af8fd93a593694c4eaff73d21218289c25c58724a5e688591ace7a7b935"
+      },
+      "overlaps": [],
+      "phase": "confirmation",
+      "seed_range": [
+        98310000000,
+        98310001007
+      ],
+      "task_rows": 2016,
+      "tasks": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/tasks/confirmation/all.jsonl",
+        "sha256": "42677ab51d5ba0de9cbc35a194734846bdb15d1552dc902f7a1020da48058bb9"
+      }
+    }
+  ],
+  "promotion": false,
+  "scope": "The 66 explicit historical seed ranges already pinned in the R5 production inventory, plus current R1-R6 tasks/*/manifest.json ranges. Manifest metadata only; no game trajectories or unrelated-folder scan.",
+  "training": false,
+  "valid": true
+}

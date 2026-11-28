@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "d8a5e121caef9f9c927307fd9ba658e6b43889286462d8bd38c24192a8c49f4a",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/commands/050-argon-assemble-data.json",
+  "command_sha256": "ccedf5d2280d5d865dac4e20b6622f11f11895c4372469731b09930f7f52ee20",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "assemble-authoritative-training-labels"
+}

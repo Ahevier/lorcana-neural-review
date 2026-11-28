@@ -1,0 +1,46 @@
+{
+  "automatic_long_run": false,
+  "command_sha256": "7db78e9244628656fd002927683280db29cccdeeee29e63e50a84e1d91a0aa9a",
+  "deck_mutations": false,
+  "deck_search": false,
+  "expected_sampling": {
+    "batch": 128,
+    "development_by_kind": {
+      "full_teacher": 7808,
+      "proof": 141
+    },
+    "development_records": 7949,
+    "expected_draws_by_kind_at_maximum": {
+      "full_teacher": 128461.53911958652,
+      "proof": 2610.4608804134737
+    },
+    "expected_draws_per_training_record": 5.83995722687578,
+    "expected_never_drawn_training_records_at_maximum": 65.28036262060047,
+    "interpretation": "expectations at maximum budget, not actual draws; fitter reports actual draw counts and may stop sooner",
+    "maximum_optimizer_updates": 1024,
+    "maximum_training_draws": 131072,
+    "sampling": "uniform over all training-state records with replacement; no cohort oversampling",
+    "training_by_kind": {
+      "full_teacher": 21997,
+      "proof": 447
+    },
+    "training_records": 22444
+  },
+  "format": "lorcana-value-head-prepared-learning-request/1",
+  "launch_argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/launch.py",
+    "--request",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-007-bounded-value-head-fit/request.json"
+  ],
+  "launched": false,
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001",
+  "prepared": true,
+  "promotion": false,
+  "queued": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-007-bounded-value-head-fit/request.json",
+  "request_sha256": "d3f7e53641d83b7b285e1b3bb68e8df2aca610ad4b9c2e2a7f646faa7ec09a6e",
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+  "stage": "fit",
+  "wrapper_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001-check"
+}

@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "valid": true,
+  "records": 1900,
+  "counts": {
+    "full_teacher": 1859,
+    "proof": 41
+  },
+  "worlds_checked": 7436,
+  "actual_root_edge_visits": 7607028,
+  "root_sims_per_world": 1024,
+  "root_edge_visits_per_world": 1023,
+  "all_knowledge_checks_passed": true,
+  "all_source_identities_preserved": true,
+  "pinned_inputs_unchanged": true,
+  "wall_seconds": 82.817638875,
+  "records_per_second": 22.94197257745716,
+  "policy_updates": 0
+}

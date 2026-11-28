@@ -1,0 +1,118 @@
+{
+  "by_color": {
+    "Amber/Amethyst": {
+      "draws": 0,
+      "games": 336,
+      "losses": 162,
+      "score": 0.5178571428571429,
+      "wins": 174
+    },
+    "Amber/Emerald": {
+      "draws": 0,
+      "games": 336,
+      "losses": 155,
+      "score": 0.5386904761904762,
+      "wins": 181
+    },
+    "Amber/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 159,
+      "score": 0.5267857142857143,
+      "wins": 177
+    },
+    "Amber/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 169,
+      "score": 0.49702380952380953,
+      "wins": 167
+    },
+    "Amethyst/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 146,
+      "score": 0.5654761904761905,
+      "wins": 190
+    },
+    "Amethyst/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 155,
+      "score": 0.5386904761904762,
+      "wins": 181
+    },
+    "Amethyst/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 138,
+      "score": 0.5892857142857143,
+      "wins": 198
+    },
+    "Emerald/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 217,
+      "score": 0.3541666666666667,
+      "wins": 119
+    },
+    "Emerald/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 154,
+      "score": 0.5416666666666666,
+      "wins": 182
+    },
+    "Emerald/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 135,
+      "score": 0.5982142857142857,
+      "wins": 201
+    },
+    "Ruby/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 233,
+      "score": 0.30654761904761907,
+      "wins": 103
+    },
+    "Sapphire/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 170,
+      "score": 0.49404761904761907,
+      "wins": 166
+    }
+  },
+  "by_start": {
+    "first": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 833,
+      "score": 0.5868055555555556,
+      "wins": 1183
+    },
+    "second": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 1160,
+      "score": 0.4246031746031746,
+      "wins": 856
+    }
+  },
+  "complete": true,
+  "games": 4032,
+  "gate_source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/analysis/gate-score.json",
+    "sha256": "a35e5231fcd61eaee7c9ddbc95dd7123c3223419ab4a9026a0422d5b24738651"
+  },
+  "reporting_only": true,
+  "total": {
+    "draws": 0,
+    "games": 4032,
+    "losses": 1993,
+    "score": 0.5057043650793651,
+    "wins": 2039
+  }
+}

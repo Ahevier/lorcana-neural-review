@@ -1,0 +1,24 @@
+{
+  "automatic_long_run": false,
+  "command_sha256": "9c09340410d751e5aa5da72cd84f37485263bff8616a63417238c7f56248d648",
+  "deck_mutations": false,
+  "deck_search": false,
+  "expected_sampling": null,
+  "format": "lorcana-value-head-prepared-learning-request/1",
+  "launch_argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/launch.py",
+    "--request",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-011-probe-step0064/request.json"
+  ],
+  "launched": false,
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/probe-step0064-00",
+  "prepared": true,
+  "promotion": false,
+  "queued": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-011-probe-step0064/request.json",
+  "request_sha256": "7bd2a487393d0555860b9d93cec9c8a21ea46430a79b6918726ea224e45943f0",
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+  "stage": "probe",
+  "wrapper_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/probe-step0064-00-check"
+}

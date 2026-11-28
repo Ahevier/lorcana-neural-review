@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "registered_before_first_meta_match": true,
+  "format": "Core",
+  "as_of": "2026-11-14",
+  "success_claim": "Reconstruction of multiple current-meta deck structures from rules-only search, plus competitive held-out performance.",
+  "input_policy": {
+    "allowed": ["card definitions", "rules semantics", "legality flags", "game objective", "self-generated games"],
+    "forbidden": ["tournament decklist seeds", "card popularity", "meta labels", "benchmark-derived fitness", "holdout matchup tuning"],
+    "scope": "Operational input isolation; not a claim that developers or pretrained models have never seen Lorcana decks."
+  },
+  "readiness": {
+    "required_core_card_coverage": 1.0,
+    "required_reference_card_coverage": 1.0,
+    "minimum_reference_decks": 6,
+    "minimum_reference_events": 3,
+    "minimum_reference_archetypes": 3,
+    "independent_rules_review_required": true,
+    "multiple_policy_validation_required": true
+  },
+  "structure": {
+    "candidate_limit_frozen_before_evaluation": 10,
+    "minimum_copy_overlap": 0.7,
+    "minimum_distinct_reference_archetypes_recovered": 3,
+    "overlap_is_not_sufficient_for_success": true
+  },
+  "performance": {
+    "candidate": "highest_training_rank_only_selected_before_holdout",
+    "paired_shuffle_seeds_per_opponent": 500,
+    "both_starting_players": true,
+    "minimum_paired_bootstrap_95_percent_lower_bound": 0.45,
+    "maximum_unresolved_fraction": 0.01,
+    "seed_base": 94000000,
+    "bootstrap_seed": 271828,
+    "bootstrap_replicates": 5000,
+    "seed_policy": "Training seeds must not overlap evaluation seeds. Bootstrap the seed blocks, not individual correlated games."
+  },
+  "not_success": ["rediscovering an individual combo", "matching a color pair", "winning in a restricted card pool", "beating a single weak policy", "high training fitness", "passing unit tests"]
+}

@@ -1,0 +1,132 @@
+{
+  "bank_sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "plans": [
+    {
+      "deals": 1008,
+      "deck_mutations": false,
+      "evaluation_games": 4032,
+      "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/gate/all.jsonl",
+      "pair_player_game_appearances": {
+        "Amber/Amethyst": 336,
+        "Amber/Emerald": 336,
+        "Amber/Ruby": 336,
+        "Amber/Steel": 336,
+        "Amethyst/Ruby": 336,
+        "Amethyst/Sapphire": 336,
+        "Amethyst/Steel": 336,
+        "Emerald/Ruby": 336,
+        "Emerald/Sapphire": 336,
+        "Emerald/Steel": 336,
+        "Ruby/Sapphire": 336,
+        "Sapphire/Steel": 336
+      },
+      "role": "promotion_gate",
+      "sample_seed": "argon-repair:gate-001",
+      "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+      "seed_range": [
+        98110000000,
+        98110001007
+      ],
+      "selfplay_games": 2016,
+      "sha256": "8716e12386ff16f4e3775ca956d7ddc0e79197547f30b9c3a759544fdd279713",
+      "source_lists": 850,
+      "tasks": 2016
+    },
+    {
+      "deals": 1008,
+      "deck_mutations": false,
+      "evaluation_games": 4032,
+      "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/confirmation/all.jsonl",
+      "pair_player_game_appearances": {
+        "Amber/Amethyst": 336,
+        "Amber/Emerald": 336,
+        "Amber/Ruby": 336,
+        "Amber/Steel": 336,
+        "Amethyst/Ruby": 336,
+        "Amethyst/Sapphire": 336,
+        "Amethyst/Steel": 336,
+        "Emerald/Ruby": 336,
+        "Emerald/Sapphire": 336,
+        "Emerald/Steel": 336,
+        "Ruby/Sapphire": 336,
+        "Sapphire/Steel": 336
+      },
+      "role": "promotion_gate",
+      "sample_seed": "argon-repair:confirmation-001",
+      "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+      "seed_range": [
+        98120000000,
+        98120001007
+      ],
+      "selfplay_games": 2016,
+      "sha256": "c9faa21df4a28863e6d216c4aad25adc014b2f651f003fec2f8d73617999efb3",
+      "source_lists": 846,
+      "tasks": 2016
+    },
+    {
+      "deals": 96,
+      "deck_mutations": false,
+      "evaluation_games": 384,
+      "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/migration/all.jsonl",
+      "pair_player_game_appearances": {
+        "Amber/Amethyst": 32,
+        "Amber/Emerald": 32,
+        "Amber/Ruby": 32,
+        "Amber/Steel": 32,
+        "Amethyst/Ruby": 32,
+        "Amethyst/Sapphire": 32,
+        "Amethyst/Steel": 32,
+        "Emerald/Ruby": 32,
+        "Emerald/Sapphire": 32,
+        "Emerald/Steel": 32,
+        "Ruby/Sapphire": 32,
+        "Sapphire/Steel": 32
+      },
+      "role": "promotion_gate",
+      "sample_seed": "argon-repair:migration-diagnostic",
+      "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+      "seed_range": [
+        98100000000,
+        98100000095
+      ],
+      "selfplay_games": 192,
+      "sha256": "23b0d04e4024615164a55812437926b580158bdde029b04c87d2484f246e9e2d",
+      "source_lists": 156,
+      "tasks": 192
+    },
+    {
+      "deals": 24,
+      "deck_mutations": false,
+      "evaluation_games": 96,
+      "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/tasks/calibration/all.jsonl",
+      "pair_player_game_appearances": {
+        "Amber/Amethyst": 8,
+        "Amber/Emerald": 8,
+        "Amber/Ruby": 8,
+        "Amber/Steel": 8,
+        "Amethyst/Ruby": 8,
+        "Amethyst/Sapphire": 8,
+        "Amethyst/Steel": 8,
+        "Emerald/Ruby": 8,
+        "Emerald/Sapphire": 8,
+        "Emerald/Steel": 8,
+        "Ruby/Sapphire": 8,
+        "Sapphire/Steel": 8
+      },
+      "role": "promotion_gate",
+      "sample_seed": "argon-repair:G8-runtime-calibration",
+      "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+      "seed_range": [
+        98090000000,
+        98090000023
+      ],
+      "selfplay_games": 48,
+      "sha256": "c276b5ade5201411c9ce664b70a4a26183bd76a78ac991fec6090cc702d7a02c",
+      "source_lists": 46,
+      "tasks": 48
+    }
+  ]
+}

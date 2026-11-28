@@ -1,0 +1,7 @@
+{
+  "category": "fit",
+  "format": "lorcana-expert-resource-job/1",
+  "global_cap_seconds": 10800,
+  "job_id": "r5-050-fit-pass01",
+  "max_seconds": 600
+}

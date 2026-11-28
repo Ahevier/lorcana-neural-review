@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "javascript_sha256": "3c7ae9b2276c965ac7c9ea16e371485d3102b6c3260519a5fb60e5c3bef51752",
+  "model_execution": false,
+  "new_games": 0,
+  "observer_tests_previously_passed": 36,
+  "passed": true,
+  "prior_evidence": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-checks-001/resource-tests.log",
+      "sha256": "4356d20c503c754fe9b9f4080d0f81d5299932af10e6f4c3056fdd39d95a9452"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-checks-001/observer-tests.log",
+      "sha256": "4b1a087f332adc1e35c84300ea041b2ca0af3bcab03040d6f795a763f29e5008"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-checks-001/chain.failed.js",
+      "sha256": "7672f556bd6dbae7b1493d07dde313567f87b4d9cd04002c27a5171248ab5338"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-checks-001/chain-syntax.log",
+      "sha256": "74feca7aebe72199298c7be4656e980219d9a1049ee8950e900a9967351974ff"
+    }
+  ],
+  "promotion": false,
+  "resource_tests_previously_passed": 21,
+  "syntax_parsed": true,
+  "trainer_and_collector_engine_match": true,
+  "trainer_binary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/cardnet_train",
+    "sha256": "dfce19dfcbac5d2622d5528cdb406cccce70ac503c9c284e5d8933b4b402abc7"
+  },
+  "trainer_identity": {
+    "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": false,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "training_updates": 0
+}

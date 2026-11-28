@@ -1,0 +1,232 @@
+--- /dev/null
++++ b/observer/full_policy_examples.py
+@@ -0,0 +1,78 @@
++"""Present small exported repair examples; never open models, games or corpora."""
++from pathlib import Path
++import re
++
++from observer.transfer_reader import cards, comparison, frame, number, obj, read, safe, seq, source, text
++
++RUN = "argon-full-policy-20261128"
++MOMENT = re.compile(r"afp28-[0-9a-f]{20}\Z")
++
++
++def folder_for(root):
++    root = Path(root).resolve()
++    folder = root / "planner/runs" / RUN
++    if folder.is_symlink() or not folder.resolve().is_relative_to(root):
++        raise ValueError("Repair examples must stay inside the lab")
++    return folder
++
++
++def moments_index(root):
++    folder = folder_for(root)
++    data = obj(read(folder, "observer/learning-examples.json", {}, limit=2 * 1024 * 1024))
++    selected = obj(read(folder, "analysis/selected-candidate.json", {}, limit=2 * 1024 * 1024))
++    current = (data.get("format") == "lorcana-full-policy-learning-examples/1"
++               and data.get("run") == RUN and data.get("complete") is True
++               and selected.get("valid") is True and selected.get("status") == "selected"
++               and selected.get("format") == "lorcana-argon-full-policy-game-selection/1"
++               and data.get("selected_step") == selected.get("selected_step")
++               and data.get("candidate_bin_sha256") == obj(selected.get("candidate")).get("bin_sha256")
++               and isinstance(data.get("candidate_bin_sha256"), str))
++    result = []
++    for row in seq(data.get("examples"))[:3] if current else []:
++        row = obj(row)
++        mid = text(row.get("id"), 80)
++        if (not MOMENT.fullmatch(mid) or row.get("replay") != "observer/replays/" + mid + ".json"
++                or safe(folder, row["replay"]) is None or obj(row.get("source")).get("run") != RUN):
++            continue
++        result.append({"id": mid, "title": text(row.get("title")), "description": text(row.get("summary")),
++                       "summary": text(row.get("summary")), "family": text(row.get("concept")),
++                       "concept": text(row.get("concept")), "source_run": RUN, "source": source(row.get("source")),
++                       "status": "changed_decision", "phase": "development_illustration", "kind": "game_replay",
++                       "available_steps": number(row.get("available_steps")), "focus_ply": number(row.get("focus_ply")),
++                       "cards": cards(row.get("cards")), "comparison": comparison(row.get("comparison")),
++                       "gameplay_strength_claim": False, "benefit_established": False})
++    return {"format": "lorcana-learning-moments/1", "moments": result, "requested_run": RUN,
++            "updated_at": text(data.get("updated_at")), "status": "ready" if result else "awaiting_examples",
++            "notes": ["Fixed development diagnostics illustrate the model selected using development games; these are not independent final tests.",
++                      "The replay follows the actual G8 source game. Candidate alternatives are compared at one position, not simulated here.",
++                      "An unguarded finish improvement can occur while the guarded player was already choosing a certified win."]}
++
++
++def moment_detail(root, moment_id):
++    if not isinstance(moment_id, str) or not MOMENT.fullmatch(moment_id):
++        raise ValueError("Invalid repair replay id")
++    index = moments_index(root)
++    row = next((v for v in index["moments"] if v["id"] == moment_id), None)
++    raw = obj(read(folder_for(root), "observer/replays/" + moment_id + ".json", {}, limit=2 * 1024 * 1024))
++    if (row is None or raw.get("format") != "lorcana-concept-replay/1" or raw.get("id") != moment_id
++            or obj(raw.get("source")).get("run") != RUN
++            or raw.get("replay_scope") != "recorded_decision_window"):
++        raise FileNotFoundError("Current repair replay is incomplete")
++    frames = seq(raw.get("frames"))
++    if not 1 <= len(frames) <= 8:
++        raise ValueError("Invalid repair board window")
++    actions = [{k: v[k] for k in ("ply", "player", "label", "kind", "before_frame", "after_frame", "turn")
++                if k in v and type(v[k]) in (str, int, float, bool, type(None))}
++               for v in seq(raw.get("actions"))[:7] if isinstance(v, dict)]
++    comparisons = [comparison(v) for v in seq(raw.get("comparisons"))[:3] if isinstance(v, dict)]
++    return {"format": "lorcana-learning-moments/1", **row,
++            "frames": [frame(v) for v in frames], "actions": actions,
++            "available_steps": len(frames), "focus_ply": number(raw.get("focus_ply")),
++            "setup_ply": number(raw.get("setup_ply")), "effect_ply": number(raw.get("effect_ply")),
++            "replay_scope": "recorded_decision_window", "comparisons": comparisons,
++            "comparison": comparison(raw.get("comparison")), "source": source(raw.get("source")),
++            "generated_at": text(raw.get("generated_at")), "outcome": {},
++            "explanation": text(raw.get("summary")),
++            "facts": [text(v) for v in seq(raw.get("facts"))[:16] if isinstance(v, str)],
++            "limitations": [text(v) for v in seq(raw.get("limitations"))[:16] if isinstance(v, str)] + index["notes"],
++            "gameplay_strength_claim": False, "benefit_established": False}
+--- /dev/null
++++ b/observer/test_full_policy_examples.py
+@@ -0,0 +1,71 @@
++"""Run the draft adapter tests on the Air; no model or engine work."""
++import importlib.util
++import json
++from pathlib import Path
++import tempfile
++import unittest
++
++SPEC = importlib.util.spec_from_file_location("full_policy_examples_draft", Path(__file__).with_name("full_policy_examples.py"))
++M = importlib.util.module_from_spec(SPEC)
++SPEC.loader.exec_module(M)
++MID = "afp28-" + "a" * 20
++
++
++def save(path, value):
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(value))
++
++
++class RepairExamplePresentation(unittest.TestCase):
++    def fixture(self, root):
++        folder = root / "planner/runs" / M.RUN
++        source = {"run": M.RUN, "game": 12, "ply": 7, "model_sha256": "candidate"}
++        c = {"available": True, "interpretation": "Unguarded 64-simulation choices",
++             "baseline": {"checkpoint": "G8 without guard", "action": "end turn"},
++             "candidate": {"checkpoint": "V6 update without guard", "action": "quest"}}
++        clip = {"format": "lorcana-concept-replay/1", "id": MID, "source": source,
++                "replay_scope": "recorded_decision_window", "frames": [{"player": 0,
++                    "hand": [{"name": "Own card", "player": 0}, {"name": "Hidden opponent", "player": 1}],
++                    "unseen_pool": ["Secret card"]}], "comparisons": [c, {**c, "interpretation": "Guarded deployed choices"}],
++                "facts": ["The guard was already correct"], "limitations": [], "comparison": c}
++        index = {"format": "lorcana-full-policy-learning-examples/1", "run": M.RUN, "complete": True,
++                 "selected_step": 64, "candidate_bin_sha256": "candidate", "examples": [{"id": MID,
++                    "replay": "observer/replays/" + MID + ".json", "source": source, "comparison": c}]}
++        save(folder / "analysis/selected-candidate.json", {"format": "lorcana-argon-full-policy-game-selection/1", "status": "selected", "valid": True,
++             "selected_step": 64, "candidate": {"bin_sha256": "candidate"}})
++        save(folder / "observer/learning-examples.json", index)
++        save(folder / "observer/replays" / (MID + ".json"), clip)
++        return folder, index, clip
++
++    def test_empty_sources_never_substitute_old_examples(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            index = M.moments_index(Path(tmp))
++            self.assertEqual(index["moments"], [])
++            self.assertEqual(index["status"], "awaiting_examples")
++
++    def test_distinct_guarded_and_unguarded_comparisons_survive_without_hidden_hand(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            self.fixture(root)
++            detail = M.moment_detail(root, MID)
++            self.assertEqual(len(detail["comparisons"]), 2)
++            self.assertEqual(detail["replay_scope"], "recorded_decision_window")
++            self.assertEqual([c["name"] for c in detail["frames"][0]["hand"]], ["Own card"])
++            self.assertNotIn("Secret card", str(detail))
++            self.assertFalse(detail["gameplay_strength_claim"])
++
++    def test_changed_candidate_and_traversing_paths_are_not_current_examples(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            folder, index, _ = self.fixture(root)
++            index["candidate_bin_sha256"] = "other"
++            save(folder / "observer/learning-examples.json", index)
++            self.assertEqual(M.moments_index(root)["moments"], [])
++            index["candidate_bin_sha256"] = "candidate"
++            index["examples"][0]["replay"] = "../../bad.json"
++            save(folder / "observer/learning-examples.json", index)
++            self.assertEqual(M.moments_index(root)["moments"], [])
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- a/observer/full_policy_reader.py
++++ b/observer/full_policy_reader.py
+@@ -6,6 +6,7 @@
+ 
+ from observer.argon_reader import bounded, game_progress, load, observation, take
+ from observer.transfer_reader import number, obj, safe
++from observer.full_policy_examples import moments_index as current_examples
+ 
+ RUN = 'argon-full-policy-20261128'
+ PARENT = 'argon-repair-20261128'
+@@ -80,6 +81,7 @@
+             and gates[0].get('runtime_sha256') == gates[1].get('runtime_sha256'))
+     confirmed = same and all(completed_gate(g, g['id']) for g in gates)
+     phase = str(status.get('stage') or 'preparing_full_policy_repair')
++    examples = current_examples(root)
+     data = {'full_policy': True, 'run_id': RUN, 'stage': phase, 'status': bounded(status),
+             'observation': observed, 'teacher_check': bounded(teacher),
+             'teacher_progress': game_progress(status, 'teacher'),
+@@ -87,7 +89,7 @@
+             'selection': bounded(selected), 'development_selection': development, 'gates': gates,
+             'accepted_checkpoint': 'G8', 'deck_mutations': False, 'deck_search': False,
+             'automatic_adoption': False, 'strength_confirmed': bool(confirmed),
+-            'examples': [], 'prior_run': PARENT, 'report_url': '/api/argon-report?id=' + RUN,
++            'examples': examples['moments'], 'prior_run': PARENT, 'report_url': '/api/argon-report?id=' + RUN,
+             'sources': ['status.json', 'analysis/teacher-score.json', 'data/final/summary.json',
+                         'outputs/fit-001/result.json', 'analysis/selected-candidate.json',
+                         'analysis/development-summary.json',
+@@ -105,7 +107,7 @@
+             'run': run, 'argon': data, 'curves': [], 'training': [], 'champions': [], 'decks': [],
+             'packages': [], 'pair_coverage': None, 'events': [], 'discoveries': [], 'matchups': [],
+             'handoff': {}, 'capabilities': {'deck_evolution': False, 'learning_curves': bool(fit.get('snapshots')),
+-            'training_metrics': bool(fit), 'current_replays': False}, 'warnings': warnings}
++            'training_metrics': bool(fit), 'current_replays': bool(examples['moments'])}, 'warnings': warnings}
+ 
+ 
+ def run_report(root):
+--- a/observer/moments.py
++++ b/observer/moments.py
+@@ -248,6 +248,9 @@
+ def moments_index(root, run_id=None):
+     if run_id is not None and (not isinstance(run_id, str) or not RUN_ID.fullmatch(run_id)):
+         raise ValueError("Invalid run id")
++    if run_id == 'argon-full-policy-20261128':
++        from observer.full_policy_examples import moments_index as full_policy_examples
++        return full_policy_examples(root)
+     if run_id == 'argon-repair-20261128':
+         from observer.argon_examples import moments_index as repair_examples
+         return repair_examples(root)
+@@ -287,6 +290,9 @@
+ 
+ 
+ def moment_detail(root, moment_id):
++    if isinstance(moment_id, str) and moment_id.startswith('afp28-'):
++        from observer.full_policy_examples import moment_detail as full_policy_example
++        return full_policy_example(root, moment_id)
+     if isinstance(moment_id, str) and moment_id.startswith('arp28-'):
+         from observer.argon_examples import moment_detail as repair_example
+         return repair_example(root, moment_id)
+--- a/observer/static/chain.js
++++ b/observer/static/chain.js
+@@ -113,13 +113,15 @@
+   }
+   function fullPolicyRender(parent,detail,tab){
+     const a=detail.argon,s=obj(a.status),t=obj(a.teacher_check),p=obj(a.teacher_progress),o=obj(a.observation);
++    if(tab==='watch'&&list(a.examples).length&&window.TransferView){window.TransferView.render(parent,{...detail,transfer:{run_id:detail.run.id,report_url:a.report_url}},'watch');return true;}
+     const intro=panel('Teach the decisions that can change games','Fresh full-action search policies replace sparse pair corrections. The original supplied decks remain unchanged. The failed earlier result remains recorded.','BOUNDED FULL-POLICY REPAIR');intro.append(badge('Accepted player: G8'),badge('Deck mutations OFF','training'),el('p','Current phase: '+words(a.stage)),el('p',o.stale?'Waiting for a fresh Air observation':o.child_alive?'Bounded Air job running':'No bounded child verified running','subtle'));const report=el('a','Read the fixed plan and evidence','button light');report.href=a.report_url;report.target='_blank';intro.append(report);parent.append(intro);
+     const teacher=panel('Is the deeper-search teacher stronger?','This compares the same G8 network with 1,024 versus 64 simulations. A teacher result is not an improvement in the trained network.','TEACHER QUALITY');
+     if(t.valid===true&&num(t.score)){teacher.append(el('strong',pct(t.score)+' deeper-search score'),el('p',fmt(t.games)+' games · one-sided95% lower bound '+pct(t.one_sided95_lower)),badge(t.passed?'Teacher check passed':'Teacher check did not pass'));}else if(p.available){teacher.append(el('p',fmt(p.games_recorded)+' / '+fmt(p.games_planned)+' games recorded · final score pending'));const bar=el('progress');bar.max=p.games_planned;bar.value=p.games_recorded;teacher.append(bar);}else teacher.append(el('p','Teacher check has not published a complete result.'));parent.append(teacher);
+     const c=obj(a.collection),lessons=panel('How much strategic teaching is ready?','Every nonproof source decision receives a complete teacher visit distribution. Four fresh hidden-world samples are averaged; uncertain worlds are retained as soft guidance. This is search supervision, not proof of optimality.','FULL-ACTION LESSONS');
+     const collected=s.full_policy_records_completed??s.collection_records_completed,planned=s.full_policy_records_planned;
+     table(lessons,['Recorded metric','Value'],[['Complete label set',c.complete===true?'Yes':'Not yet'],['Assembled records',num(c.records)?fmt(c.records):'Not published'],['Collected records',num(collected)?fmt(collected)+(num(planned)?' / '+fmt(planned):''):'Not published'],['Actual optimizer updates',fmt(obj(a.fit).optimizer_steps||0)]]);if(num(collected)&&num(planned)&&planned>0){const bar=el('progress');bar.max=planned;bar.value=collected;bar.setAttribute('aria-label','Full-policy teaching records collected; not training improvement');lessons.append(bar);}parent.append(lessons);
+-    if(tab==='watch'||tab==='discoveries'){const old=panel('Earlier measured learning examples','The earlier repair improved unguarded finishes but did not beat G8. Its source windows are reporting examples, not new-model continuations.','REPLAY EVIDENCE'),link=el('a','Watch the earlier same-position examples','button light');link.href='/?run=argon-repair-20261128&view=watch';old.append(link);parent.append(old);}
++    if(tab==='discoveries'&&list(a.examples).length){const current=panel('Inspect this update’s actual decisions','Compare fresh G8, initialization and selected-model choices at the same source position. The timeline follows the original G8 game, not a candidate continuation. These examples are diagnostics; fresh games establish strength.','FULL-POLICY EXAMPLES');current.append(button('Watch the current decision examples',()=>switchTab('watch'),'button dark'));parent.append(current);}
++    if((tab==='watch'||tab==='discoveries')&&!list(a.examples).length){const old=panel('Earlier measured learning examples','The earlier repair improved unguarded finishes but did not beat G8. Its source windows are reporting examples, not new-model continuations.','REPLAY EVIDENCE'),link=el('a','Watch the earlier same-position examples','button light');link.href='/?run=argon-repair-20261128&view=watch';old.append(link);parent.append(old);}
+     repairFit(parent,a);fullPolicyDevelopment(parent,a);repairGates(parent,a);return true;
+   }
+   function repairRender(parent,detail,tab){

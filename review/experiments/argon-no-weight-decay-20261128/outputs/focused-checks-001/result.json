@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "fit_packet_prepared": true,
+  "model_execution": false,
+  "new_games": 0,
+  "passed": true,
+  "review": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/inputs/fit-input-review.json",
+    "sha256": "12b23a320115e975380b1859d63a7fbf621e3a369d17e6e13890c59155941453"
+  },
+  "tests": 39
+}

@@ -1,0 +1,687 @@
+{
+ "purpose": "Synthetic adapter regression only; never training",
+ "decks": [
+  [
+   "card:141",
+   "card:145",
+   "card:1981",
+   "card:2000",
+   "card:2224",
+   "card:2230",
+   "card:2232",
+   "card:2233",
+   "card:2239",
+   "card:2240",
+   "card:2243",
+   "card:2245",
+   "card:2338",
+   "card:2338",
+   "card:2340",
+   "card:2341",
+   "card:2498",
+   "card:2502",
+   "card:2510",
+   "card:2524",
+   "card:259",
+   "card:259",
+   "card:2607",
+   "card:2618",
+   "card:2621",
+   "card:2759",
+   "card:2768",
+   "card:2769",
+   "card:2774",
+   "card:2862",
+   "card:2870",
+   "card:2873",
+   "card:2879",
+   "card:2880",
+   "card:2881",
+   "card:3038",
+   "card:3114",
+   "card:3116",
+   "card:3118",
+   "card:3124",
+   "card:3137",
+   "card:3138",
+   "card:3300",
+   "card:3323",
+   "card:3325",
+   "card:3331",
+   "card:3404",
+   "card:3407",
+   "card:3417",
+   "card:3427",
+   "card:41",
+   "card:575",
+   "card:586",
+   "card:600",
+   "card:728",
+   "card:732",
+   "card:732",
+   "card:756",
+   "card:828",
+   "card:832"
+  ],
+  [
+   "card:112",
+   "card:112",
+   "card:124",
+   "card:124",
+   "card:2268",
+   "card:2268",
+   "card:2277",
+   "card:2277",
+   "card:2277",
+   "card:2277",
+   "card:2293",
+   "card:2293",
+   "card:2293",
+   "card:2293",
+   "card:2294",
+   "card:2294",
+   "card:2294",
+   "card:2304",
+   "card:2305",
+   "card:2305",
+   "card:2305",
+   "card:2538",
+   "card:2558",
+   "card:2581",
+   "card:2581",
+   "card:2582",
+   "card:2582",
+   "card:2582",
+   "card:2584",
+   "card:2587",
+   "card:2587",
+   "card:2587",
+   "card:2587",
+   "card:2787",
+   "card:2787",
+   "card:2787",
+   "card:2797",
+   "card:2797",
+   "card:2797",
+   "card:2820",
+   "card:2835",
+   "card:2835",
+   "card:3052",
+   "card:3052",
+   "card:3052",
+   "card:3064",
+   "card:3064",
+   "card:3064",
+   "card:3094",
+   "card:3343",
+   "card:3343",
+   "card:3343",
+   "card:3353",
+   "card:3353",
+   "card:3353",
+   "card:336",
+   "card:336",
+   "card:336",
+   "card:3369",
+   "card:82"
+  ]
+ ],
+ "seed": 499301284,
+ "first": 0,
+ "mulligans": [
+  [],
+  [
+   0,
+   1,
+   2,
+   4,
+   6
+  ]
+ ],
+ "actions": [
+  [
+   0,
+   {
+    "kind": "ink",
+    "index": 0
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 4,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 6
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 1
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "ink",
+    "index": 3
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 4
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 1
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "ink",
+    "index": 0
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 2
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 1,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 1
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 3
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 1
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "ink",
+    "index": 0
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 2
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "challenge",
+    "source": 4,
+    "target": 1
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 3
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 0,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 3
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "ink",
+    "index": 3
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "challenge",
+    "source": 2,
+    "target": 4
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "challenge",
+    "source": 5,
+    "target": 3
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "target": null
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "vm_zone_pick",
+    "index": 2
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 1,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 0
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 4
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 2,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 5
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 6
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "condition_false": true
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 7
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "condition_false": true
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 8
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "target": null
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "challenge",
+    "source": 5,
+    "target": 7
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 6
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 1
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "condition_false": true
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 9
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 8
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "target": null
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "challenge",
+    "source": 10,
+    "target": 9
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 4,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "play",
+    "index": 1,
+    "exerted": false
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 6
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "quest",
+    "source": 5
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "ink",
+    "index": 2
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "end"
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "condition_false": true
+   }
+  ],
+  [
+   1,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "condition_false": true
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "quest",
+    "source": 11
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "play",
+    "index": 3,
+    "exerted": false
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "resolve",
+    "index": 0,
+    "target": null
+   }
+  ],
+  [
+   0,
+   {
+    "kind": "vm_choice_target",
+    "target": 10
+   }
+  ]
+ ]
+}

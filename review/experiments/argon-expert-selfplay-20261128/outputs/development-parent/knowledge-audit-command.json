@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_eval_knowledge",
+    "--tasks",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/all.jsonl",
+    "--eval-dir",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/native",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/knowledge-audit"
+  ],
+  "deadline_epoch": 1795874179.4266,
+  "independent_caffeinate": false,
+  "job_id": "r5-060-development-parent",
+  "native_inherits_supervisor_group": true,
+  "native_pid": 14952,
+  "process_group": 14694,
+  "service_id": "fddf8aae55904292b70443e5ee8d07d8",
+  "wrapper_pid": 14694
+}

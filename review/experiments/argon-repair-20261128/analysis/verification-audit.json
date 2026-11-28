@@ -1,0 +1,129 @@
+{
+  "complete": true,
+  "valid": true,
+  "positions": 1024,
+  "unique_worlds": 4096,
+  "total_actual_root_simulations": 1048576,
+  "compared_visits_min": 64,
+  "seconds_native_summed": 13.933621876,
+  "positions_per_native_second": 73.4913010495707,
+  "counts": {
+    "forward": 311,
+    "unsure": 689,
+    "reverse": 24
+  },
+  "by_ink_pair": {
+    "Amber/Amethyst": {
+      "forward": 27,
+      "unsure": 59,
+      "reverse": 1
+    },
+    "Amber/Emerald": {
+      "unsure": 60,
+      "forward": 24,
+      "reverse": 3
+    },
+    "Amber/Ruby": {
+      "forward": 25,
+      "unsure": 58,
+      "reverse": 4
+    },
+    "Amber/Steel": {
+      "unsure": 55,
+      "forward": 30,
+      "reverse": 2
+    },
+    "Amethyst/Ruby": {
+      "unsure": 56,
+      "forward": 31
+    },
+    "Amethyst/Sapphire": {
+      "unsure": 60,
+      "forward": 23,
+      "reverse": 2
+    },
+    "Amethyst/Steel": {
+      "unsure": 56,
+      "forward": 24,
+      "reverse": 4
+    },
+    "Emerald/Ruby": {
+      "unsure": 55,
+      "reverse": 3,
+      "forward": 26
+    },
+    "Emerald/Sapphire": {
+      "forward": 27,
+      "unsure": 54,
+      "reverse": 3
+    },
+    "Emerald/Steel": {
+      "forward": 24,
+      "unsure": 59,
+      "reverse": 1
+    },
+    "Ruby/Sapphire": {
+      "unsure": 60,
+      "forward": 23,
+      "reverse": 1
+    },
+    "Sapphire/Steel": {
+      "unsure": 57,
+      "forward": 27
+    }
+  },
+  "shards": [
+    {
+      "shard": 0,
+      "positions": 128,
+      "reliable": 35,
+      "seconds": 1.696503042
+    },
+    {
+      "shard": 1,
+      "positions": 128,
+      "reliable": 44,
+      "seconds": 1.693457042
+    },
+    {
+      "shard": 2,
+      "positions": 128,
+      "reliable": 38,
+      "seconds": 1.799412084
+    },
+    {
+      "shard": 3,
+      "positions": 128,
+      "reliable": 43,
+      "seconds": 1.754127542
+    },
+    {
+      "shard": 4,
+      "positions": 128,
+      "reliable": 41,
+      "seconds": 1.7025801249999999
+    },
+    {
+      "shard": 5,
+      "positions": 128,
+      "reliable": 49,
+      "seconds": 1.7840530829999999
+    },
+    {
+      "shard": 6,
+      "positions": 128,
+      "reliable": 42,
+      "seconds": 1.729330417
+    },
+    {
+      "shard": 7,
+      "positions": 128,
+      "reliable": 43,
+      "seconds": 1.774158541
+    }
+  ],
+  "policy_updates": 0,
+  "new_gameplay_games": 0,
+  "deck_mutations": false,
+  "deck_search": false
+}

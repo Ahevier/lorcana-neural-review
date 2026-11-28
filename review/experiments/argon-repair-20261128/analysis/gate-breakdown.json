@@ -1,0 +1,117 @@
+{
+  "format": "lorcana-argon-gate-existing-row-breakdown/1",
+  "complete": true,
+  "overall": {
+    "games": 4032,
+    "wins": 2009,
+    "draws": 0,
+    "losses": 2023,
+    "score": 0.4982638888888889
+  },
+  "by_candidate_own_ink_pair": {
+    "Amber/Amethyst": {
+      "games": 336,
+      "wins": 171,
+      "draws": 0,
+      "losses": 165,
+      "score": 0.5089285714285714
+    },
+    "Amber/Emerald": {
+      "games": 336,
+      "wins": 172,
+      "draws": 0,
+      "losses": 164,
+      "score": 0.5119047619047619
+    },
+    "Amber/Ruby": {
+      "games": 336,
+      "wins": 170,
+      "draws": 0,
+      "losses": 166,
+      "score": 0.5059523809523809
+    },
+    "Amber/Steel": {
+      "games": 336,
+      "wins": 197,
+      "draws": 0,
+      "losses": 139,
+      "score": 0.5863095238095238
+    },
+    "Amethyst/Ruby": {
+      "games": 336,
+      "wins": 174,
+      "draws": 0,
+      "losses": 162,
+      "score": 0.5178571428571429
+    },
+    "Amethyst/Sapphire": {
+      "games": 336,
+      "wins": 186,
+      "draws": 0,
+      "losses": 150,
+      "score": 0.5535714285714286
+    },
+    "Amethyst/Steel": {
+      "games": 336,
+      "wins": 180,
+      "draws": 0,
+      "losses": 156,
+      "score": 0.5357142857142857
+    },
+    "Emerald/Ruby": {
+      "games": 336,
+      "wins": 139,
+      "draws": 0,
+      "losses": 197,
+      "score": 0.41369047619047616
+    },
+    "Emerald/Sapphire": {
+      "games": 336,
+      "wins": 175,
+      "draws": 0,
+      "losses": 161,
+      "score": 0.5208333333333334
+    },
+    "Emerald/Steel": {
+      "games": 336,
+      "wins": 201,
+      "draws": 0,
+      "losses": 135,
+      "score": 0.5982142857142857
+    },
+    "Ruby/Sapphire": {
+      "games": 336,
+      "wins": 114,
+      "draws": 0,
+      "losses": 222,
+      "score": 0.3392857142857143
+    },
+    "Sapphire/Steel": {
+      "games": 336,
+      "wins": 130,
+      "draws": 0,
+      "losses": 206,
+      "score": 0.3869047619047619
+    }
+  },
+  "by_start": {
+    "first": {
+      "games": 2016,
+      "wins": 1159,
+      "draws": 0,
+      "losses": 857,
+      "score": 0.5749007936507936
+    },
+    "second": {
+      "games": 2016,
+      "wins": 850,
+      "draws": 0,
+      "losses": 1166,
+      "score": 0.42162698412698413
+    }
+  },
+  "native_shard_wall_seconds_sum": 1178.6,
+  "native_games_per_hour": 12315.628712031224,
+  "new_games_generated": false,
+  "interpretation": "Per-color raw scores mix supplied deck strength and pilot decisions; exploratory, not specialist proof or promotion criteria."
+}

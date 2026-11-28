@@ -1,0 +1,155 @@
+{
+  "actual_self_critic_controls": {
+    "g8": 179,
+    "parent": 179
+  },
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_fit",
+    "--init",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001/snapshots/step-1024/net.json",
+    "--parent-selection",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/analysis/selected-candidate.json",
+    "--source",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/data/final",
+    "--labels",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/data/final/labels.jsonl",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001",
+    "--threads",
+    "2",
+    "--seed",
+    "98320000000",
+    "--max-steps",
+    "1024",
+    "--max-seconds",
+    "1600"
+  ],
+  "automatic_long_run": false,
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-007-bounded-value-head-fit/command.json",
+  "command_sha256": "7db78e9244628656fd002927683280db29cccdeeee29e63e50a84e1d91a0aa9a",
+  "deck_mutations": false,
+  "deck_search": false,
+  "deployment": {
+    "actor": "candidate",
+    "critic": "candidate:self",
+    "openers": "originalG8"
+  },
+  "expected_sampling": {
+    "batch": 128,
+    "development_by_kind": {
+      "full_teacher": 7808,
+      "proof": 141
+    },
+    "development_records": 7949,
+    "expected_draws_by_kind_at_maximum": {
+      "full_teacher": 128461.53911958652,
+      "proof": 2610.4608804134737
+    },
+    "expected_draws_per_training_record": 5.83995722687578,
+    "expected_never_drawn_training_records_at_maximum": 65.28036262060047,
+    "interpretation": "expectations at maximum budget, not actual draws; fitter reports actual draw counts and may stop sooner",
+    "maximum_optimizer_updates": 1024,
+    "maximum_training_draws": 131072,
+    "sampling": "uniform over all training-state records with replacement; no cohort oversampling",
+    "training_by_kind": {
+      "full_teacher": 21997,
+      "proof": 447
+    },
+    "training_records": 22444
+  },
+  "focused_python_tests": 37,
+  "format": "lorcana-value-head-fit-input-review/1",
+  "frozen_parameters": 734768,
+  "input_files": 1704,
+  "job": "r4-007-bounded-value-head-fit",
+  "launched": false,
+  "native_tests": 24,
+  "prepared": true,
+  "promotion": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-007-bounded-value-head-fit/request.json",
+  "request_sha256": "d3f7e53641d83b7b285e1b3bb68e8df2aca610ad4b9c2e2a7f646faa7ec09a6e",
+  "required_inputs": {
+    "binary": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_fit",
+      "sha256": "77fad7ff7132163bd0464f9aa5b78c3ca454e0e48c00b2d26aaccf8c19e04b33"
+    },
+    "binding": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/core-runtime-binding.json",
+      "sha256": "f0a514a44831e91bddd65b447f5d11b9adbc0e7a8b46e571825f5dbaa9d383f1"
+    },
+    "binding_addendum": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/CORE_BINDING.md",
+      "sha256": "d236ea4ec8a6e3f4c05b376438b086df9ced91ef05e4b7f58e7e74ec57d00b51"
+    },
+    "case_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl.manifest.json",
+      "sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e"
+    },
+    "cases": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl",
+      "sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c"
+    },
+    "development_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/development/manifest.json",
+      "sha256": "74f3ae366c6fda65801096df548fb1ab58af0a4651d53e6b5fc91da71a0724a6"
+    },
+    "development_tasks": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/tasks/development/all.jsonl",
+      "sha256": "19a5a37ad10ae6625de0aef7f30c5e8ec4be3baf0729196d4921d03c3b0229bf"
+    },
+    "interface_tests": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/interface-checks-002/result.json",
+      "sha256": "7fa5aa0dd2884ed85be38bfae643fd9c5818a84326d86560dd5998883c52566c"
+    },
+    "labels": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/data/final/labels.jsonl",
+      "sha256": "02a574eaf19d682435c5f96e876e44a49e3636094e9670f366a53f57f874925a"
+    },
+    "native_tests": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/build-checks-002/result.json",
+      "sha256": "66c3d79ccf533bf2c90dc89cb0139c00bceccc7dc8bedd56c487179a6c546c64"
+    },
+    "original_v6_policy_reference": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+      "sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522"
+    },
+    "parent_header": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001/snapshots/step-1024/net.json",
+      "sha256": "086b1c9b021781c52b43a1105cc6d0d15ebf09288792f8acee886aad6b7e0173"
+    },
+    "parent_selection": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/analysis/selected-candidate.json",
+      "sha256": "da33bd3904bb2a871fed2a00ea1f46d76f0027899c96b8ce4dcaec2e3c9e326c"
+    },
+    "plan": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/PLAN.md",
+      "sha256": "8545ef83de8fd73f73a4499f462ad0941375a396e4ff6b956384c33310c51587"
+    },
+    "preparer": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/prepare_learning_command.py",
+      "sha256": "d0616b1d9c3d58ec430d0a1f8ab677e69eafbf1d3a539d43c5af83c10d561ed1"
+    },
+    "selection_protocol": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/SELECTION.md",
+      "sha256": "b6677c161d582c7656f367b2a96ab967dc0c1fc050f35a530e30979928823e79"
+    },
+    "selector": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/select_games_candidate.py",
+      "sha256": "997dd7a18c24ff99af6fe9ee020473bcb57085e57a5137d1de1f66e81a648068"
+    },
+    "source_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+      "sha256": "ed05f46d457c03132a508b1e0f8f773474a3aa0a81a4167bfc31b143e677f2c8"
+    },
+    "validator": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/fit_validation.py",
+      "sha256": "39457912c7aca91a43f17253874c31339c1875195a239fcae829a012660b2fe6"
+    }
+  },
+  "trainable_arrays": [
+    "wv",
+    "bv"
+  ],
+  "trainable_parameters": 129,
+  "training_updates": 0
+}

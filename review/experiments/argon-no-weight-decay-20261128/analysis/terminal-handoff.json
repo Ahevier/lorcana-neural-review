@@ -1,0 +1,281 @@
+{
+  "accepted_checkpoint": "G8",
+  "active_jobs": [],
+  "automatic_long_run": false,
+  "complete": true,
+  "composed_runtime": {
+    "binary_sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af",
+    "critic": {
+      "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "extra_hidden_information": false,
+      "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+      "kind": "cardnet",
+      "moves": 4,
+      "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+      "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+      "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+      "scope": "all nonterminal searched-state values; actor policy retained"
+    },
+    "engine": {
+      "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "mulligan": {
+      "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "kind": "cardnet",
+      "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+      "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+      "rng": "main pilot stream, carried through unchanged",
+      "scope": "value mulligans and their greedy opponent prefixes only; main playing network unchanged"
+    },
+    "settings": {
+      "aggregate": "mean",
+      "az": {
+        "cpuct": 0.75,
+        "fpu": 0.20000000298023224,
+        "immediate_win_guard": {
+          "enabled": true,
+          "max_depth": 32,
+          "max_nodes": 1024,
+          "version": "certified-winning-turn/2"
+        },
+        "keep_looked_at": false,
+        "move": "most visited",
+        "noise": false,
+        "sims": 64
+      },
+      "dedupe": true,
+      "depth": 12,
+      "hide_all": false,
+      "keep_looked_at": false,
+      "kind": "search::Pilot (v4 and standin sides; one PlannerConfig for both)",
+      "lethal": true,
+      "lethal_depth": 20,
+      "lethal_width": 32,
+      "max_plies": 3000,
+      "quiesce": true,
+      "quiet_budget": 8,
+      "samples": 1,
+      "width": 8
+    }
+  },
+  "confirmation_started": false,
+  "decision": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/analysis/selected-candidate.json",
+    "sha256": "cc0c10abc047956b42a908647ef39eb0181af57a1112a443945d01923ce9b590"
+  },
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_errors": {
+    "errors": 0,
+    "missing": 0,
+    "replay_failures": 0,
+    "unfinished": 0
+  },
+  "development_knowledge_validation": {
+    "audits": [
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/development-001/knowledge-audit/result.json",
+        "sha256": "84109dc58bd2d0a7c2a839f580448b84e9ab1423ff98c81bfdaf88ca35cc1e11"
+      }
+    ],
+    "complete": true,
+    "knowledge_failures": 0,
+    "replay_failures": 0
+  },
+  "development_metrics": {
+    "deal_clusters": 96,
+    "draws": 0,
+    "games": 384,
+    "losses": 200,
+    "lower95": 0.43833408365541554,
+    "score": 0.4791666666666667,
+    "standard_error": 0.020833333333333336,
+    "upper95": 0.5199992496779178,
+    "wins": 184
+  },
+  "fit_model": {
+    "bin_sha256": "d5cabef94a65bd4b87a5eeb5f1d682eb1c2de11b02c2f7a38e902b6b309668c9",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/net.json",
+    "net_sha256": "799c5b7a8c6e229d64359ed1d982740c4debcafe6027da5ecdfcd953faa6ef64"
+  },
+  "format": "lorcana-r8-terminal-handoff/1",
+  "gate_games": 0,
+  "gate_requests": 0,
+  "next_fit_started": false,
+  "observed_epoch": 1795887555.704703,
+  "outer_receipts": [
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-001-focused-checks/execution.json",
+        "sha256": "b52d3120eaa1eea796529f2329e90531b271ea6ae8c6ee2d4776c2e7bb21807d"
+      },
+      "finished_epoch": 1795887069.239727,
+      "job_id": "r8-001-focused-checks",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 10.824948072433472
+    },
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-002-wd0-fit/execution.json",
+        "sha256": "5fe27df22404e4cdc4c86ff72578783fd7556be0f8c1216dc9e14538352c43e4"
+      },
+      "finished_epoch": 1795887200.494442,
+      "job_id": "r8-002-wd0-fit",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 41.06121802330017
+    },
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-003-development/execution.json",
+        "sha256": "2324ee4b61dd3245f4d4b26ac7122bf09ffadf38c3a53a14e4f2357b3d3e12ef"
+      },
+      "finished_epoch": 1795887322.2596889,
+      "job_id": "r8-003-development",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 106.71252775192261
+    },
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-004-candidate-probe/execution.json",
+        "sha256": "6ae43bf248a9ecb3460fe586f5e4395357ada4f750e2212b271cf783426ae0f2"
+      },
+      "finished_epoch": 1795887343.1382139,
+      "job_id": "r8-004-candidate-probe",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 5.820284843444824
+    },
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-005-selection/execution.json",
+        "sha256": "0c176e510162ec85512f3ae0d51e0e54792ff2d795966457932157d135a81668"
+      },
+      "finished_epoch": 1795887369.0528908,
+      "job_id": "r8-005-selection",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 10.857502937316895
+    },
+    {
+      "execution": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-006-observer-checks/execution.json",
+        "sha256": "6c889f73dd6f3f876548b6260038b894517466f7fed74de669387e9e6967ff43"
+      },
+      "finished_epoch": 1795887449.468909,
+      "job_id": "r8-006-observer-checks",
+      "outcome": "complete",
+      "returncode": 0,
+      "wall_seconds": 5.200178146362305
+    }
+  ],
+  "paired_differences": {
+    "parent": {
+      "deal_clusters": 96,
+      "games": 384,
+      "lower95": -0.07708239543073059,
+      "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+      "reporting_only": true,
+      "reused_development": true,
+      "score_difference_frozen_minus_self": -0.026041666666666668,
+      "standard_error": 0.02604166666666667,
+      "upper95": 0.02499906209739725
+    },
+    "pass12": {
+      "deal_clusters": 96,
+      "games": 384,
+      "lower95": -0.10458431912481178,
+      "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+      "reporting_only": true,
+      "reused_development": true,
+      "score_difference_frozen_minus_self": -0.057291666666666664,
+      "standard_error": 0.02412934769780645,
+      "upper95": -0.009999014208521555
+    },
+    "r7": {
+      "deal_clusters": 96,
+      "games": 384,
+      "lower95": -0.07410907606461531,
+      "randomness": "same starting deals and initial per-side seeds; later RNG consumption may diverge",
+      "reporting_only": true,
+      "reused_development": true,
+      "score_difference_frozen_minus_self": -0.0390625,
+      "standard_error": 0.017881234727300212,
+      "upper95": -0.004015923935384691
+    }
+  },
+  "probe_coverage": {
+    "complete": true,
+    "completed_cases": 179,
+    "errors": 0,
+    "expected_cases": 179,
+    "replay_failures": 0,
+    "valid": true
+  },
+  "probe_metrics": {
+    "guarded_pair_score_sum": 49,
+    "guarded_proof_score_sum": 96,
+    "pair_cases": 83,
+    "pair_conditional_probability_mean": 0.49556468889223093,
+    "pair_outside_untested_neutral": 8,
+    "proof_cases": 96,
+    "unguarded_proof_score_sum": 79
+  },
+  "promotion": false,
+  "remaining_category_seconds": {
+    "confirmation": 1500.0,
+    "development": 187.46718740463257,
+    "fit": 258.93878197669983,
+    "gate": 1500.0,
+    "preparation": 578.3175489902496,
+    "reporting": 174.7998218536377
+  },
+  "remaining_global_seconds": 5379.397550106049,
+  "resource_snapshot": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/analysis/resource-after-trial.json",
+    "sha256": "d5daf781bc94c55cc4b2e3f143dff0ada5c0d565e77cda595f687c6f25394763"
+  },
+  "status": "no_candidate",
+  "supervisor_queue": {
+    "pending": [],
+    "running": []
+  },
+  "unused_value_head_sentinel": {
+    "arrays": [
+      "wv",
+      "bv"
+    ],
+    "bitwise_unchanged": true,
+    "final_sha256": "45328fa25b4de4f74cb7c6dff49ea526666032ae8cd61cbc22817331ecb9a53b",
+    "initial_sha256": "45328fa25b4de4f74cb7c6dff49ea526666032ae8cd61cbc22817331ecb9a53b"
+  }
+}

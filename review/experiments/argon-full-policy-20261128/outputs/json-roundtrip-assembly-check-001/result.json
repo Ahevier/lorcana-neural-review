@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "1dee83d938d1509da69d635f7e8225778969fcf214bab830aeb19727c6597ce1",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/commands/r2-033-approved-compatibility-assembly.json",
+  "command_sha256": "31d4219418d6b2b0b59c65adae8286450580e450d04528e493e058ec345f6636",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "approved-exact-line-compatibility-assembly"
+}

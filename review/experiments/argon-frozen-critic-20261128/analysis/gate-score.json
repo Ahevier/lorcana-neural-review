@@ -1,0 +1,884 @@
+{
+  "automatic_long_run": false,
+  "baseline": {
+    "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 135,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412"
+  },
+  "campaign": "argon-frozen-critic-20261128",
+  "candidate": {
+    "bin_sha256": "8258ff30969b5377a7dadd3da50107f8cd03cda719f3c69837a41023f7a2c652",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass12/net.json",
+    "net_sha256": "855121320b6fa5edc5a42668937d4eac53eac5aab89cab18d47472f737408631"
+  },
+  "complete": true,
+  "critic_mode": "originalG8",
+  "deal_clusters": 1008,
+  "deck_mutations": false,
+  "deck_search": false,
+  "errors": 0,
+  "format": "lorcana-argon-repair-fresh-strength/1",
+  "games": 4032,
+  "interpretation": "One independent block; never pooled or used for fitting.",
+  "knowledge_check_scope": "Separate frozen replay auditor checks initial/every-ply/final knowledge with exact source coverage; saved game binary unchanged.",
+  "knowledge_failures": 0,
+  "knowledge_validation": {
+    "audits": [
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/knowledge-audit/result.json",
+        "sha256": "0fc5e982541c215f83b6ce2ceb77349737b33897f8296012f5c695134a2f109d"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/knowledge-audit/result.json",
+        "sha256": "4a51a68d37957e5c4000e18c7f63063fe67c5bc692ab55ac58ea699d2e5bbc52"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/knowledge-audit/result.json",
+        "sha256": "13e1a5980024be7a27f9c70e4007186f5c66edc333bfebbb5cdf1447d43c862d"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/knowledge-audit/result.json",
+        "sha256": "0cf41da95a02974602b23b2e74ced6ecee8bb73b8fd4ccb32f1b11791c4df991"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/knowledge-audit/result.json",
+        "sha256": "c0b6ccebf13c6694374f2706d054ed205535b76dbaa28b7e3cebbd9aee0e0e4c"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/knowledge-audit/result.json",
+        "sha256": "99e4dfad2bf939002fd5e0e17a5df39837a492965b2d29f062f6760695ef1b45"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/knowledge-audit/result.json",
+        "sha256": "05e7ab9c6c540fe9b1adc0aef35e85c203b31a84042fdfc69a870806eb0fb6d5"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/knowledge-audit/result.json",
+        "sha256": "d5d18bb5580b9762cecfbdcf5ba6c6aa2e4df301b3e2b89035866299052205c6"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/knowledge-audit/result.json",
+        "sha256": "cc1cbb095a78107c824b5565146d316225408ef90055684c0c1512584c5af22e"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/knowledge-audit/result.json",
+        "sha256": "df3796d4292467bcf7fbe950e2e81b588ac6200934087ee62980b0550a853a6f"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/knowledge-audit/result.json",
+        "sha256": "9b5fcd6d7169752db0dcb280bd43adf13483adabe5246a31d1f9733c1d636d62"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/knowledge-audit/result.json",
+        "sha256": "f2ed2c8bcdce5590933c01e46b34db72225cfd497f50fe701e17e406279fff60"
+      }
+    ],
+    "complete": true,
+    "knowledge_failures": 0,
+    "replay_failures": 0
+  },
+  "lower95": 0.49277754933891527,
+  "missing": 0,
+  "one_sided95_lower": 0.49485583932923405,
+  "passed": false,
+  "phase": "gate",
+  "promotion": false,
+  "replay_failures": 0,
+  "runtime_sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af",
+  "score": 0.5057043650793651,
+  "selection_sha256": "bc323a80224c76cf6498eee8b75b1d3b89677eab3553afd7a316bcd8e820f417",
+  "shards": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/result.json",
+      "sha256": "8b0bd8e62d3555139db170fc80cef4ef13db9f4a5797de09562f69cf216c83fb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/result.json",
+      "sha256": "d4b51355926d39bf5f013f86407a6125f36c6e29697b8186c98548e6ea2c756c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/result.json",
+      "sha256": "4e39e14092066567bb9d4e599d33ddb02745d431b00920dede21bc51743831c8"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/result.json",
+      "sha256": "9918486178ab05869d34d3943ece37d357d4ab1d71ca366c433da8e32d1df701"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/result.json",
+      "sha256": "a9acf29809a63dbc7954208d5d1e172400ec0f0b14571a0681a11e93d4b57c39"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/result.json",
+      "sha256": "42c4c101d700362b672996ceaa78ca5a0114ebe14cdd38944652005a93937090"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/result.json",
+      "sha256": "b8d07e25eaed428461d1b844b4c9284302bd43bee00ba755a3389199acd3e5c5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/result.json",
+      "sha256": "96e04143b1bc5831d363b6f3865be7c38679cef377f3f466506af5d4b47f5f1b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/result.json",
+      "sha256": "9f776327fb3db498a7dfad3820c75464df4bc6ffe758b65c31cef615cc05615c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/result.json",
+      "sha256": "889535cd2719bdae032f4bb26f4c7e81928d7e5a4e9f74353d5c1fd0af7bc266"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/result.json",
+      "sha256": "086bbb57053752791871ef3fc90ff13162e16cfa1cbb76f8c43ff46d8d7802cf"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/result.json",
+      "sha256": "b675a159b6158f45e1f8063d8f49ea01fe667d05f451bfdcf37be3f9966c0230"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/onpolicy_supervised_job.py",
+      "sha256": "04d245d779a4db2e224046a516eac8378b52b52fa280192b2948146532babd5b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/paired_pilot_effect_v2.py",
+      "sha256": "14bb9814616f141630cc5c7cbf4cf5dc81a22a378be357458750ec90f6889e96"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_eval_knowledge",
+      "sha256": "5fc695aee9f33f52077bd95cb970442d833701891ed25d14da217add82dd9f4b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/core-runtime-binding.json",
+      "sha256": "df90dfe575a167355eb31959cf66a6fd07d963dfb5eec2313de5984d36a869bb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest-knowledge.json",
+      "sha256": "2280615636483a210861649978c17173a78a7054a8cfea9a398372e45761fcb5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/fit_validation.py",
+      "sha256": "0d617f53b247ad2617c53ee5e08add030396a513aa17d3e3d8301e2308b362bf"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/lifecycle.py",
+      "sha256": "6309d61cc84023d9ccadbabc1657b3508a8ee5f0dd5998ceee0aeaddffe08cd4"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/replay_knowledge.py",
+      "sha256": "87b163442a960ddeadf326e92da3c6dfffb2fd8f7e1147fbfdb3522fc83c4271"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/resource_budget.py",
+      "sha256": "e0258240273adfbbd1caebc6093f4636c038ba18e4864cc53370cf3b725247b3"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass12/net.bin",
+      "sha256": "8258ff30969b5377a7dadd3da50107f8cd03cda719f3c69837a41023f7a2c652"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass12/net.json",
+      "sha256": "855121320b6fa5edc5a42668937d4eac53eac5aab89cab18d47472f737408631"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/knowledge-completion-002/result.json",
+      "sha256": "38b58deefaff2c8f412b5faf3897c74d6c1fb439006fa4fa78646e7dd8941b0b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/knowledge-control-001/result.json",
+      "sha256": "76f080969f6320ca0dde080ceb119d274009c0d72848fb95841b3985f8d5c064"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/PLAN.md",
+      "sha256": "196da98e450fa9453c9f64fa3fc1a9d235a9d78b8811dc7be3b13771eea3f330"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/SELECTION.md",
+      "sha256": "d57eb75766aca1cb69e8e22cbdba40124e3eed5ba3c32b26dae7e63a02cc1004"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/analysis/selected-candidate.json",
+      "sha256": "bc323a80224c76cf6498eee8b75b1d3b89677eab3553afd7a316bcd8e820f417"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/inputs/core-runtime-binding.json",
+      "sha256": "0851e06aed8c988b735bb8e39fa4782fc4ef9e5b597f9a2d02f57a18cc12cb85"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/jobs/development_eval.py",
+      "sha256": "ed7bd8a5869176250b2422351c9de03f0f8c3a4cad998786eb27f06264b40e85"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/jobs/frozen_probe.py",
+      "sha256": "fc81dbc2c16d80bb7b1af62d66bceb6d0abecf742e1ab3e305669144d9b2e6b9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/jobs/strength_eval.py",
+      "sha256": "e2e967d65555eafb63a9b7e84a4c6da114968834280f489430921ab1da614679"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/games-command.json",
+      "sha256": "9c94b1b2981b7839f6957fd395a622b29a1492a25f5237010d954175876e2a21"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/knowledge-audit/result.json",
+      "sha256": "0fc5e982541c215f83b6ce2ceb77349737b33897f8296012f5c695134a2f109d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/knowledge-command.json",
+      "sha256": "6b8290060eada76f1a77a3fda6b3dd3ff602b70dfdf0a2c3428f8c1ffb847e38"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/eval-00.jsonl",
+      "sha256": "2b51e7037e42d8ddebd642fa345490808b6877c9beb1541f0f1f57f601a67e00"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/eval-01.jsonl",
+      "sha256": "dbd249ac01b81fa8c1ea07a1d3f79dfa1a9ffa18cff56973cb067417fd811349"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/eval-02.jsonl",
+      "sha256": "57cfda9c4d59e725beb81b76c79b5714befc6f9105c8ed0421ecbd7a86c433d0"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/eval-03.jsonl",
+      "sha256": "e590e6ed213851ac909acf3521dc3a2823b5546ddd69e853bb72fc1e8ea8a8a4"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/run.json",
+      "sha256": "75e244de7d7319caaa64706525490c000c15fbf66f1c08818c2c1136d3d521f9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/native/summary.json",
+      "sha256": "050e0fc69a215a0a283db39e62ed77fb4c9c6ac7f08e26abc1057ed814ee9822"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/result.json",
+      "sha256": "8b0bd8e62d3555139db170fc80cef4ef13db9f4a5797de09562f69cf216c83fb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/tasks.jsonl",
+      "sha256": "993005a7f787c30acae00e86f602a33177185f09031037a8cddfcdb0d9ce96ed"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/games-command.json",
+      "sha256": "8e568c6e2397e6a168c2ffacfb478bb44ade9f40f167b92b263e63b8813bae54"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/knowledge-audit/result.json",
+      "sha256": "4a51a68d37957e5c4000e18c7f63063fe67c5bc692ab55ac58ea699d2e5bbc52"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/knowledge-command.json",
+      "sha256": "62768e7fe408a109670fe5d5dd564718c2a5c319740b7a30fe7e578d43a7604a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/eval-00.jsonl",
+      "sha256": "5c6915ad87077c4bf0a842ed635a8b2b7748aaf21107e2d878101013e871bd04"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/eval-01.jsonl",
+      "sha256": "4000ccf346d47ad074eef012ddcfc534c90624aba525cd5aef8acf9275c9e837"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/eval-02.jsonl",
+      "sha256": "4719a6fe7b912f32b46f3bcc849a379c6b995ea3522a1604f7cc5c173466668c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/eval-03.jsonl",
+      "sha256": "9c91093affe8ca98b97148a539f3251c45eec84af6061d27d9a48258caeacae3"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/run.json",
+      "sha256": "d8a7140b61713a7bfb37015be852de9ea2b828960640b083463b9b907edc35b6"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/native/summary.json",
+      "sha256": "d1af934e43509990aac4aa5ab35ee981debd5a6dae27e4fbfb329eca6ddfe4b9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/result.json",
+      "sha256": "d4b51355926d39bf5f013f86407a6125f36c6e29697b8186c98548e6ea2c756c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/tasks.jsonl",
+      "sha256": "0b1dafd4bcefcf3d2dfa59f6f7e973cdc673b1c0223d6bcd56d8d5d978afa147"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/games-command.json",
+      "sha256": "10c3ab12e7b5fb49fea6dfa72416ba29c92306b412b2658d6497b58d4c68a04f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/knowledge-audit/result.json",
+      "sha256": "13e1a5980024be7a27f9c70e4007186f5c66edc333bfebbb5cdf1447d43c862d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/knowledge-command.json",
+      "sha256": "72f2fa960324bc8e6ca3df86a6a8e3b38069e74fb536ab8843ce940e08c46075"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/eval-00.jsonl",
+      "sha256": "fcdd5a33db3ab32bbf38a1433326c9d3b7778bce0aa84dea481feca8611cb385"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/eval-01.jsonl",
+      "sha256": "99d4a0b70fe2b1201092c910cbbc66541c7e937713739ec01ff078d60843c027"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/eval-02.jsonl",
+      "sha256": "a5b588634c8a94586e0ef6ccb46eb7e9024d8a575451afa86bb50ac0b1037cac"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/eval-03.jsonl",
+      "sha256": "cd48b62a40abd6a9de887f14856b355d859fd1ed8e24a477c88c1503cfcd6533"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/run.json",
+      "sha256": "c5fd52f61f05c832305b01e534814ba88f6d1a3eedba73a7c57a6e6499253503"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/native/summary.json",
+      "sha256": "2ddee1a9e5acc03129df85a2740ff706e1e2130af85ce5a5895186175cc57f80"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/result.json",
+      "sha256": "4e39e14092066567bb9d4e599d33ddb02745d431b00920dede21bc51743831c8"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/tasks.jsonl",
+      "sha256": "78efe37b13f66737f4934b9c59f19aa5860b321a310c2024edccf1cd91afe20f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/games-command.json",
+      "sha256": "5d939c599bf0c5f3c71c4fee23bf8f081658ba0e27273a796500d19c32765268"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/knowledge-audit/result.json",
+      "sha256": "0cf41da95a02974602b23b2e74ced6ecee8bb73b8fd4ccb32f1b11791c4df991"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/knowledge-command.json",
+      "sha256": "3f67bf594fe300e6c933303065dff9f3d3c54f4bb8ec4828e752407c1f581e62"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/eval-00.jsonl",
+      "sha256": "f1f7dec7010e699cb65123a38082df9b91a68811eee942dbc44a7a6dcd70a05d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/eval-01.jsonl",
+      "sha256": "531b2246a959399c752aa8f5911ddfab3044f559a8834b075155d68c159e7bfd"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/eval-02.jsonl",
+      "sha256": "0bec763b4043aa018200d72952e7f0d46e7e7eecd19833cd6e9988e7ee2325fe"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/eval-03.jsonl",
+      "sha256": "139f2bc7d0fc6386aa4afb0181774e02f407c2b3a464d15cd11dcc3fa2f5e440"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/run.json",
+      "sha256": "1f6f48cde7f5ea4354cca51f70bdb3983d526826e666fc34888730c222fed96d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/summary.json",
+      "sha256": "b3d6283324fe7bab868a6674c096628fc6abc26830fc02fb6b6d76b1116f1fbc"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/result.json",
+      "sha256": "9918486178ab05869d34d3943ece37d357d4ab1d71ca366c433da8e32d1df701"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/tasks.jsonl",
+      "sha256": "efdb20eedc302374142e13c3d1b29d31485fe0b82bd1b3a54910d4ce66585443"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/games-command.json",
+      "sha256": "a9c8d589e0585fac11940bcc59cb7ffe3e7e037d03dbfcbe4def79743814f04f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/knowledge-audit/result.json",
+      "sha256": "c0b6ccebf13c6694374f2706d054ed205535b76dbaa28b7e3cebbd9aee0e0e4c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/knowledge-command.json",
+      "sha256": "27b3a7d3f4d693939afff1c21c8a7abdb868a6d7662ac55db0cc4611fa6842a9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/eval-00.jsonl",
+      "sha256": "b07eee22f80abd3858cd888cf026746ff2bbcd4df2ae155309e1f0a57ff4d869"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/eval-01.jsonl",
+      "sha256": "567290f780cea2cfb40cd6eed2be3386e891984032852c459c00bbde65ebb967"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/eval-02.jsonl",
+      "sha256": "48d50c691534dc7ba00d25a4972f1355ff6ac8a058e5bd010a43ee5ddd79a699"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/eval-03.jsonl",
+      "sha256": "91c2218eac1a925996b202cdea7227f5f469dde9c0cbfcd5fc55da76678287d9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/run.json",
+      "sha256": "f08b1315f33958119a681b66a0f4ea00f0bb176b55c42a486d8a121977c3a5f0"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/native/summary.json",
+      "sha256": "a796daedd9ae1c4029aace2fc5af92330e924fdee255656bd3debb8f1c185269"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/result.json",
+      "sha256": "a9acf29809a63dbc7954208d5d1e172400ec0f0b14571a0681a11e93d4b57c39"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/tasks.jsonl",
+      "sha256": "64c65da9d1c897c30ec7a08efd8151a9933361373ba26f3ec43fd87e5c655393"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/games-command.json",
+      "sha256": "76f7dc2bf6d8058787991ffb694feaee127079e21907ac4259033f1c7071aa78"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/knowledge-audit/result.json",
+      "sha256": "99e4dfad2bf939002fd5e0e17a5df39837a492965b2d29f062f6760695ef1b45"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/knowledge-command.json",
+      "sha256": "8b376e32cd2be2712547679f74805ea1ec1b7cfc6005b9688e99a7f4395fd068"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/eval-00.jsonl",
+      "sha256": "62fce116cce33ad9e96c95c212d8fa1a65101f968f8b1a2756fb090508fa811c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/eval-01.jsonl",
+      "sha256": "d4c0def11fe044fb8525077f10dbc5804ac660f15a1695cc3db254e71842fd99"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/eval-02.jsonl",
+      "sha256": "92bb3badadd6c482716716385115651dbd2d534f10e3f75e0fb02c2ddcfc1c9d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/eval-03.jsonl",
+      "sha256": "097f59d81ff348dc47d4849a5c5f36f5600e8a6ae2e9d336e3552d0ec0b0c028"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/run.json",
+      "sha256": "1ee839b891bfa1f60996bb48e18629c59b33364b4a6cdb328fb0393a6f65f029"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/native/summary.json",
+      "sha256": "0d2a24b64589f901c6b30a15dc5cfdf96b9a2a730f8d0ae48f2a329dd8fd2a55"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/result.json",
+      "sha256": "42c4c101d700362b672996ceaa78ca5a0114ebe14cdd38944652005a93937090"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/tasks.jsonl",
+      "sha256": "a6991f0590b9132c2a050b54a896c67b2ca805f48a854043b61f50e0107e267c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/games-command.json",
+      "sha256": "3cea2d7be9f1911c219bf2e8d3cc5f3bed1caaf8277daed5a42a8c6051bf1665"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/knowledge-audit/result.json",
+      "sha256": "05e7ab9c6c540fe9b1adc0aef35e85c203b31a84042fdfc69a870806eb0fb6d5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/knowledge-command.json",
+      "sha256": "5658dec9263dfaf226da184d008902177adaa510ad766b91b011f6d79a3b1bc2"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/eval-00.jsonl",
+      "sha256": "e1664e27897a9579ce2ca025c8205d86e7d2c80b9712b049d3289e68d4ef075d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/eval-01.jsonl",
+      "sha256": "5aa8197fb5935ad03f5f79bdcc4a2e0694496293a56f5d685add837913200894"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/eval-02.jsonl",
+      "sha256": "65abe743d5d7f8a49029d562bff425146d641ddb71aa4d3109e95b864577f665"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/eval-03.jsonl",
+      "sha256": "a402982e43daa253d8e0cbb530e80b89c4dd85c542e18ab998db10c0af9ab791"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/run.json",
+      "sha256": "aafad4b948088b8f5a71bfce17257305677e857cb08e4b580764114608d8b5ce"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/native/summary.json",
+      "sha256": "ef94a3ef6780dab01e1e01e27dda02c008493a848c15070326c34cc06cbf7015"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/result.json",
+      "sha256": "b8d07e25eaed428461d1b844b4c9284302bd43bee00ba755a3389199acd3e5c5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/tasks.jsonl",
+      "sha256": "e4a8d3be3faaf44ba752c6d8a80a6eef22bfe9f5e6dbcefcd87b87a13186f23c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/games-command.json",
+      "sha256": "e4511d34ab8c01a03de50af164092046eab5f6e8d34f1befafb78e9e4b88078d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/knowledge-audit/result.json",
+      "sha256": "d5d18bb5580b9762cecfbdcf5ba6c6aa2e4df301b3e2b89035866299052205c6"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/knowledge-command.json",
+      "sha256": "70a212992866b86607d096a22d57e2ab802a0ba306df1cf0f90d314d4feac72f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/eval-00.jsonl",
+      "sha256": "34bb2bd0b18f53b880413ef4cbb2a8902416b4ba1e3464d63df81612a154436a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/eval-01.jsonl",
+      "sha256": "33f9ab7147bc03c85361e1aa8a9ec1ea0e9bb6123c90ff0e998ca13aa90fe60c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/eval-02.jsonl",
+      "sha256": "ecf1211d76f8a1a49f8c185c25f19bd0ad651b50a9595b2ce93fe7372fee5cd3"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/eval-03.jsonl",
+      "sha256": "4947fb87338f8562cfc3dd1cd98bb804759908049bb7e01d00defaee4e870548"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/run.json",
+      "sha256": "dea080f268d92851851b318bd1168bd1c5a8c05cd26cabd47a52709cd4a3eab8"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/native/summary.json",
+      "sha256": "024718b08dd0cfd7f28970841ef99aa2a4ed7852f0e99c5e7ca62afc958dfa1d"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/result.json",
+      "sha256": "96e04143b1bc5831d363b6f3865be7c38679cef377f3f466506af5d4b47f5f1b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/tasks.jsonl",
+      "sha256": "e7b8acc2b43cce9a2d8eae977e097864d57a955583a768df2e7cc2f3593b52b9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/games-command.json",
+      "sha256": "08ef2a6f19c93566b1895a71e3d551a67d6b391c808ff0f6a97a1f7c3bdad409"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/knowledge-audit/result.json",
+      "sha256": "cc1cbb095a78107c824b5565146d316225408ef90055684c0c1512584c5af22e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/knowledge-command.json",
+      "sha256": "78372e68ba6be62045780fe3f9306ebd086f30cc9320a396cb0578f298f220e9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/eval-00.jsonl",
+      "sha256": "84d56ce7dd827db3a2a72d0aa6417530b239a1f2ed85624d3adf1ca789e3222a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/eval-01.jsonl",
+      "sha256": "2d136bff826fe2d7a4294a17a0829a70515197ff59ec399a01ce79e5e4046735"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/eval-02.jsonl",
+      "sha256": "759ab00dd631ba3984c735e2252037c5017821c8eb8a91a68c02c31bafd157ed"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/eval-03.jsonl",
+      "sha256": "efd8eac693be7e0354243c74331e434a16a6ee0b0c4f6ba79f6a0547f7b66e5e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/run.json",
+      "sha256": "359560246933d77a08cf87c6f787edae4967be10c405f69eea24ed4a1630208b"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/native/summary.json",
+      "sha256": "431cea4396773f836b4500e4e9420290b5712df5788e2484311ac3fc4702c24f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/result.json",
+      "sha256": "9f776327fb3db498a7dfad3820c75464df4bc6ffe758b65c31cef615cc05615c"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/tasks.jsonl",
+      "sha256": "c98d56916532672347467656bef64a71836ef73134c65a30c2a643ab0e6dcbb2"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/games-command.json",
+      "sha256": "3a0657669960d7d344a56686839599ff63038d350d23a66c21290283a468f507"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/knowledge-audit/result.json",
+      "sha256": "df3796d4292467bcf7fbe950e2e81b588ac6200934087ee62980b0550a853a6f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/knowledge-command.json",
+      "sha256": "9ec11d71ec2cbc263f33db45a9581d79868b1286c4394d8090ea195642968c1a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/eval-00.jsonl",
+      "sha256": "bfeadcbec9332ff71115c5c2cc50149b7a6c0892458f069c667ec967bb8808f1"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/eval-01.jsonl",
+      "sha256": "41903deb4ee89fbffbf5eb5e565ad52ae83e3475874c8dbf975ea71dd9b7e317"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/eval-02.jsonl",
+      "sha256": "74e84d45bcb894f6a1f52ba06ccb3cf1f573bd8c1de4383a845618f34d26ba14"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/eval-03.jsonl",
+      "sha256": "252c94d7777e5eac4896dcfa3e46d7e014533152bd49047cb7e93d6c4a529a00"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/run.json",
+      "sha256": "d5931dc5781e6f5f66dac19ad673c5a94a160c41c80b274c402fb06fb5d11ecd"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/native/summary.json",
+      "sha256": "ab23dc1764cd85a1d9ee73febe5863be90c3862a338ff416009420470ae1d644"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/result.json",
+      "sha256": "889535cd2719bdae032f4bb26f4c7e81928d7e5a4e9f74353d5c1fd0af7bc266"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/tasks.jsonl",
+      "sha256": "8e69413706c88a62f1f879eed33e9863c57c8551e24af549c5ce19970ec23f09"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/games-command.json",
+      "sha256": "c35972537ad24d8aa96e5150b134cf185b0b8978be7eec387dc0884e67ce5697"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/knowledge-audit/result.json",
+      "sha256": "9b5fcd6d7169752db0dcb280bd43adf13483adabe5246a31d1f9733c1d636d62"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/knowledge-command.json",
+      "sha256": "8c7dab3ee1ba96f60737bb79ea3d58f5fc545030ba35236768e081c34957edbc"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/eval-00.jsonl",
+      "sha256": "4a350f2a335285293d8e875044651dafc05d72c3c9781e5787241af8a3e25c52"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/eval-01.jsonl",
+      "sha256": "c2fc3034a2f1cd320c213fb9283d2ed42a0699a7688f54ed34df1e04327211e5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/eval-02.jsonl",
+      "sha256": "fed8b3d7da4cbc86f1dd96bae5bb61d69b1db54a8a676639a05eddcbe97149c6"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/eval-03.jsonl",
+      "sha256": "0e22fdec33fb93821e3e45fe196fc15ea294440fabf3204fd758854b9cfb3817"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/run.json",
+      "sha256": "6b4927cfdbb768bcba3ebb54b85311a083bc69471ea34b9cbb54790f72cc6239"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/native/summary.json",
+      "sha256": "5f98384876679bd99f264a564ccd488d0f06fc276cd91055247857eb5a7355ae"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/result.json",
+      "sha256": "086bbb57053752791871ef3fc90ff13162e16cfa1cbb76f8c43ff46d8d7802cf"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/tasks.jsonl",
+      "sha256": "7953ca08e3f9cbd8d178c8eee79e369860f48a1b49975df6364501c9a020b1fe"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/games-command.json",
+      "sha256": "5cacfe4111369d8ecdc062104aba2f46400ec1f1eace3586ecf3f21c99777b29"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/knowledge-audit/result.json",
+      "sha256": "f2ed2c8bcdce5590933c01e46b34db72225cfd497f50fe701e17e406279fff60"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/knowledge-command.json",
+      "sha256": "06a58c68f3d8e37cf8fb74fd80824dfc58767a5eada60f3d82ffdfe44f63b1c9"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/EVAL_ONLY",
+      "sha256": "193f45dbb028d4c8076199a5067b54776bdf4f193f545ea33a12223425c0f03e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/eval-00.jsonl",
+      "sha256": "dc4d84765e8676c3fec171acbad09c518862f025029eb5fe072c65ae8cb8f9e5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/eval-01.jsonl",
+      "sha256": "ccb6e2fa5c9fb09494017fa90214e366e7e11e95eda4fca9c501ed083d3067f7"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/eval-02.jsonl",
+      "sha256": "f786063fcd82ba9163ae0144e169b6c09e668fdb5c65fdbee5013faf7d1a9f32"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/eval-03.jsonl",
+      "sha256": "91b523155deeed553a279669a970516190b7e7aedea5258f84777468b5dd10cc"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/run.json",
+      "sha256": "e91246166fd72d058041ce283703e643142b8580d55ce960c7e6f8a070d7f333"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/native/summary.json",
+      "sha256": "7364488f2905c6ad65abd5dfdf7a918e6c87ff396067fe67a71ee46e3064a352"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/result.json",
+      "sha256": "b675a159b6158f45e1f8063d8f49ea01fe667d05f451bfdcf37be3f9966c0230"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/tasks.jsonl",
+      "sha256": "3d5c02cae2c98587afb3efb25cc9b9e504e9311bb6c0c80bc134a0fe3f191fa5"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/tasks/gate/all.jsonl",
+      "sha256": "670034ea20e9fea7c3471db0ccf60a39b77e40e7ebb96e6ea71c3680d43664fb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/tasks/gate/manifest.json",
+      "sha256": "cef0229fd1c4998d135d4add29514167a3d008023d0b1fa670dd781568715948"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games",
+      "sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/prepare_fixed_tasks.py",
+      "sha256": "73edfebd733ac290c60410e77f031f88f6e36c6f986d49129832e5686dfe3398"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/gate-00/native/run.json",
+      "sha256": "d733d166611910edd242e1c8cec7f76db429c3bec7652ff5c1ad2f2375a10d0a"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/core-runtime-binding.json",
+      "sha256": "f0a514a44831e91bddd65b447f5d11b9adbc0e7a8b46e571825f5dbaa9d383f1"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.bin",
+      "sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+      "sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+      "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+    }
+  ],
+  "standard_error": 0.00659543534596295,
+  "unfinished": 0,
+  "upper95": 0.518631180819815,
+  "valid": true
+}

@@ -1,0 +1,22 @@
+{
+  "all_outer_complete_rc0": true,
+  "complete": true,
+  "development_games": 1536,
+  "development_models": 4,
+  "errors": 0,
+  "evidence_authority": "independently checked original outer/native/wrapper artifacts; controller diagnostics are not native outcomes",
+  "format": "lorcana-expert-complete-evaluation-validation/1",
+  "knowledge_failures": 0,
+  "proof_cases_per_model": 179,
+  "proof_models": 5,
+  "recovery_map": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/evaluation-recovery-map.json",
+    "sha256": "1456d0eb4387bf0d77fea394f0c84b2545dd44144ca02b40003a7bec47eafb1c"
+  },
+  "replay_failures": 0,
+  "source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/prepare_selection_packet.py",
+    "sha256": "52b58fe4e4ea1ac06795dfdf3b9b108c4cec48b724a5bb164456d441f093f4a5"
+  },
+  "valid": true
+}

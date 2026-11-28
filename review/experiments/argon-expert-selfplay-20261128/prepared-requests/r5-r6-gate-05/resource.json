@@ -1,0 +1,8 @@
+{
+  "category": "gate",
+  "format": "lorcana-expert-resource-job/1",
+  "global_cap_seconds": 10800,
+  "job_id": "r5-r6-gate-05",
+  "max_seconds": 117,
+  "phase_aggregate_cap_seconds": 1500
+}

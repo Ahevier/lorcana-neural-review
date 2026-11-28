@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/prepared-requests/r2-044-probe-step0512/command.json",
+  "command_sha256": "8219997462f8f23cd027464bdee81dda7dda903fe972ec555bf6edf5fd493fe5",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r2-044-probe-step0512"
+}

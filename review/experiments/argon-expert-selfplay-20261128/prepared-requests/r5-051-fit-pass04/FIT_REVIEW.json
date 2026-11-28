@@ -1,0 +1,63 @@
+{
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/cardnet_train",
+    "--init",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "--data",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04/net.json",
+    "--stats",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04/train.stats.json",
+    "--passes",
+    "4",
+    "--batch",
+    "512",
+    "--lr",
+    "0.0001",
+    "--wd",
+    "0.0001",
+    "--q-weight",
+    "0",
+    "--value-weight",
+    "1",
+    "--residual-decay",
+    "1",
+    "--residual-drop",
+    "0.25",
+    "--practice-share",
+    "0",
+    "--threads",
+    "2",
+    "--seed",
+    "98330000000",
+    "--held-out-every",
+    "20"
+  ],
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-051-fit-pass04/command.json",
+    "sha256": "7222766888655d6e5057118aa34b84d4628494360c9671555ad86c6c5c49317f"
+  },
+  "expected_held_out": 5639,
+  "expected_steps": 710,
+  "expected_train": 90861,
+  "expected_training_draws": 363520,
+  "hash_only_provenance_files": 1683,
+  "job": "r5-051-fit-pass04",
+  "launched": false,
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04",
+  "passes": 4,
+  "prepared": true,
+  "queued": false,
+  "request": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-051-fit-pass04/request.json",
+    "sha256": "8a306f3c83de7b244cc1b01cbc9a7773af66e2df331561e5267e1b71e0b487bd"
+  },
+  "resource": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-051-fit-pass04/resource.json",
+    "sha256": "6dfb9d38ee4cd9a3ac32eb0cc302c903b73d224ca9c9330ea24a4e9dd41ec2bc"
+  },
+  "safe_input_files": 360,
+  "total_outer_immutable_paths": 2044,
+  "wrapper_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04-check"
+}

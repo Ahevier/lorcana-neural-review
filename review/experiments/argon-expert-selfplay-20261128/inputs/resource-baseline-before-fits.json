@@ -1,0 +1,613 @@
+{
+  "active_jobs": [],
+  "category_caps_seconds": {
+    "collection": 3600,
+    "confirmation": 1500,
+    "development": 1200,
+    "gate": 1500,
+    "smoke": 300
+  },
+  "category_seconds": {
+    "collection": 1156.2056574821472,
+    "confirmation": 0.0,
+    "development": 0.0,
+    "fit": 0.0,
+    "gate": 0.0,
+    "preparation": 112.03298807144165,
+    "smoke": 10.22747015953064
+  },
+  "format": "lorcana-r5-resource-snapshot/1",
+  "global_cap_seconds": 10800,
+  "includes_failures": true,
+  "jobs": [
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795869710.070116,
+      "declaration": {
+        "category": "preparation",
+        "historical_exception": true,
+        "job_id": "r5-001-collector-focused-build",
+        "max_seconds": 1500,
+        "path": null,
+        "previously_reported_seconds": 35.393466,
+        "sha256": null
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-001-collector-focused-build/execution.json",
+      "execution_sha256": "e02c0f1d6a9cd8ca1ffe4f42a3f09328d6a5d62ff9dc81873599d84244e71a73",
+      "finished_epoch": 1795869745.463582,
+      "job_id": "r5-001-collector-focused-build",
+      "outcome": "complete",
+      "seconds": 35.393465995788574
+    },
+    {
+      "active": false,
+      "category": "smoke",
+      "claimed_epoch": 1795869895.908274,
+      "declaration": {
+        "category": "smoke",
+        "job_id": "r5-002-smoke",
+        "max_seconds": 180,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-002-smoke/resource.json",
+        "sha256": "b02385ac76582cae0d610a9a2b99dd98f5b62e956338235302f3b97b2d0243e3"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-002-smoke/execution.json",
+      "execution_sha256": "04e447ac6c69bdc9025a3bfcdb14f2a2e273920f270bacb5aca956d32c6d9890",
+      "finished_epoch": 1795869906.135744,
+      "job_id": "r5-002-smoke",
+      "outcome": "complete",
+      "seconds": 10.22747015953064
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795870206.929239,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-003-preparation-checks",
+        "max_seconds": 360,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-003-preparation-checks/resource.json",
+        "sha256": "875f17f3b9021c76b999b2b658e89759313e82079ba2e29026e1913926dcafc3"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-003-preparation-checks/execution.json",
+      "execution_sha256": "e74a3873816dfe5ff3ccaa75db23ba842abf97fcc7388706754c8c9166bf9dec",
+      "finished_epoch": 1795870212.116531,
+      "job_id": "r5-003-preparation-checks",
+      "outcome": "failed",
+      "seconds": 5.187291860580444
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795870392.617818,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-004-preparation-completion",
+        "max_seconds": 180,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-004-preparation-completion/resource.json",
+        "sha256": "0e9bee78a72a8763f81d56667d9f5ae1b61bd69d70e8e9c7354518259fd81516"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-004-preparation-completion/execution.json",
+      "execution_sha256": "885533640fa7e10ef29bad8ea846e5d9ac704e6601e372a0f23a2115854e54e6",
+      "finished_epoch": 1795870397.8084989,
+      "job_id": "r5-004-preparation-completion",
+      "outcome": "complete",
+      "seconds": 5.190680742263794
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795870773.806157,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-005-expert-helper-checks",
+        "max_seconds": 360,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-005-expert-helper-checks/resource.json",
+        "sha256": "8212155884ea7d9360071d266f293917aecadb99275ad7fa2b21100658199612"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-005-expert-helper-checks/execution.json",
+      "execution_sha256": "2be79a54cc09a565813043197a137984e4f0ab9e077e06813be18e7339766396",
+      "finished_epoch": 1795870778.9966888,
+      "job_id": "r5-005-expert-helper-checks",
+      "outcome": "complete",
+      "seconds": 5.1905317306518555
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795870854.2143831,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-010-collection-000",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-010-collection-000/resource.json",
+        "sha256": "84cf6dbca65a318c1c4b1cfad9a8a83cb2dd820f1f25977b03082b6908e6817e"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-010-collection-000/execution.json",
+      "execution_sha256": "70ea8537cddb5e03bdced21f78304520fc9c62c77c87c051dd72616f4c102a0b",
+      "finished_epoch": 1795870909.718154,
+      "job_id": "r5-010-collection-000",
+      "outcome": "complete",
+      "seconds": 55.50377082824707
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871075.169278,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-011-collection-001",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-011-collection-001/resource.json",
+        "sha256": "91d58ebacb6016993dbe5effc4724dc33ed167e351dad379713c77c3d6cb2f65"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-011-collection-001/execution.json",
+      "execution_sha256": "130c4305e41288467e505c61ff569ae69cb4956e09ea7edfc282df783259caaa",
+      "finished_epoch": 1795871120.609062,
+      "job_id": "r5-011-collection-001",
+      "outcome": "complete",
+      "seconds": 45.43978404998779
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871150.7081332,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-012-collection-002",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-012-collection-002/resource.json",
+        "sha256": "2bf3b7fc7772e6dd99e31df24940ddb1c19973af92f2e4e18ae82c791825ca47"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-012-collection-002/execution.json",
+      "execution_sha256": "517de4de76015a340c36cc77b5356def09cc7176354e01acc49374f7f7b73126",
+      "finished_epoch": 1795871196.1539268,
+      "job_id": "r5-012-collection-002",
+      "outcome": "complete",
+      "seconds": 45.44579362869263
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871211.209557,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-013-collection-003",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-013-collection-003/resource.json",
+        "sha256": "48b3882b3b903ce4cbf6de9f3ee7b0b0db8367bf825aac366bcf3c7e4f4cf701"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-013-collection-003/execution.json",
+      "execution_sha256": "3d3d012527cc2e6273326e98dc44f36996345b18308557cd99c4616f2208a7ff",
+      "finished_epoch": 1795871251.6304371,
+      "job_id": "r5-013-collection-003",
+      "outcome": "complete",
+      "seconds": 40.42088007926941
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871266.675584,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-014-collection-004",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-014-collection-004/resource.json",
+        "sha256": "ddf593f555a303dbb42ce7c8e5d0abf591c36e2dba11945e24331eecb1434062"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-014-collection-004/execution.json",
+      "execution_sha256": "919d50999a709f879e2c0aeae151e5717995de3ef4cd5c6fe707b1baebfd1846",
+      "finished_epoch": 1795871307.088861,
+      "job_id": "r5-014-collection-004",
+      "outcome": "complete",
+      "seconds": 40.41327691078186
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871322.1431072,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-015-collection-005",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-015-collection-005/resource.json",
+        "sha256": "b72a8232deec012eab8f204e6813cfaf4132537244fc0fd50f2b8976073abeb1"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-015-collection-005/execution.json",
+      "execution_sha256": "035ab774ab517dc85f14c9880cdbcba8196612f8368e8203f95d3ab21b9ebd11",
+      "finished_epoch": 1795871367.6052742,
+      "job_id": "r5-015-collection-005",
+      "outcome": "complete",
+      "seconds": 45.46216702461243
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871382.659652,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-016-collection-006",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-016-collection-006/resource.json",
+        "sha256": "272a68c08c1d99df420f94153448f31ae7e414fc9ec320ee89fd8f329f89d79c"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-016-collection-006/execution.json",
+      "execution_sha256": "60b25a6a7df83774a80e77a53acd9a62bebb2a07f9daffa9831f7704a699d002",
+      "finished_epoch": 1795871428.10372,
+      "job_id": "r5-016-collection-006",
+      "outcome": "complete",
+      "seconds": 45.44406795501709
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871443.158895,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-017-collection-007",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-017-collection-007/resource.json",
+        "sha256": "56d69b22c60f7879755cce1f994b8291cc7d087cbf7c4c6d602e607a637f0a7e"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-017-collection-007/execution.json",
+      "execution_sha256": "d7ed4e21a1d2ccd58534885d24811a430c7a55ec62337ba8cd6f2cce3caac6fd",
+      "finished_epoch": 1795871488.6210592,
+      "job_id": "r5-017-collection-007",
+      "outcome": "complete",
+      "seconds": 45.46216416358948
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871503.6674922,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-018-collection-008",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-018-collection-008/resource.json",
+        "sha256": "15e3884e4e75e45a277bf837a35dfc8e29cece024de4e85e209c195e13dbbd38"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-018-collection-008/execution.json",
+      "execution_sha256": "bff7c6beca8002ef046a30f4e02792724768a0b49be6776846554562faba50ee",
+      "finished_epoch": 1795871559.182493,
+      "job_id": "r5-018-collection-008",
+      "outcome": "complete",
+      "seconds": 55.51500082015991
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871574.236952,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-019-collection-009",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-019-collection-009/resource.json",
+        "sha256": "cc79dfdc80b2fbede078666ba65dceb0ae2e931faa819a23107ae4f6c1508e6d"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-019-collection-009/execution.json",
+      "execution_sha256": "5e3a7047732703d995468143a3ffe40ccdc5481b9b67b079b94b0acb3ff7d023",
+      "finished_epoch": 1795871619.7001579,
+      "job_id": "r5-019-collection-009",
+      "outcome": "complete",
+      "seconds": 45.46320581436157
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871634.751189,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-020-collection-010",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-020-collection-010/resource.json",
+        "sha256": "4e505d4478f8566735bf5b32d14eeb657843c2ef4078339a24fa70bdd9328521"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-020-collection-010/execution.json",
+      "execution_sha256": "b916147a2ca51725a5feead8e739282f942b7afc451b581582fcabd8d897fd47",
+      "finished_epoch": 1795871690.2804968,
+      "job_id": "r5-020-collection-010",
+      "outcome": "complete",
+      "seconds": 55.52930784225464
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871705.333311,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-021-collection-011",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-021-collection-011/resource.json",
+        "sha256": "844f57ba2cf3dceff5e4297547c631a43f4fc780cbfaf83c77c6632fab320147"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-021-collection-011/execution.json",
+      "execution_sha256": "8531edfaef4da409de5e6d6a9b8093c1f15d1286dc819c8edf3fda6b516d3c1b",
+      "finished_epoch": 1795871755.8042,
+      "job_id": "r5-021-collection-011",
+      "outcome": "complete",
+      "seconds": 50.47088885307312
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871770.861506,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-022-collection-012",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-022-collection-012/resource.json",
+        "sha256": "c8d72819fbf87ea49ff6dca48691aceec9cd2bbd02b27aedeca515927934700d"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-022-collection-012/execution.json",
+      "execution_sha256": "f6c95ea0121b322a128ccaf05a8ab42f717df573f86aebb6e4b4515bda4627db",
+      "finished_epoch": 1795871836.4014752,
+      "job_id": "r5-022-collection-012",
+      "outcome": "complete",
+      "seconds": 65.53996920585632
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871851.446176,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-023-collection-013",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-023-collection-013/resource.json",
+        "sha256": "f9ec0045f044b079a7ee6750c5a9355f43446aebb44757aad5813deeb8b74cff"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-023-collection-013/execution.json",
+      "execution_sha256": "275779066c7f07387b92c5c745ceb0240a3d608377ef74565438c8a91d9cf05d",
+      "finished_epoch": 1795871906.954466,
+      "job_id": "r5-023-collection-013",
+      "outcome": "complete",
+      "seconds": 55.50829005241394
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871921.999989,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-024-collection-014",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-024-collection-014/resource.json",
+        "sha256": "943fd0dc46ff590c121983fe09a267a4bb41c4fa0d1b893484837109196e0ee9"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-024-collection-014/execution.json",
+      "execution_sha256": "b345f32095e6895af4d718741ada2e925fe4860c2a259f921a8544147eaf06e9",
+      "finished_epoch": 1795871967.44082,
+      "job_id": "r5-024-collection-014",
+      "outcome": "complete",
+      "seconds": 45.44083094596863
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795871982.4943511,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-025-collection-015",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-025-collection-015/resource.json",
+        "sha256": "33ce4f614087413c52f6164454f945fc78869d6fd465b8af90e9f36cb443e58f"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-025-collection-015/execution.json",
+      "execution_sha256": "976b4e0b4af93545c34859a15c2b20d06d77b0dbf98a460fcf8c60433698de18",
+      "finished_epoch": 1795872022.923102,
+      "job_id": "r5-025-collection-015",
+      "outcome": "complete",
+      "seconds": 40.42875075340271
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872037.966176,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-026-collection-016",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-026-collection-016/resource.json",
+        "sha256": "074e70b68522577ce8150d57319d123b6111e0942a0889f6819ad2c2c9f0b914"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-026-collection-016/execution.json",
+      "execution_sha256": "79c4b801ab5cab5d39f3952dd643b23c3db2e41bfcfe71e994780ed4f9f7e13e",
+      "finished_epoch": 1795872078.351735,
+      "job_id": "r5-026-collection-016",
+      "outcome": "complete",
+      "seconds": 40.38555908203125
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872093.404567,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-027-collection-017",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-027-collection-017/resource.json",
+        "sha256": "9991b912b65cda3c301e2c3cc6c19b16b59950ba493168cddd4474306f3c5ad0"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-027-collection-017/execution.json",
+      "execution_sha256": "0e9f9257ee4ec5edba272cd41f39c403cd46252ae905dca17eff1021cd0f3e80",
+      "finished_epoch": 1795872138.8477252,
+      "job_id": "r5-027-collection-017",
+      "outcome": "complete",
+      "seconds": 45.44315814971924
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872153.897457,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-028-collection-018",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-028-collection-018/resource.json",
+        "sha256": "dd46b5cf5e36183b344de72cc8a9433131fb604442ca9038497d7220e94185a8"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-028-collection-018/execution.json",
+      "execution_sha256": "cd6c3e6be7545917341c458e88b90c39a2eaf591273b987601ecf40862d6e548",
+      "finished_epoch": 1795872199.373321,
+      "job_id": "r5-028-collection-018",
+      "outcome": "complete",
+      "seconds": 45.47586417198181
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872214.4276638,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-029-collection-019",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-029-collection-019/resource.json",
+        "sha256": "07db8e6d790e763fdf59544313f55eefade1d15e74bd1c527dbb58d640e3b87a"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-029-collection-019/execution.json",
+      "execution_sha256": "58f50f3b700ba79714e73cd3a70a34e3cfb0e434965478b312d19b685fed9920",
+      "finished_epoch": 1795872264.916585,
+      "job_id": "r5-029-collection-019",
+      "outcome": "complete",
+      "seconds": 50.48892116546631
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872279.9690628,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-030-collection-020",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-030-collection-020/resource.json",
+        "sha256": "ad48faeb5b0a90d4652894dc731e97b9c438b2dc545f9af345d6f1d2116d29c6"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-030-collection-020/execution.json",
+      "execution_sha256": "bca5a6d07ebb3afe4ee06af55c5797d8313be1340d49c9422c8149c255bece4a",
+      "finished_epoch": 1795872325.4334059,
+      "job_id": "r5-030-collection-020",
+      "outcome": "complete",
+      "seconds": 45.46434307098389
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872340.487832,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-031-collection-021",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-031-collection-021/resource.json",
+        "sha256": "5184abbcc13fdfb8974dbcab82ea5228147b28b4caf8316125d48c43400da075"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-031-collection-021/execution.json",
+      "execution_sha256": "a72e790c30ceb115c080b9e2f5dbf715a8eeacb01bef25312b5a737b0d0ba847",
+      "finished_epoch": 1795872396.008609,
+      "job_id": "r5-031-collection-021",
+      "outcome": "complete",
+      "seconds": 55.520776987075806
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872411.053558,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-032-collection-022",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-032-collection-022/resource.json",
+        "sha256": "102485b1c1ebc6771767243631ee1e1107699e73958a130c7126e03a8ac57fd1"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-032-collection-022/execution.json",
+      "execution_sha256": "66cda8a97efe445819c8935dcebc1e69388a9442de7ceda089844cbc9f96e5c7",
+      "finished_epoch": 1795872456.4925098,
+      "job_id": "r5-032-collection-022",
+      "outcome": "complete",
+      "seconds": 45.43895173072815
+    },
+    {
+      "active": false,
+      "category": "collection",
+      "claimed_epoch": 1795872471.5440168,
+      "declaration": {
+        "category": "collection",
+        "job_id": "r5-033-collection-023",
+        "max_seconds": 150,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-033-collection-023/resource.json",
+        "sha256": "53ec078d30d1447e22f942100a8e41ea4d4322a3eb1654cb007f394483c5d42f"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-033-collection-023/execution.json",
+      "execution_sha256": "771b749a87587fb87c946bdd96560e3653b7f980c6cd250af1f6d24132e7cbe4",
+      "finished_epoch": 1795872522.043951,
+      "job_id": "r5-033-collection-023",
+      "outcome": "complete",
+      "seconds": 50.49993419647217
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795872597.236756,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-040-aggregate",
+        "max_seconds": 360,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-040-aggregate/resource.json",
+        "sha256": "4fbab5a8bc9c4d25ec0862995830b8dc34713f25e6cbc4472a1868300515360e"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-040-aggregate/execution.json",
+      "execution_sha256": "27045ff6248bf5be3a7ec37e75bb74f58d42aff973524bf560188b52a690041a",
+      "finished_epoch": 1795872617.721747,
+      "job_id": "r5-040-aggregate",
+      "outcome": "complete",
+      "seconds": 20.48499083518982
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795872692.958464,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-041-knowledge-build-checks",
+        "max_seconds": 600,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-041-knowledge-build-checks/resource.json",
+        "sha256": "94b21914ec2f4a335e735c1948b6f58844d9b37c012f93f6b955c6f038bca848"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-041-knowledge-build-checks/execution.json",
+      "execution_sha256": "f4de9555cc428b90579e9d67bdfb70ad79d0b56045975a3b4ce6f6720ca17949",
+      "finished_epoch": 1795872728.345375,
+      "job_id": "r5-041-knowledge-build-checks",
+      "outcome": "failed",
+      "seconds": 35.386911153793335
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795873149.4349482,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-042-knowledge-completion",
+        "max_seconds": 360,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-042-knowledge-completion/resource.json",
+        "sha256": "ddca8fd7bd344578d114fd5b257e34f7f237040e668e4a691d83eb9b63b582fb"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-042-knowledge-completion/execution.json",
+      "execution_sha256": "661d0f07934d4e9d2748f40e4aefc02f2098d688082aa78c436c3ba6cb539ab8",
+      "finished_epoch": 1795873154.634064,
+      "job_id": "r5-042-knowledge-completion",
+      "outcome": "complete",
+      "seconds": 5.199115753173828
+    }
+  ],
+  "now": 1795873322.7173069,
+  "remaining_category_seconds": {
+    "collection": 2443.794342517853,
+    "confirmation": 1500.0,
+    "development": 1200.0,
+    "gate": 1500.0,
+    "smoke": 289.77252984046936
+  },
+  "remaining_global_seconds": 9521.53388428688,
+  "total_seconds": 1278.4661157131195,
+  "wall_rule": "sum claimed_epoch to finished_epoch, or now if active"
+}

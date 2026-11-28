@@ -1,0 +1,22 @@
+{
+  "automatic_long_run": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "expected_sampling": null,
+  "format": "lorcana-head-only-prepared-learning-request/1",
+  "launch_argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/launch.py",
+    "--request",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-018-game-selection/request.json"
+  ],
+  "launched": false,
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/analysis/selected-candidate.json",
+  "prepared": true,
+  "promotion": false,
+  "queued": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-018-game-selection/request.json",
+  "request_sha256": "ebdd2127bf78cdec7e88114f9a70d145133a84bf60a9af55da2059f64962f263",
+  "stage": "select",
+  "wrapper_output": null
+}

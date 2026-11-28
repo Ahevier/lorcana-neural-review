@@ -1,0 +1,222 @@
+{
+  "accepted_bot": "G8",
+  "accepted_checkpoint": "G8",
+  "active_job": null,
+  "automatic_long_run": false,
+  "candidate_probes_planned": 6,
+  "critic_mode": "candidate:self",
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_games_completed": 2688,
+  "development_games_planned": 2688,
+  "development_models": [
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "parent",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0032",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0064",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0128",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0256",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0512",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step1024",
+      "validated_complete": true
+    }
+  ],
+  "development_models_complete": 7,
+  "development_models_planned": 7,
+  "fit_complete": true,
+  "fit_started": true,
+  "fit_status": "complete; selected step64 fresh gate failed; accepted bot remains G8",
+  "format": "lorcana-value-head-run-status/1",
+  "gate_games_completed": 4032,
+  "gate_games_planned": 4032,
+  "gate_shards": [
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 0,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 1,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 2,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 3,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 4,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 5,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 6,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 7,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 8,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 9,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 10,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 11,
+      "validated_complete": true
+    }
+  ],
+  "gate_shards_completed": 12,
+  "gate_status": "failed",
+  "interface_tests": {
+    "attempt": 2,
+    "failed": 0,
+    "passed": 37,
+    "run": 37
+  },
+  "models_planned": 7,
+  "native_tests": 24,
+  "new_gameplay_games": 6720,
+  "new_gameplay_games_scope": "fixed R4 development and fresh self-critic strength-gate games",
+  "observed_at": "2026-11-28T12:39:48Z",
+  "observed_epoch": 1795869588.024436,
+  "optimizer_steps": 1024,
+  "owned_child_alive": false,
+  "promotion": false,
+  "selected_step": 64,
+  "selection_status": "selected",
+  "self_critic_probe_sets": [
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-g8-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-parent-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step0032-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step0064-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step0128-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step0256-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step0512-00"
+    },
+    {
+      "complete": true,
+      "completed_cases": 179,
+      "planned_cases": 179,
+      "tag": "probe-step1024-00"
+    }
+  ],
+  "self_critic_probe_sets_complete": 8,
+  "self_critic_probe_sets_planned": 8,
+  "source_manifest_sha256": "ed05f46d457c03132a508b1e0f8f773474a3aa0a81a4167bfc31b143e677f2c8",
+  "stage": "gate-failed-awaiting-root-review",
+  "strength_qualified": false,
+  "supervisor_alive": true,
+  "training_updates": 1024,
+  "weights_updated": 1024
+}

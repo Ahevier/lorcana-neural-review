@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "dashboard": {
+    "passed": true,
+    "seconds": 0.197,
+    "tests": 47
+  },
+  "deck_mutations": false,
+  "helper": {
+    "passed": true,
+    "seconds": 0.022,
+    "tests": 5
+  },
+  "javascript_syntax": "node unavailable",
+  "promotion": false
+}

@@ -1,0 +1,44 @@
+{
+  "adapter": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/development_runner_v2.py",
+    "sha256": "ffe2059cb9a36bed00748554def22d72d16bc1b6e3a016f68d4cda43c4f34e04"
+  },
+  "change": "Only replay-auditor log label knowledge-audit becomes knowledge for exact AUDIT_BIN",
+  "development_cap_seconds": 1200,
+  "failed_and_retry_wall_counted": true,
+  "format": "lorcana-expert-output-label-recovery/1",
+  "model_or_corpus_changed": false,
+  "original_map": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/evaluation-command-map.json",
+    "sha256": "696eed2c80c6e5d92068a73f8f8a96735b8a97c5f1ba3339db055f4e5b264110"
+  },
+  "original_sources_unchanged": true,
+  "parent_retry": "same tasks/models/settings; new output directory; original failed run never counted",
+  "preserved_failed_artifacts": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/FAILED.json",
+      "sha256": "7aacc7c981b6d294991f0595d76dde94c6ae0bdf103682778846281c6d1ad6bc"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/games-command.json",
+      "sha256": "8c93f8b82a6575522c048fdc94b1c07454003a5f7b561b0a9222db972ebf75fd"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/knowledge-audit-command.json",
+      "sha256": "d9320cc571b61f03856ce1b9b6d03fe3bc65c613326ce7abfe0e7c1273af9c0f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/native/run.json",
+      "sha256": "68880ec6dcc8fe1c8c37c69bbce5968d8c159b54e12d378457d3dcdff42da178"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/native/summary.json",
+      "sha256": "8e601eb593a5b0d63ba1df8e609780d337b64d1d58732cddfba2ebbc4ec93051"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent/knowledge-audit/result.json",
+      "sha256": "1a9327c5811acf69eda73d8694368da4fb94b434e4df8873e0f02c7c456d6d29"
+    }
+  ],
+  "selection_criteria_changed": false
+}

@@ -1,0 +1,139 @@
+{
+  "actual_engine_identities": {
+    "auditor": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "collector": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "games": {
+      "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "probes": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "trainer": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    }
+  },
+  "auditor": {
+    "build_result": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/knowledge-completion-002/result.json",
+      "sha256": "38b58deefaff2c8f412b5faf3897c74d6c1fb439006fa4fa78646e7dd8941b0b"
+    },
+    "control": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/knowledge-control-001/result.json",
+      "sha256": "76f080969f6320ca0dde080ceb119d274009c0d72848fb95841b3985f8d5c064"
+    },
+    "engine": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "executable": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_eval_knowledge",
+      "sha256": "5fc695aee9f33f52077bd95cb970442d833701891ed25d14da217add82dd9f4b"
+    },
+    "source_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest-knowledge.json",
+      "sha256": "2280615636483a210861649978c17173a78a7054a8cfea9a398372e45761fcb5"
+    }
+  },
+  "base_binding": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/core-runtime-binding.json",
+    "sha256": "f0a514a44831e91bddd65b447f5d11b9adbc0e7a8b46e571825f5dbaa9d383f1"
+  },
+  "build_result": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/build-checks-001/result.json",
+    "sha256": "68976fc63be981b898112ebd9ef37d2fe3bf5005dc76e519c655373d2ef8458b"
+  },
+  "collector": {
+    "engine": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "evidence": {
+      "run": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/run.json",
+        "sha256": "95a875920f9afae357d57e4a527946cd0025438624ad568694c6e1ded319e724"
+      },
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/summary.json",
+        "sha256": "ed5190e10c8c71b612d5262a1cda174071027c0d503c3e22b876b3871a8ffa20"
+      },
+      "wrapper": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001-check/result.json",
+        "sha256": "76fa88d519928f77d68aa1584e61e7dba2f1e2fa1ea5e16f55f29ae516dc68e2"
+      }
+    },
+    "executable": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_expert_selfplay",
+      "sha256": "dbcb7051529ff6c4050ec7eda126ffb99037a849cbf8a4bb5878c0d537ac33eb"
+    }
+  },
+  "complete": true,
+  "encoder": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f"
+  },
+  "format": "lorcana-expert-core-runtime-binding/1",
+  "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+  "helper_checks": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/helper-checks-001/result.json",
+    "sha256": "4c2e8a5e89e4e2a30732c4030cb156b1ead8d8a448bbc489bfbe273841ee030d"
+  },
+  "model_or_metadata_identities_rewritten": false,
+  "source_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+    "sha256": "c8e94bba22d6e2eb8fe7dc0414797e316fc50d3a06aaf48304c043553daac0cf"
+  },
+  "trainer": {
+    "engine": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "evidence": {
+      "identity_log": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-completion-001/trainer-identity.log",
+        "sha256": "234308a6ec234ec01cd8239a1c2bcdcefa57fd194b4424bb748cc0c5db144b85"
+      },
+      "identity_result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/preparation-completion-001/result.json",
+        "sha256": "7459fd24e58aaff1f64d7bce56b9bc6ebfa2c94502db56de78f2e57c8f8b03ae"
+      }
+    },
+    "executable": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/cardnet_train",
+      "sha256": "dfce19dfcbac5d2622d5528cdb406cccce70ac503c9c284e5d8933b4b402abc7"
+    }
+  },
+  "valid": true
+}

@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "77fad7ff7132163bd0464f9aa5b78c3ca454e0e48c00b2d26aaccf8c19e04b33",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-007-bounded-value-head-fit/command.json",
+  "command_sha256": "7db78e9244628656fd002927683280db29cccdeeee29e63e50a84e1d91a0aa9a",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r4-007-bounded-value-head-fit"
+}

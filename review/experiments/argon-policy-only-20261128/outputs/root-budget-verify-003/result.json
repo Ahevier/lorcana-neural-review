@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "passed": true,
+  "model_execution": false,
+  "new_games": 0,
+  "tests": "See original budget-tests.log",
+  "budget_source_sha256": "30707732dddcc98b397333b9abd19f0a779a2206cf89b52edc420cb77a782594",
+  "test_source_sha256": "6a960bb8aeb81ffa0ca7501d1e9b3fe1819adcb30e574f390c4e2ed15e58ca23"
+}

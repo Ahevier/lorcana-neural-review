@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-008-probe-step0064/command.json",
+  "command_sha256": "413e0d920e7c34593ed7112f47400c639be906733cadb1734366ceae9b2ca3a6",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r3-008-probe-step0064"
+}

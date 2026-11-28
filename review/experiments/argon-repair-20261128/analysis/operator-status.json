@@ -1,0 +1,19 @@
+{
+  "format": "lorcana-argon-operator-status/1",
+  "stage": "native_checks_passed_required_python_suite_running",
+  "active_air_job": "033-argon-lab-python-checks",
+  "accepted_checkpoint": "G8",
+  "native_tests_passed": 227,
+  "historical_tests_ignored": 4,
+  "wrapper_checks_passed": false,
+  "wrapper_failure": "Temporary-directory canonical-path test fixture; corrected source prepared, not yet copied during active pinned job.",
+  "policy_updates": 0,
+  "new_gameplay_games": 0,
+  "source_training_games_available": 288,
+  "training_positions_reencoded": 0,
+  "verification_positions_completed": 0,
+  "deck_mutations": false,
+  "deck_search": false,
+  "promotion": false,
+  "automatic_long_run": false
+}

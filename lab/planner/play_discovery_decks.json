@@ -1,0 +1,2173 @@
+{
+  "schema": "lorcana-play-discovery-decks/1",
+  "description": "The ten highest recorded development scores in the latest completed Air G8 discovery population.",
+  "selection": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+  "default_deck": "deck-transfer-20261126:air-D00372",
+  "catalog_sha256": "987e14fb15f3ad159c75b2c02c51df34b3b6e23c5ba80220fb97d62833c1e5c2",
+  "ranking": {
+    "lane": "air",
+    "round": 12,
+    "evolved_candidates_in_field": 38,
+    "score_type": "development",
+    "ties": "deck ID",
+    "limit": 10,
+    "judge": "Air G8",
+    "field": [
+      "meta-1ac46e343be459b0",
+      "meta-3eff15abcaf3aa63",
+      "meta-81cc184ba5973320",
+      "meta-d1ce0d49b750a1ad",
+      "meta-e8cde404b3668b6b",
+      "meta-fbc121af90df8afc"
+    ],
+    "games_per_deck": 96
+  },
+  "sources": {
+    "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+    "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+    "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+    "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+    "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+  },
+  "decks": [
+    {
+      "id": "deck-transfer-20261126:air-D00372",
+      "label": "Discovery #1 · Amethyst/Emerald · air-D00372",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2236",
+          "count": 4
+        },
+        {
+          "id": "card:2253",
+          "count": 2
+        },
+        {
+          "id": "card:2261",
+          "count": 2
+        },
+        {
+          "id": "card:2281",
+          "count": 4
+        },
+        {
+          "id": "card:2503",
+          "count": 1
+        },
+        {
+          "id": "card:2510",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 3
+        },
+        {
+          "id": "card:2777",
+          "count": 2
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:2805",
+          "count": 2
+        },
+        {
+          "id": "card:3041",
+          "count": 3
+        },
+        {
+          "id": "card:3048",
+          "count": 1
+        },
+        {
+          "id": "card:3059",
+          "count": 2
+        },
+        {
+          "id": "card:3063",
+          "count": 2
+        },
+        {
+          "id": "card:3073",
+          "count": 3
+        },
+        {
+          "id": "card:3076",
+          "count": 3
+        },
+        {
+          "id": "card:3303",
+          "count": 4
+        },
+        {
+          "id": "card:3313",
+          "count": 2
+        },
+        {
+          "id": "card:3321",
+          "count": 2
+        },
+        {
+          "id": "card:3328",
+          "count": 1
+        },
+        {
+          "id": "card:3331",
+          "count": 3
+        },
+        {
+          "id": "card:3338",
+          "count": 4
+        },
+        {
+          "id": "card:521",
+          "count": 1
+        },
+        {
+          "id": "card:732",
+          "count": 3
+        },
+        {
+          "id": "card:84",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 1,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00372",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3333333333333333,
+        "recorded_score": 0.3333333333333333,
+        "interval": [
+          0.20590238205776928,
+          0.46076428460889735
+        ],
+        "recorded_score_95": [
+          0.20590238205776928,
+          0.46076428460889735
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 32,
+        "losses": 64,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "recount",
+        "parents": [
+          "air-D00338"
+        ],
+        "seed_ancestors": [
+          "air-D00011"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003091",
+          "development-g012-m003092",
+          "development-g012-m003093",
+          "development-g012-m003094",
+          "development-g012-m003095",
+          "development-g012-m003096"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 25,
+          "inkable_copies": 49,
+          "uninkable_copies": 11,
+          "average_ink_cost": 2.817,
+          "types": {
+            "Action": 6,
+            "Character": 45,
+            "Item": 9
+          },
+          "songs": 1,
+          "early_character_copies": 17,
+          "printed_character_lore": 86,
+          "ink_curve": {
+            "0": 0,
+            "1": 10,
+            "2": 21,
+            "3": 13,
+            "4": 7,
+            "5": 4,
+            "6": 5,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00373",
+      "label": "Discovery #2 · Amethyst/Emerald · air-D00373",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2236",
+          "count": 4
+        },
+        {
+          "id": "card:2253",
+          "count": 2
+        },
+        {
+          "id": "card:2260",
+          "count": 3
+        },
+        {
+          "id": "card:2261",
+          "count": 2
+        },
+        {
+          "id": "card:2281",
+          "count": 4
+        },
+        {
+          "id": "card:2503",
+          "count": 2
+        },
+        {
+          "id": "card:2510",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 3
+        },
+        {
+          "id": "card:2777",
+          "count": 2
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:2805",
+          "count": 1
+        },
+        {
+          "id": "card:3041",
+          "count": 3
+        },
+        {
+          "id": "card:3048",
+          "count": 1
+        },
+        {
+          "id": "card:3059",
+          "count": 2
+        },
+        {
+          "id": "card:3063",
+          "count": 1
+        },
+        {
+          "id": "card:3073",
+          "count": 3
+        },
+        {
+          "id": "card:3076",
+          "count": 3
+        },
+        {
+          "id": "card:3303",
+          "count": 4
+        },
+        {
+          "id": "card:3313",
+          "count": 2
+        },
+        {
+          "id": "card:3321",
+          "count": 2
+        },
+        {
+          "id": "card:3331",
+          "count": 3
+        },
+        {
+          "id": "card:3338",
+          "count": 4
+        },
+        {
+          "id": "card:732",
+          "count": 3
+        },
+        {
+          "id": "card:84",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 2,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00373",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3333333333333333,
+        "recorded_score": 0.3333333333333333,
+        "interval": [
+          0.20936269242685385,
+          0.4573039742398128
+        ],
+        "recorded_score_95": [
+          0.20936269242685385,
+          0.4573039742398128
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 32,
+        "losses": 64,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "crossover",
+        "parents": [
+          "air-D00338",
+          "air-D00221"
+        ],
+        "seed_ancestors": [
+          "air-D00011"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003097",
+          "development-g012-m003098",
+          "development-g012-m003099",
+          "development-g012-m003100",
+          "development-g012-m003101",
+          "development-g012-m003102"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 24,
+          "inkable_copies": 49,
+          "uninkable_copies": 11,
+          "average_ink_cost": 2.75,
+          "types": {
+            "Action": 5,
+            "Character": 46,
+            "Item": 9
+          },
+          "songs": 0,
+          "early_character_copies": 17,
+          "printed_character_lore": 85,
+          "ink_curve": {
+            "0": 0,
+            "1": 10,
+            "2": 21,
+            "3": 16,
+            "4": 5,
+            "5": 3,
+            "6": 5,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00340",
+      "label": "Discovery #3 · Amethyst/Emerald · air-D00340",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2224",
+          "count": 2
+        },
+        {
+          "id": "card:2232",
+          "count": 1
+        },
+        {
+          "id": "card:2245",
+          "count": 1
+        },
+        {
+          "id": "card:2246",
+          "count": 2
+        },
+        {
+          "id": "card:2249",
+          "count": 1
+        },
+        {
+          "id": "card:2252",
+          "count": 3
+        },
+        {
+          "id": "card:2268",
+          "count": 3
+        },
+        {
+          "id": "card:2277",
+          "count": 4
+        },
+        {
+          "id": "card:2285",
+          "count": 4
+        },
+        {
+          "id": "card:2288",
+          "count": 3
+        },
+        {
+          "id": "card:2290",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 2
+        },
+        {
+          "id": "card:2542",
+          "count": 1
+        },
+        {
+          "id": "card:2543",
+          "count": 2
+        },
+        {
+          "id": "card:2552",
+          "count": 1
+        },
+        {
+          "id": "card:2757",
+          "count": 2
+        },
+        {
+          "id": "card:2758",
+          "count": 3
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:3014",
+          "count": 1
+        },
+        {
+          "id": "card:3026",
+          "count": 1
+        },
+        {
+          "id": "card:3041",
+          "count": 3
+        },
+        {
+          "id": "card:3058",
+          "count": 1
+        },
+        {
+          "id": "card:3315",
+          "count": 1
+        },
+        {
+          "id": "card:3322",
+          "count": 1
+        },
+        {
+          "id": "card:3334",
+          "count": 2
+        },
+        {
+          "id": "card:3335",
+          "count": 2
+        },
+        {
+          "id": "card:3362",
+          "count": 1
+        },
+        {
+          "id": "card:3364",
+          "count": 2
+        },
+        {
+          "id": "card:727",
+          "count": 4
+        },
+        {
+          "id": "card:93",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 3,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00340",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3125,
+        "recorded_score": 0.3125,
+        "interval": [
+          0.1973201626692578,
+          0.4276798373307422
+        ],
+        "recorded_score_95": [
+          0.1973201626692578,
+          0.4276798373307422
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 30,
+        "losses": 66,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 11,
+        "operator": "recount",
+        "parents": [
+          "air-D00277"
+        ],
+        "seed_ancestors": [
+          "air-D00159"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m002947",
+          "development-g012-m002948",
+          "development-g012-m002949",
+          "development-g012-m002950",
+          "development-g012-m002951",
+          "development-g012-m002952"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 30,
+          "inkable_copies": 54,
+          "uninkable_copies": 6,
+          "average_ink_cost": 3.05,
+          "types": {
+            "Action": 10,
+            "Character": 43,
+            "Item": 7
+          },
+          "songs": 0,
+          "early_character_copies": 17,
+          "printed_character_lore": 69,
+          "ink_curve": {
+            "0": 0,
+            "1": 17,
+            "2": 13,
+            "3": 9,
+            "4": 5,
+            "5": 8,
+            "6": 4,
+            "7": 3,
+            "8": 1,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00371",
+      "label": "Discovery #4 · Amethyst/Emerald · air-D00371",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2224",
+          "count": 2
+        },
+        {
+          "id": "card:2245",
+          "count": 1
+        },
+        {
+          "id": "card:2246",
+          "count": 2
+        },
+        {
+          "id": "card:2249",
+          "count": 1
+        },
+        {
+          "id": "card:2268",
+          "count": 2
+        },
+        {
+          "id": "card:2271",
+          "count": 3
+        },
+        {
+          "id": "card:2277",
+          "count": 4
+        },
+        {
+          "id": "card:2285",
+          "count": 4
+        },
+        {
+          "id": "card:2290",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 2
+        },
+        {
+          "id": "card:2541",
+          "count": 3
+        },
+        {
+          "id": "card:2543",
+          "count": 2
+        },
+        {
+          "id": "card:2552",
+          "count": 1
+        },
+        {
+          "id": "card:2757",
+          "count": 2
+        },
+        {
+          "id": "card:2758",
+          "count": 3
+        },
+        {
+          "id": "card:2785",
+          "count": 1
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:3012",
+          "count": 3
+        },
+        {
+          "id": "card:3014",
+          "count": 1
+        },
+        {
+          "id": "card:3020",
+          "count": 1
+        },
+        {
+          "id": "card:3318",
+          "count": 2
+        },
+        {
+          "id": "card:3322",
+          "count": 2
+        },
+        {
+          "id": "card:3324",
+          "count": 1
+        },
+        {
+          "id": "card:3334",
+          "count": 2
+        },
+        {
+          "id": "card:3335",
+          "count": 2
+        },
+        {
+          "id": "card:3362",
+          "count": 1
+        },
+        {
+          "id": "card:3364",
+          "count": 2
+        },
+        {
+          "id": "card:727",
+          "count": 4
+        },
+        {
+          "id": "card:93",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 4,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00371",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3125,
+        "recorded_score": 0.3125,
+        "interval": [
+          0.1973201626692578,
+          0.4276798373307422
+        ],
+        "recorded_score_95": [
+          0.1973201626692578,
+          0.4276798373307422
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 30,
+        "losses": 66,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "swap",
+        "parents": [
+          "air-D00344"
+        ],
+        "seed_ancestors": [
+          "air-D00159"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003085",
+          "development-g012-m003086",
+          "development-g012-m003087",
+          "development-g012-m003088",
+          "development-g012-m003089",
+          "development-g012-m003090"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 29,
+          "inkable_copies": 53,
+          "uninkable_copies": 7,
+          "average_ink_cost": 3.3,
+          "types": {
+            "Action": 7,
+            "Character": 52,
+            "Item": 1
+          },
+          "songs": 0,
+          "early_character_copies": 17,
+          "printed_character_lore": 88,
+          "ink_curve": {
+            "0": 0,
+            "1": 9,
+            "2": 15,
+            "3": 10,
+            "4": 12,
+            "5": 7,
+            "6": 4,
+            "7": 2,
+            "8": 1,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00369",
+      "label": "Discovery #5 · Amethyst/Emerald · air-D00369",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2224",
+          "count": 2
+        },
+        {
+          "id": "card:2245",
+          "count": 1
+        },
+        {
+          "id": "card:2246",
+          "count": 2
+        },
+        {
+          "id": "card:2249",
+          "count": 1
+        },
+        {
+          "id": "card:2268",
+          "count": 2
+        },
+        {
+          "id": "card:2271",
+          "count": 3
+        },
+        {
+          "id": "card:2277",
+          "count": 4
+        },
+        {
+          "id": "card:2285",
+          "count": 4
+        },
+        {
+          "id": "card:2290",
+          "count": 1
+        },
+        {
+          "id": "card:2502",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 2
+        },
+        {
+          "id": "card:2543",
+          "count": 2
+        },
+        {
+          "id": "card:2551",
+          "count": 1
+        },
+        {
+          "id": "card:2552",
+          "count": 1
+        },
+        {
+          "id": "card:2757",
+          "count": 2
+        },
+        {
+          "id": "card:2758",
+          "count": 3
+        },
+        {
+          "id": "card:2785",
+          "count": 1
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:3012",
+          "count": 3
+        },
+        {
+          "id": "card:3014",
+          "count": 1
+        },
+        {
+          "id": "card:3055",
+          "count": 1
+        },
+        {
+          "id": "card:3318",
+          "count": 2
+        },
+        {
+          "id": "card:3322",
+          "count": 2
+        },
+        {
+          "id": "card:3324",
+          "count": 1
+        },
+        {
+          "id": "card:3334",
+          "count": 2
+        },
+        {
+          "id": "card:3335",
+          "count": 2
+        },
+        {
+          "id": "card:3362",
+          "count": 1
+        },
+        {
+          "id": "card:3364",
+          "count": 2
+        },
+        {
+          "id": "card:727",
+          "count": 4
+        },
+        {
+          "id": "card:779",
+          "count": 1
+        },
+        {
+          "id": "card:93",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 5,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00369",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3020833333333333,
+        "recorded_score": 0.3020833333333333,
+        "interval": [
+          0.19999999999999996,
+          0.4041666666666667
+        ],
+        "recorded_score_95": [
+          0.19999999999999996,
+          0.4041666666666667
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 29,
+        "losses": 67,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "crossover",
+        "parents": [
+          "air-D00344",
+          "air-D00219"
+        ],
+        "seed_ancestors": [
+          "air-D00159"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003073",
+          "development-g012-m003074",
+          "development-g012-m003075",
+          "development-g012-m003076",
+          "development-g012-m003077",
+          "development-g012-m003078"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 31,
+          "inkable_copies": 53,
+          "uninkable_copies": 7,
+          "average_ink_cost": 3.4,
+          "types": {
+            "Action": 7,
+            "Character": 52,
+            "Item": 1
+          },
+          "songs": 0,
+          "early_character_copies": 15,
+          "printed_character_lore": 87,
+          "ink_curve": {
+            "0": 0,
+            "1": 10,
+            "2": 12,
+            "3": 10,
+            "4": 12,
+            "5": 8,
+            "6": 5,
+            "7": 2,
+            "8": 1,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00375",
+      "label": "Discovery #6 · Ruby/Steel · air-D00375",
+      "colors": [
+        "Ruby",
+        "Steel"
+      ],
+      "cards": [
+        {
+          "id": "card:2316",
+          "count": 2
+        },
+        {
+          "id": "card:2571",
+          "count": 4
+        },
+        {
+          "id": "card:2575",
+          "count": 2
+        },
+        {
+          "id": "card:2595",
+          "count": 1
+        },
+        {
+          "id": "card:2597",
+          "count": 2
+        },
+        {
+          "id": "card:2598",
+          "count": 3
+        },
+        {
+          "id": "card:2634",
+          "count": 1
+        },
+        {
+          "id": "card:2637",
+          "count": 2
+        },
+        {
+          "id": "card:2658",
+          "count": 3
+        },
+        {
+          "id": "card:2660",
+          "count": 4
+        },
+        {
+          "id": "card:2820",
+          "count": 3
+        },
+        {
+          "id": "card:2825",
+          "count": 2
+        },
+        {
+          "id": "card:2849",
+          "count": 2
+        },
+        {
+          "id": "card:2886",
+          "count": 3
+        },
+        {
+          "id": "card:2904",
+          "count": 4
+        },
+        {
+          "id": "card:3113",
+          "count": 1
+        },
+        {
+          "id": "card:3149",
+          "count": 2
+        },
+        {
+          "id": "card:3170",
+          "count": 1
+        },
+        {
+          "id": "card:3369",
+          "count": 1
+        },
+        {
+          "id": "card:3381",
+          "count": 3
+        },
+        {
+          "id": "card:3390",
+          "count": 3
+        },
+        {
+          "id": "card:3396",
+          "count": 1
+        },
+        {
+          "id": "card:3438",
+          "count": 3
+        },
+        {
+          "id": "card:3450",
+          "count": 4
+        },
+        {
+          "id": "card:413",
+          "count": 3
+        }
+      ],
+      "origin": {
+        "rank": 6,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00375",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.3020833333333333,
+        "recorded_score": 0.3020833333333333,
+        "interval": [
+          0.19582452437766917,
+          0.40834214228899746
+        ],
+        "recorded_score_95": [
+          0.19582452437766917,
+          0.40834214228899746
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 29,
+        "losses": 67,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "swap",
+        "parents": [
+          "air-D00348"
+        ],
+        "seed_ancestors": [
+          "air-D00021"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003109",
+          "development-g012-m003110",
+          "development-g012-m003111",
+          "development-g012-m003112",
+          "development-g012-m003113",
+          "development-g012-m003114"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 25,
+          "inkable_copies": 47,
+          "uninkable_copies": 13,
+          "average_ink_cost": 3.017,
+          "types": {
+            "Action": 6,
+            "Character": 45,
+            "Item": 3,
+            "Location": 6
+          },
+          "songs": 2,
+          "early_character_copies": 16,
+          "printed_character_lore": 70,
+          "ink_curve": {
+            "0": 0,
+            "1": 6,
+            "2": 22,
+            "3": 9,
+            "4": 13,
+            "5": 8,
+            "6": 2,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00344",
+      "label": "Discovery #7 · Amethyst/Emerald · air-D00344",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2224",
+          "count": 2
+        },
+        {
+          "id": "card:2245",
+          "count": 1
+        },
+        {
+          "id": "card:2246",
+          "count": 2
+        },
+        {
+          "id": "card:2249",
+          "count": 1
+        },
+        {
+          "id": "card:2268",
+          "count": 2
+        },
+        {
+          "id": "card:2271",
+          "count": 3
+        },
+        {
+          "id": "card:2277",
+          "count": 4
+        },
+        {
+          "id": "card:2285",
+          "count": 4
+        },
+        {
+          "id": "card:2290",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 2
+        },
+        {
+          "id": "card:2541",
+          "count": 3
+        },
+        {
+          "id": "card:2543",
+          "count": 2
+        },
+        {
+          "id": "card:2552",
+          "count": 1
+        },
+        {
+          "id": "card:2757",
+          "count": 2
+        },
+        {
+          "id": "card:2758",
+          "count": 3
+        },
+        {
+          "id": "card:2785",
+          "count": 1
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:3012",
+          "count": 3
+        },
+        {
+          "id": "card:3014",
+          "count": 1
+        },
+        {
+          "id": "card:3318",
+          "count": 2
+        },
+        {
+          "id": "card:3322",
+          "count": 2
+        },
+        {
+          "id": "card:3324",
+          "count": 1
+        },
+        {
+          "id": "card:3334",
+          "count": 2
+        },
+        {
+          "id": "card:3335",
+          "count": 2
+        },
+        {
+          "id": "card:3347",
+          "count": 1
+        },
+        {
+          "id": "card:3362",
+          "count": 1
+        },
+        {
+          "id": "card:3364",
+          "count": 2
+        },
+        {
+          "id": "card:727",
+          "count": 4
+        },
+        {
+          "id": "card:93",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 7,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00344",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.2916666666666667,
+        "recorded_score": 0.2916666666666667,
+        "interval": [
+          0.17871120111467298,
+          0.4046221322186604
+        ],
+        "recorded_score_95": [
+          0.17871120111467298,
+          0.4046221322186604
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 28,
+        "losses": 68,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 11,
+        "operator": "swap",
+        "parents": [
+          "air-D00309"
+        ],
+        "seed_ancestors": [
+          "air-D00159"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m002953",
+          "development-g012-m002954",
+          "development-g012-m002955",
+          "development-g012-m002956",
+          "development-g012-m002957",
+          "development-g012-m002958"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 29,
+          "inkable_copies": 54,
+          "uninkable_copies": 6,
+          "average_ink_cost": 3.283,
+          "types": {
+            "Action": 7,
+            "Character": 52,
+            "Item": 1
+          },
+          "songs": 0,
+          "early_character_copies": 17,
+          "printed_character_lore": 87,
+          "ink_curve": {
+            "0": 0,
+            "1": 9,
+            "2": 15,
+            "3": 11,
+            "4": 11,
+            "5": 7,
+            "6": 4,
+            "7": 2,
+            "8": 1,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00357",
+      "label": "Discovery #8 · Amber/Sapphire · air-D00357",
+      "colors": [
+        "Amber",
+        "Sapphire"
+      ],
+      "cards": [
+        {
+          "id": "card:1937",
+          "count": 2
+        },
+        {
+          "id": "card:2192",
+          "count": 3
+        },
+        {
+          "id": "card:2212",
+          "count": 3
+        },
+        {
+          "id": "card:2485",
+          "count": 3
+        },
+        {
+          "id": "card:2487",
+          "count": 3
+        },
+        {
+          "id": "card:2601",
+          "count": 3
+        },
+        {
+          "id": "card:2606",
+          "count": 3
+        },
+        {
+          "id": "card:2727",
+          "count": 3
+        },
+        {
+          "id": "card:2735",
+          "count": 3
+        },
+        {
+          "id": "card:2737",
+          "count": 4
+        },
+        {
+          "id": "card:2852",
+          "count": 4
+        },
+        {
+          "id": "card:2862",
+          "count": 4
+        },
+        {
+          "id": "card:2873",
+          "count": 4
+        },
+        {
+          "id": "card:2981",
+          "count": 2
+        },
+        {
+          "id": "card:3115",
+          "count": 2
+        },
+        {
+          "id": "card:3145",
+          "count": 2
+        },
+        {
+          "id": "card:3406",
+          "count": 1
+        },
+        {
+          "id": "card:3417",
+          "count": 1
+        },
+        {
+          "id": "card:3420",
+          "count": 3
+        },
+        {
+          "id": "card:3425",
+          "count": 2
+        },
+        {
+          "id": "card:716",
+          "count": 4
+        },
+        {
+          "id": "card:717",
+          "count": 1
+        }
+      ],
+      "origin": {
+        "rank": 8,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00357",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.2916666666666667,
+        "recorded_score": 0.2916666666666667,
+        "interval": [
+          0.18669485080353193,
+          0.39663848252980144
+        ],
+        "recorded_score_95": [
+          0.18669485080353193,
+          0.39663848252980144
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 28,
+        "losses": 68,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "swap",
+        "parents": [
+          "air-D00304"
+        ],
+        "seed_ancestors": [
+          "air-D00265"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003001",
+          "development-g012-m003002",
+          "development-g012-m003003",
+          "development-g012-m003004",
+          "development-g012-m003005",
+          "development-g012-m003006"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 22,
+          "inkable_copies": 56,
+          "uninkable_copies": 4,
+          "average_ink_cost": 3.283,
+          "types": {
+            "Action": 1,
+            "Character": 57,
+            "Item": 2
+          },
+          "songs": 0,
+          "early_character_copies": 24,
+          "printed_character_lore": 87,
+          "ink_curve": {
+            "0": 0,
+            "1": 7,
+            "2": 20,
+            "3": 8,
+            "4": 10,
+            "5": 10,
+            "6": 2,
+            "7": 0,
+            "8": 3,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00370",
+      "label": "Discovery #9 · Amethyst/Emerald · air-D00370",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2224",
+          "count": 2
+        },
+        {
+          "id": "card:2232",
+          "count": 1
+        },
+        {
+          "id": "card:2245",
+          "count": 1
+        },
+        {
+          "id": "card:2246",
+          "count": 2
+        },
+        {
+          "id": "card:2249",
+          "count": 1
+        },
+        {
+          "id": "card:2252",
+          "count": 3
+        },
+        {
+          "id": "card:2268",
+          "count": 3
+        },
+        {
+          "id": "card:2277",
+          "count": 4
+        },
+        {
+          "id": "card:2285",
+          "count": 4
+        },
+        {
+          "id": "card:2288",
+          "count": 3
+        },
+        {
+          "id": "card:2290",
+          "count": 1
+        },
+        {
+          "id": "card:2508",
+          "count": 3
+        },
+        {
+          "id": "card:2539",
+          "count": 2
+        },
+        {
+          "id": "card:2542",
+          "count": 1
+        },
+        {
+          "id": "card:2543",
+          "count": 2
+        },
+        {
+          "id": "card:2552",
+          "count": 1
+        },
+        {
+          "id": "card:2757",
+          "count": 2
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:3014",
+          "count": 1
+        },
+        {
+          "id": "card:3026",
+          "count": 1
+        },
+        {
+          "id": "card:3041",
+          "count": 3
+        },
+        {
+          "id": "card:3058",
+          "count": 1
+        },
+        {
+          "id": "card:3315",
+          "count": 1
+        },
+        {
+          "id": "card:3322",
+          "count": 1
+        },
+        {
+          "id": "card:3334",
+          "count": 2
+        },
+        {
+          "id": "card:3335",
+          "count": 2
+        },
+        {
+          "id": "card:3362",
+          "count": 1
+        },
+        {
+          "id": "card:3364",
+          "count": 2
+        },
+        {
+          "id": "card:727",
+          "count": 4
+        },
+        {
+          "id": "card:93",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 9,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00370",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.2916666666666667,
+        "recorded_score": 0.2916666666666667,
+        "interval": [
+          0.17871120111467298,
+          0.4046221322186604
+        ],
+        "recorded_score_95": [
+          0.17871120111467298,
+          0.4046221322186604
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 28,
+        "losses": 68,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 12,
+        "operator": "swap",
+        "parents": [
+          "air-D00340"
+        ],
+        "seed_ancestors": [
+          "air-D00159"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m003079",
+          "development-g012-m003080",
+          "development-g012-m003081",
+          "development-g012-m003082",
+          "development-g012-m003083",
+          "development-g012-m003084"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 30,
+          "inkable_copies": 54,
+          "uninkable_copies": 6,
+          "average_ink_cost": 3.4,
+          "types": {
+            "Action": 10,
+            "Character": 43,
+            "Item": 7
+          },
+          "songs": 0,
+          "early_character_copies": 14,
+          "printed_character_lore": 72,
+          "ink_curve": {
+            "0": 0,
+            "1": 17,
+            "2": 10,
+            "3": 9,
+            "4": 5,
+            "5": 8,
+            "6": 4,
+            "7": 3,
+            "8": 1,
+            "9": 3,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    },
+    {
+      "id": "deck-transfer-20261126:air-D00338",
+      "label": "Discovery #10 · Amethyst/Emerald · air-D00338",
+      "colors": [
+        "Amethyst",
+        "Emerald"
+      ],
+      "cards": [
+        {
+          "id": "card:2236",
+          "count": 4
+        },
+        {
+          "id": "card:2253",
+          "count": 2
+        },
+        {
+          "id": "card:2261",
+          "count": 2
+        },
+        {
+          "id": "card:2281",
+          "count": 4
+        },
+        {
+          "id": "card:2503",
+          "count": 2
+        },
+        {
+          "id": "card:2510",
+          "count": 1
+        },
+        {
+          "id": "card:2539",
+          "count": 3
+        },
+        {
+          "id": "card:2777",
+          "count": 2
+        },
+        {
+          "id": "card:2803",
+          "count": 3
+        },
+        {
+          "id": "card:2805",
+          "count": 2
+        },
+        {
+          "id": "card:3041",
+          "count": 3
+        },
+        {
+          "id": "card:3048",
+          "count": 1
+        },
+        {
+          "id": "card:3059",
+          "count": 2
+        },
+        {
+          "id": "card:3063",
+          "count": 2
+        },
+        {
+          "id": "card:3073",
+          "count": 3
+        },
+        {
+          "id": "card:3076",
+          "count": 3
+        },
+        {
+          "id": "card:3303",
+          "count": 4
+        },
+        {
+          "id": "card:3313",
+          "count": 2
+        },
+        {
+          "id": "card:3321",
+          "count": 2
+        },
+        {
+          "id": "card:3331",
+          "count": 3
+        },
+        {
+          "id": "card:3338",
+          "count": 4
+        },
+        {
+          "id": "card:521",
+          "count": 1
+        },
+        {
+          "id": "card:732",
+          "count": 3
+        },
+        {
+          "id": "card:84",
+          "count": 2
+        }
+      ],
+      "origin": {
+        "rank": 10,
+        "run": "deck-transfer-20261126",
+        "lane": "air",
+        "id": "air-D00338",
+        "judge": "Air G8",
+        "judge_id": "air-accepted-G8",
+        "judge_checkpoint": {
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "weights_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+        },
+        "score": 0.28125,
+        "recorded_score": 0.28125,
+        "interval": [
+          0.1450871173339003,
+          0.41741288266609966
+        ],
+        "recorded_score_95": [
+          0.1450871173339003,
+          0.41741288266609966
+        ],
+        "games": 96,
+        "recorded_engine_games": 96,
+        "wins": 27,
+        "losses": 69,
+        "draws": 0,
+        "recorded_engine_errors": 0,
+        "round": 12,
+        "generation": 11,
+        "operator": "swap",
+        "parents": [
+          "air-D00312"
+        ],
+        "seed_ancestors": [
+          "air-D00011"
+        ],
+        "ranking_scope": "Top 10 unique evolved decks in the last completed Air G8 development field: six opponents and 96 games per deck. Ordered by recorded score; tied scores use deck ID. This is a development ranking across three searched color pairs.",
+        "selection_basis": "Development scores only; no final-test outcomes.",
+        "measurement": "Physical candidate-deck score with the same frozen Air G8 pilot on both sides.",
+        "opponents": [
+          "meta-1ac46e343be459b0",
+          "meta-3eff15abcaf3aa63",
+          "meta-81cc184ba5973320",
+          "meta-d1ce0d49b750a1ad",
+          "meta-e8cde404b3668b6b",
+          "meta-fbc121af90df8afc"
+        ],
+        "development_match_ids": [
+          "development-g012-m002959",
+          "development-g012-m002960",
+          "development-g012-m002961",
+          "development-g012-m002962",
+          "development-g012-m002963",
+          "development-g012-m002964"
+        ],
+        "composition": {
+          "cards": 60,
+          "names": 24,
+          "inkable_copies": 49,
+          "uninkable_copies": 11,
+          "average_ink_cost": 2.817,
+          "types": {
+            "Action": 5,
+            "Character": 46,
+            "Item": 9
+          },
+          "songs": 0,
+          "early_character_copies": 17,
+          "printed_character_lore": 87,
+          "ink_curve": {
+            "0": 0,
+            "1": 10,
+            "2": 21,
+            "3": 13,
+            "4": 7,
+            "5": 4,
+            "6": 5,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10+": 0
+          }
+        },
+        "provenance": "Self-generated rules-supported seed ancestry, followed by deck mutations.",
+        "source_bank": "planner/runs/deck-transfer-20261126/lane/air/decks.json",
+        "source_bank_sha256": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+        "source_hashes": {
+          "planner/runs/deck-transfer-20261126/lane/air/decks.json": "a5c83d199715c7c3bd011d4b95b76be6379269907b3d65b7e3ff91a848eb2263",
+          "planner/runs/deck-transfer-20261126/lane/air/status.json": "2d39841a47db42133635031a173284a480d3bc1e5049de8c33f8871823261a6b",
+          "planner/runs/deck-transfer-20261126/lane/air/comparisons.jsonl": "418cff1e2b8c3af812b08e78cd4b2301c65982fcc3bcef414c8d17b8fbff206a",
+          "planner/runs/deck-transfer-20261126/lane/air/manifest.json": "46b232cc237c75bcbf0db7e3a59e8875dca8ba6b65c4e6f7b403a02a2b20d098",
+          "planner/runs/deck-transfer-20261126/protocol.json": "07558ee43b020094c9969e234db1acd1c08c15fc67ed8ec7551f608bd4064837"
+        },
+        "measurement_engine": "d28f5cb99c2e6f48c240e70579644b6a230042be",
+        "measurement_safeguard": "Measured before the added winning-turn safeguard."
+      }
+    }
+  ]
+}

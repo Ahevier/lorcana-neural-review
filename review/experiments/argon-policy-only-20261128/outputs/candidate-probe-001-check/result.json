@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/prepared-requests/r7-006-candidate-probe/command.json",
+  "command_sha256": "fa176e52471ec81bc18b7621f0065b529d4a0a8f553a24c6584acff0826e390b",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r7-006-candidate-probe"
+}

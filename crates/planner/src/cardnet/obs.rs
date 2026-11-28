@@ -460,19 +460,60 @@ impl<'a> Observer<'a> {
 
     /// `moves` for the moves `legal` (the position's legal moves, as `Game::legal` lists them), into `out`.
     pub fn moves_of(&self, g: &Game, me: u8, legal: &[Move], preview: bool, out: &mut Vec<(MoveCode, MoveObs)>) {
-        let version = if preview { az::MOVES_V5 } else { az::MOVES_V4 };
+        self.moves_of_version(g, me, legal, if preview { az::MOVES_V5 } else { az::MOVES_V4 }, out);
+    }
+
+    /// Explicit versioned move contract. V6 starts from V4, never a hidden-world effect preview.
+    pub fn moves_of_version(&self, g: &Game, me: u8, legal: &[Move], version: u8, out: &mut Vec<(MoveCode, MoveObs)>) {
+        assert!([az::MOVES_V4, az::MOVES_V5, super::MOVES_V6].contains(&version), "unsupported CardNet move contract");
+        let preview = version == az::MOVES_V5;
+        let codes_version = if version == super::MOVES_V6 { az::MOVES_V4 } else { version };
         let mut codes = Vec::with_capacity(legal.len());
         let mut slots = Vec::with_capacity(legal.len());
-        az::move_codes_with_slots(g, me, self.enc, legal, version, &mut codes, &mut slots);
+        az::move_codes_with_slots(g, me, self.enc, legal, codes_version, &mut codes, &mut slots);
         let index = self.entity_index(g, me);
         let entity = |s: Option<u8>| s.map_or(NO_ENTITY, |s| index[s as usize]);
         out.clear();
-        for (c, (actor, target)) in codes.into_iter().zip(slots) {
+        for (&mv, (c, (actor, target))) in legal.iter().zip(codes.into_iter().zip(slots)) {
             let mut o = self.move_obs(&c, preview);
             o.actor = entity(actor);
             o.target = entity(target);
+            if version == super::MOVES_V6 { self.augment_move_v6(g, mv, &c, &index, &mut o); }
             out.push((c, o));
         }
+    }
+
+    /// Add only legitimate, explicit participants to a V4 move. Role masks are indexed by
+    /// the observation's entity order, not referee slots, and are interpreted as links by the model.
+    pub fn augment_move_v6(&self, g: &Game, mv: Move, code: &MoveCode, index: &[u16; MAX_SLOTS], out: &mut MoveObs) {
+        use super::{V6_ROLE_SLOTS, V6_METHOD_NUMS, v6_numeric_nums, move_nums_v6};
+        assert_eq!(out.nums.len(), move_nums(false));
+        let semantic = matches!(code.ctx, lorcana_engine::choice::CTX_MAY | lorcana_engine::choice::CTX_PAY | lorcana_engine::choice::CTX_UNLESS_PAY | lorcana_engine::choice::CTX_CHOOSE_ONE |
+            lorcana_engine::choice::CTX_OR_BANISH | lorcana_engine::choice::CTX_REPLACEMENT | lorcana_engine::choice::CTX_OPTION | lorcana_engine::choice::CTX_PLAYER | lorcana_engine::choice::CTX_AMOUNT | lorcana_engine::choice::CTX_NAME);
+        if code.kind == 17 && !semantic { out.nums[..4].fill(0.0); }
+        let info = g.cardnet_move_v6(mv);
+        let start = out.nums.len(); out.nums.resize(start + V6_METHOD_NUMS + V6_ROLE_SLOTS, 0.0);
+        if info.method < 6 { out.nums[start + info.method as usize] = 1.0; }
+        out.nums[start + 6] = if info.exerted {1.0} else {0.0};
+        if info.zone < 4 { out.nums[start + 7 + info.zone as usize] = 1.0; }
+        out.nums[start + 11] = if info.permission_exerted {1.0} else {0.0};
+        out.nums[start + 12] = if code.kind == 17 && semantic {1.0} else {0.0};
+        // PlayRule leaves dst unused; the played card remains in about. Its public
+        // alternate-cost discard card now has a card embedding in dst, not an index.
+        if code.kind == 15 { if let Some(card) = info.cost_card { out.cards[1] = self.card_ix(card); } }
+        let tail = v6_numeric_nums();
+        for (slot, &mask) in info.roles.iter().enumerate() {
+            if mask != 0 {
+                let e = index[slot]; assert!(e != NO_ENTITY && usize::from(e) < V6_ROLE_SLOTS, "visible participant missing from observation");
+                out.nums[tail + usize::from(e)] = f32::from(mask);
+            }
+        }
+        if out.target != NO_ENTITY {
+            let e=usize::from(out.target); let mut mask=out.nums[tail+e] as u8; mask|=1<<7;
+            if code.ctx == lorcana_engine::choice::CTX_COST_BANISH { mask|=1<<5; }
+            out.nums[tail+e]=f32::from(mask);
+        }
+        assert_eq!(out.nums.len(), move_nums_v6());
     }
 
     /// One move code as the policy reads it: its kind, its five cards (src, dst, pick, about, aux) as token-table

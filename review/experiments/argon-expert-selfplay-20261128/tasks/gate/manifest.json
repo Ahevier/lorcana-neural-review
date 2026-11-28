@@ -1,0 +1,31 @@
+{
+  "deals": 1008,
+  "deck_mutations": false,
+  "evaluation_games": 4032,
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/gate/all.jsonl",
+  "pair_player_game_appearances": {
+    "Amber/Amethyst": 336,
+    "Amber/Emerald": 336,
+    "Amber/Ruby": 336,
+    "Amber/Steel": 336,
+    "Amethyst/Ruby": 336,
+    "Amethyst/Sapphire": 336,
+    "Amethyst/Steel": 336,
+    "Emerald/Ruby": 336,
+    "Emerald/Sapphire": 336,
+    "Emerald/Steel": 336,
+    "Ruby/Sapphire": 336,
+    "Sapphire/Steel": 336
+  },
+  "role": "promotion_gate",
+  "sample_seed": "argon-expert-selfplay:gate-001",
+  "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+  "seed_range": [
+    98250000000,
+    98250001007
+  ],
+  "selfplay_games": 2016,
+  "sha256": "6d16af204a42b46fbc730c3d114638f7d5b4b51f1a512124886c198165e54f75",
+  "source_lists": 849,
+  "tasks": 2016
+}

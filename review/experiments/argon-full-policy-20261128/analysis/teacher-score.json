@@ -1,0 +1,75 @@
+{
+  "automatic_long_run": false,
+  "complete": true,
+  "deal_clusters": 96,
+  "deck_mutations": false,
+  "deck_search": false,
+  "draws": 0,
+  "errors": 0,
+  "format": "lorcana-full-policy-teacher-check/1",
+  "games": 384,
+  "interpretation": "Current-runtime G8 teacher quality only; not a learned-bot or long-run qualification.",
+  "losses": 144,
+  "lower95": 0.5796854176208871,
+  "missing": 0,
+  "model": {
+    "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 135,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "net_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412"
+  },
+  "one_sided95_lower": 0.5869708036637385,
+  "promotion": false,
+  "qualifies_for_collection": true,
+  "replay_failures": 0,
+  "runtime_sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af",
+  "score": 0.625,
+  "shard_path_mapping": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/inputs/teacher-shards.json",
+    "sha256": "e85c9f5aafdd798002b634150866070829c169002ddd82d1d12a11eb273db210"
+  },
+  "sources": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/teacher-00/result.json",
+      "sha256": "c0f9eec6b889ac7b79fd0513f3f805372e886f6d544ee28a3050ad2285119b47"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/teacher-01-retry/result.json",
+      "sha256": "9363c4a230029911de62a992af52a4fc79986468deb9b684edd3104e3361f3aa"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/teacher-02/result.json",
+      "sha256": "df79c01c13f4f1177004ad6dcea9b0c01dce7b46058d204e5fa136beb113237e"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/teacher-03/result.json",
+      "sha256": "b7cb0ed02b18742ae414cce1aaf8cbe3960c9d56686fe9423b1a383ca1a1441b"
+    }
+  ],
+  "standard_error": 0.023120109724744185,
+  "tasks_sha256": "299c3d6e10e449c0e30ae93f7bddfe92362edff1029a416ecbf695052e8eb6cd",
+  "unfinished": 0,
+  "upper95": 0.6703145823791129,
+  "valid": true,
+  "wins": 240
+}

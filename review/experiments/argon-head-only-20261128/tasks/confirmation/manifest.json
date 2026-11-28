@@ -1,0 +1,31 @@
+{
+  "deals": 1008,
+  "deck_mutations": false,
+  "evaluation_games": 4032,
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/tasks/confirmation/all.jsonl",
+  "pair_player_game_appearances": {
+    "Amber/Amethyst": 336,
+    "Amber/Emerald": 336,
+    "Amber/Ruby": 336,
+    "Amber/Steel": 336,
+    "Amethyst/Ruby": 336,
+    "Amethyst/Sapphire": 336,
+    "Amethyst/Steel": 336,
+    "Emerald/Ruby": 336,
+    "Emerald/Sapphire": 336,
+    "Emerald/Steel": 336,
+    "Ruby/Sapphire": 336,
+    "Sapphire/Steel": 336
+  },
+  "role": "promotion_gate",
+  "sample_seed": "argon-head-only:confirmation-001",
+  "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+  "seed_range": [
+    98190000000,
+    98190001007
+  ],
+  "selfplay_games": 2016,
+  "sha256": "e727c1cc096e450ffcec115a7cc36987f86478aefc0ff9d4b4fdc1297b28485a",
+  "source_lists": 843,
+  "tasks": 2016
+}

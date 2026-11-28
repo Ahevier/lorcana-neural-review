@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ink &amp; Lore · Table</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/table.css">
+</head>
+<body class="mode-table">
+<header class="top">
+  <div class="brand"><span class="brand-mark">✦</span> Ink <i>&amp;</i> Lore</div>
+  <div class="seg" role="group" aria-label="Table style">
+    <button type="button" data-mode="table">Tabletop</button>
+    <button type="button" data-mode="lab">Lab</button>
+  </div>
+  <label class="speed">Speed
+    <select id="speed">
+      <option value="0.5">Slow</option>
+      <option value="1">Normal</option>
+      <option value="2">Fast</option>
+      <option value="0">Instant</option>
+    </select>
+  </label>
+  <div class="top-links">
+    <button type="button" id="deck-lists-btn" class="ghost hidden">View decklists</button>
+    <button type="button" id="new-game" class="ghost">New game</button>
+    <a href="/classic" class="ghost" title="The phone app's interface, including the deck builder">Classic and deck builder</a>
+  </div>
+</header>
+
+<main>
+  <section id="setup" class="setup hidden" aria-labelledby="setup-title">
+    <div class="setup-card">
+      <h1 id="setup-title">Take a seat</h1>
+      <p class="muted" id="record-line"></p>
+      <form id="setup-form">
+        <fieldset>
+          <legend>Your deck</legend>
+          <div class="choice-row">
+            <label><input type="radio" name="deck-source" value="random" checked> Random deck</label>
+            <label><input type="radio" name="deck-source" value="saved"> Saved deck</label>
+            <label><input type="radio" name="deck-source" value="paste"> Paste a list</label>
+          </div>
+          <div id="deck-random" class="deck-pane">
+            <p class="muted">Pick two ink colors.</p>
+            <div id="colors" class="colors"></div>
+          </div>
+          <div id="deck-saved" class="deck-pane hidden">
+            <select id="saved-deck"></select>
+            <p class="muted" id="saved-note">Decks you build in the classic page's deck builder appear here.</p>
+          </div>
+          <div id="deck-paste" class="deck-pane hidden">
+            <textarea id="deck-text" rows="6" placeholder="4 Elsa - Snow Queen&#10;4 Stitch - Rock Star"></textarea>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Opponent</legend>
+          <select id="opponent">
+            <option value="az_mirror">Strongest bot, playing a copy of your deck</option>
+            <option value="az_random" selected>Strongest bot, on a different random deck</option>
+            <option value="az_discovery">Strongest bot, on a saved discovery deck</option>
+            <option value="planner_mirror">Planner, playing a copy of your deck</option>
+            <option value="planner_random">Planner, on a random deck</option>
+            <option value="learned_mirror">Legacy v4, playing a copy of your deck</option>
+            <option value="learned_random">Legacy v4, on a random deck</option>
+            <option value="practice">Practice bot, on a random deck</option>
+          </select>
+          <p class="muted" id="strongest-note">T7-same is the current confirmed champion. Both decklists are public. This web preview may forget cards revealed earlier in the match.</p>
+          <div id="discovery-controls" class="hidden">
+            <label for="discovery-deck">Opponent’s saved deck</label>
+            <select id="discovery-deck"><option value="">Loading saved decks…</option></select>
+            <p class="muted">From earlier discovery runs, judged by older bots. These lists have not been ranked by T7.</p>
+            <button type="button" id="preview-discovery" class="ghost">See this deck’s cards</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Who goes first</legend>
+          <div class="choice-row">
+            <label><input type="radio" name="first" value="random" checked> Coin flip</label>
+            <label><input type="radio" name="first" value="you"> You</label>
+            <label><input type="radio" name="first" value="bot"> The bot</label>
+          </div>
+        </fieldset>
+        <div class="setup-actions">
+          <button type="submit" class="primary" id="start">Shuffle and play</button>
+          <button type="button" id="resume" class="ghost hidden">Back to your game</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="game" class="game hidden">
+    <div class="arena" id="arena">
+      <div class="hud hud-opp" id="hud-1"></div>
+      <div class="board board-opp" id="board-1"><div class="lane lane-other"></div><div class="lane lane-chars"></div></div>
+      <div class="midline">
+        <div class="caption" id="caption" aria-live="polite"></div>
+      </div>
+      <div class="board board-me" id="board-0"><div class="lane lane-chars"></div><div class="lane lane-other"></div></div>
+      <div class="hud hud-me" id="hud-0"></div>
+      <div class="hand" id="hand"></div>
+      <div class="actionbar">
+        <div class="prompt" id="prompt"></div>
+        <button type="button" id="skip" class="ghost hidden">Skip <kbd>Space</kbd></button>
+        <button type="button" id="quest-all" class="ghost hidden"></button>
+        <button type="button" id="end-turn" class="primary">End turn</button>
+      </div>
+      <div class="viewing hidden" id="viewing"></div>
+    </div>
+    <aside class="rail" id="rail" aria-label="Lab">
+      <div class="rail-head">
+        <h2>Moves</h2>
+        <button type="button" id="replay-bot" class="ghost">Replay bot's turn</button>
+      </div>
+      <ol class="moves" id="moves"></ol>
+      <p class="muted rail-foot" id="rail-foot">Flag a bot move you think was a mistake. Flagged positions are saved for the bot's test suite.</p>
+    </aside>
+  </section>
+
+  <div class="fx" id="fx" aria-hidden="true"></div>
+  <div class="panel hidden" id="panel" role="dialog" aria-modal="false"></div>
+  <div class="zoom hidden" id="zoom" aria-hidden="true"></div>
+  <div class="review hidden" id="review" role="dialog" aria-modal="true" aria-labelledby="review-title"></div>
+  <div class="review hidden" id="deck-lists" role="dialog" aria-modal="true" aria-labelledby="deck-lists-title"></div>
+  <div class="toast" id="toast" role="status"></div>
+</main>
+<script src="/catalog.js"></script>
+<script src="/table.js"></script>
+</body>
+</html>

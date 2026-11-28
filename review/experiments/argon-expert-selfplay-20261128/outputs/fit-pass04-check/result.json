@@ -1,0 +1,439 @@
+{
+  "automatic_long_run": false,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-051-fit-pass04/command.json",
+    "sha256": "7222766888655d6e5057118aa34b84d4628494360c9671555ad86c6c5c49317f"
+  },
+  "complete": true,
+  "corpus_summary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/summary.json",
+    "sha256": "e4a44269097ff2dd75971ac1c3865c97acdcef102cbc654561165c575171f7d6"
+  },
+  "deck_mutations": false,
+  "deck_search": false,
+  "draw_scope": "actual aggregate draws only; generic trainer does not record per-state/per-color draw counts",
+  "finite_weights": true,
+  "format": "lorcana-expert-generic-fit/1",
+  "generic_trainer_unchanged": true,
+  "header": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04/net.json",
+    "sha256": "b6a04022b49b32d2a0330db3dcedb135611fcd3dc46f2290ee4ba2089e904e19"
+  },
+  "passes": 4,
+  "policy_ce": true,
+  "promotion": false,
+  "record_scope": {
+    "action_cap": "none: ALL legal rows retained, including >64",
+    "all_retained_rows_have_positive_target_weight": true,
+    "forced_single_rows": "included: CE0, actual-outcome value trained",
+    "mulligans": "not neural records; source replay retained",
+    "origins": "all SelfPlay/0",
+    "practice_share": 0,
+    "usable_expected": 96500
+  },
+  "stats": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04/train.stats.json",
+    "sha256": "2e9ef898f1d71afc04d0caf7348f8d3420d36777d44d38593613499c629501c1"
+  },
+  "training_draws_total": 363520,
+  "training_records": {
+    "bytes": 103603205,
+    "decisions": 96500,
+    "files": [
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-00.cnr",
+        "records": 1061
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-01.cnr",
+        "records": 1053
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-02.cnr",
+        "records": 1124
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-000--obs-03.cnr",
+        "records": 1250
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-00.cnr",
+        "records": 955
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-01.cnr",
+        "records": 971
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-02.cnr",
+        "records": 970
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-001--obs-03.cnr",
+        "records": 1023
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-00.cnr",
+        "records": 811
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-01.cnr",
+        "records": 1085
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-02.cnr",
+        "records": 971
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-002--obs-03.cnr",
+        "records": 1047
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-00.cnr",
+        "records": 911
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-01.cnr",
+        "records": 932
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-02.cnr",
+        "records": 886
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-003--obs-03.cnr",
+        "records": 784
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-00.cnr",
+        "records": 906
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-01.cnr",
+        "records": 895
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-02.cnr",
+        "records": 952
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-004--obs-03.cnr",
+        "records": 888
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-00.cnr",
+        "records": 1088
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-01.cnr",
+        "records": 1059
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-02.cnr",
+        "records": 911
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-005--obs-03.cnr",
+        "records": 997
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-00.cnr",
+        "records": 929
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-01.cnr",
+        "records": 904
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-02.cnr",
+        "records": 1020
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-006--obs-03.cnr",
+        "records": 890
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-00.cnr",
+        "records": 835
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-01.cnr",
+        "records": 953
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-02.cnr",
+        "records": 941
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-007--obs-03.cnr",
+        "records": 984
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-00.cnr",
+        "records": 963
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-01.cnr",
+        "records": 861
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-02.cnr",
+        "records": 1014
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-008--obs-03.cnr",
+        "records": 1349
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-00.cnr",
+        "records": 1187
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-01.cnr",
+        "records": 931
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-02.cnr",
+        "records": 1066
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-009--obs-03.cnr",
+        "records": 829
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-00.cnr",
+        "records": 994
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-01.cnr",
+        "records": 1120
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-02.cnr",
+        "records": 1084
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-010--obs-03.cnr",
+        "records": 1233
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-00.cnr",
+        "records": 1035
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-01.cnr",
+        "records": 1274
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-02.cnr",
+        "records": 884
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-011--obs-03.cnr",
+        "records": 1043
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-00.cnr",
+        "records": 1276
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-01.cnr",
+        "records": 1429
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-02.cnr",
+        "records": 1160
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-012--obs-03.cnr",
+        "records": 1068
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-00.cnr",
+        "records": 1015
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-01.cnr",
+        "records": 1122
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-02.cnr",
+        "records": 1214
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-013--obs-03.cnr",
+        "records": 1131
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-00.cnr",
+        "records": 946
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-01.cnr",
+        "records": 956
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-02.cnr",
+        "records": 1193
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-014--obs-03.cnr",
+        "records": 1006
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-00.cnr",
+        "records": 1162
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-01.cnr",
+        "records": 919
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-02.cnr",
+        "records": 850
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-015--obs-03.cnr",
+        "records": 955
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-00.cnr",
+        "records": 893
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-01.cnr",
+        "records": 834
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-02.cnr",
+        "records": 1057
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-016--obs-03.cnr",
+        "records": 983
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-00.cnr",
+        "records": 820
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-01.cnr",
+        "records": 1112
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-02.cnr",
+        "records": 1012
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-017--obs-03.cnr",
+        "records": 961
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-00.cnr",
+        "records": 1015
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-01.cnr",
+        "records": 924
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-02.cnr",
+        "records": 795
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-018--obs-03.cnr",
+        "records": 896
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-00.cnr",
+        "records": 944
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-01.cnr",
+        "records": 993
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-02.cnr",
+        "records": 913
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-019--obs-03.cnr",
+        "records": 1128
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-00.cnr",
+        "records": 875
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-01.cnr",
+        "records": 1021
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-02.cnr",
+        "records": 1067
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-020--obs-03.cnr",
+        "records": 872
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-00.cnr",
+        "records": 1162
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-01.cnr",
+        "records": 869
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-02.cnr",
+        "records": 1137
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-021--obs-03.cnr",
+        "records": 1203
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-00.cnr",
+        "records": 984
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-01.cnr",
+        "records": 823
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-02.cnr",
+        "records": 1070
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-022--obs-03.cnr",
+        "records": 989
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-00.cnr",
+        "records": 947
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-01.cnr",
+        "records": 1065
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-02.cnr",
+        "records": 950
+      },
+      {
+        "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/data/expert/shard-023--obs-03.cnr",
+        "records": 931
+      }
+    ],
+    "held_out": 5639,
+    "train": 90861,
+    "train_assisted": 0,
+    "usable": 96500
+  },
+  "training_steps": 710,
+  "value_target": "actual expert game outcome z; q_weight0",
+  "weights": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass04/net.bin",
+    "sha256": "6a94959e2edaee277ff69815d2331dccb3b65268786b230f9013385a6e2c7501"
+  }
+}

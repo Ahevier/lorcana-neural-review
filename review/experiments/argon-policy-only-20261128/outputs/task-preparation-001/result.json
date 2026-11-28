@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/manifest.json",
+    "sha256": "383ffa1f5329967ebf764da81787d740da2020c06a1d9c7399ae0187a440342e"
+  },
+  "new_control_games": 0,
+  "promotion": false,
+  "reused_development": true,
+  "tasks": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/all.jsonl",
+    "sha256": "af2acc6ffbbcc09baa746f9552e61c43aacd90790b2d33b433424fe8dc55b305"
+  },
+  "training": false
+}

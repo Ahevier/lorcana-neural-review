@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "deck_mutations": false,
+  "games_selection": {
+    "passed": true,
+    "seconds": 0.327,
+    "tests": 28
+  },
+  "model_or_game_execution": false,
+  "promotion": false,
+  "reporting": {
+    "complete": true,
+    "exporter": {
+      "passed": true,
+      "seconds": 0.0,
+      "tests": 8
+    },
+    "javascript_syntax": "all three parsed only",
+    "observer": {
+      "passed": true,
+      "seconds": 0.234,
+      "tests": 74
+    }
+  },
+  "training_critical_passed": true
+}

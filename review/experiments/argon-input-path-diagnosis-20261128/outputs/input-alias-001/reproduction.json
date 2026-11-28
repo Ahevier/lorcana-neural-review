@@ -1,0 +1,7 @@
+{
+  "complete": false,
+  "error": "fixture card lacks CardNet token row",
+  "format": "lorcana-model-free-input-alias-diagnostic/1",
+  "scope": "Constructed rules fixture; all actual actions checked legal; no model inference, training, search or encoding changes.",
+  "valid": false
+}

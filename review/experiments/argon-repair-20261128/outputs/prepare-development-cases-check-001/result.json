@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/commands/051-argon-prepare-development-cases.json",
+  "command_sha256": "7e98b8fc4fbe00693b4e9e96cf3524862321d4db6c0f0730aeda14b4248c19a1",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "freeze-development-cases-before-fit"
+}

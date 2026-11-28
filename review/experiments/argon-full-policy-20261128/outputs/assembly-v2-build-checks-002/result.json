@@ -1,0 +1,12 @@
+{
+  "binary": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/bin/chain_full_policy_assemble_v2",
+  "binary_sha256": "1dee83d938d1509da69d635f7e8225778969fcf214bab830aeb19727c6597ce1",
+  "complete": true,
+  "original_fitter_sha256": "7ff7e4c2ddfe731e951f62125a3deafc53d163d90b8977596c4e71cb9ff1c160",
+  "original_producer_sha256": "2d8e4d16e9776a66ae16337c362e5084b0b81836e385c549a4a66191179e4171",
+  "promotion": false,
+  "search_or_training": false,
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/inputs/source-manifest-assembly-v2b.json",
+  "source_manifest_sha256": "f530c592d5e541502994114c6c42ca5109786e469df3bcb0ff733be4ccc620da",
+  "tests": 11
+}

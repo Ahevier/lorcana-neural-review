@@ -1,0 +1,31 @@
+*** Begin Patch
+*** Update File: /Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/operate.py
+@@
+ def rows(p):
+     with Path(p).open() as f:return [json.loads(s) for s in f if s.strip()]
++
++def strength_passes(games,score,one_sided_lower):
++    return (games==4032 and type(score) in (int,float) and type(one_sided_lower) in (int,float)
++            and math.isfinite(score) and math.isfinite(one_sided_lower)
++            and .52<=score<=1 and .5<one_sided_lower<=1)
++
++def validate_confirmation(prior,policy,baseline,runtime_sha):
++    require(prior.get('format')=='lorcana-argon-repair-fresh-strength/1'
++            and prior.get('phase')=='gate' and prior.get('valid') is True
++            and prior.get('passed') is True
++            and strength_passes(prior.get('games'),prior.get('score'),prior.get('one_sided95_lower'))
++            and all(prior.get(k)==0 for k in ('errors','unfinished','missing','replay_failures')),
++            'confirmation requires a complete qualifying independent gate')
++    require(prior.get('candidate')==policy and prior.get('baseline')==baseline,
++            'confirmation requires the unchanged candidate and G8 baseline')
++    require(prior.get('runtime_sha256')==runtime_sha,'confirmation runtime changed after its gate')
+@@
+     if a.phase=='confirmation':
+         prior=load(R/'analysis/gate-score.json')
+-        require(prior.get('passed') is True and prior.get('candidate')==S.model_identity(candidate,ENC),
+-                'confirmation requires the unchanged passing candidate')
++        validate_confirmation(prior,S.model_identity(candidate,ENC),S.model_identity(G8,ENC),sha(R/'bin/eval_games'))
+@@
+-    lower=max(0,m-z*se);passed=(len(cells)==4032 and m>=.52 and lower>.5)
++    lower=max(0,m-z*se);passed=strength_passes(len(cells),m,lower)
+*** End Patch

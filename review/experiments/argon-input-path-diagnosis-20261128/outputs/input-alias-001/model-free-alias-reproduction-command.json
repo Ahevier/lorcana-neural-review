@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/target-001/release/cardnet-input-path-diagnosis",
+    "--encoder",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-001/reproduction.json"
+  ],
+  "deadline_epoch": 1795888627.606668,
+  "independent_caffeinate": false,
+  "job_id": "r8-007-input-alias-diagnostic",
+  "native_inherits_supervisor_group": true,
+  "native_pid": 54266,
+  "process_group": 54225,
+  "service_id": "fddf8aae55904292b70443e5ee8d07d8",
+  "wrapper_pid": 54225
+}

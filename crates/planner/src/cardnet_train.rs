@@ -134,6 +134,7 @@ pub fn check_record(r: &ObsRecord, fit: &Fit) -> Result<(), String> {
         return Err(format!("{} visit counts for {} moves", r.visits.len(), r.moves.len()));
     }
     for (k, m) in r.moves.iter().enumerate() {
+        if cfg.moves_version() == crate::cardnet::MOVES_V6 { crate::cardnet::check_v6_roles(m,ne).map_err(|e|format!("move {k}: {e}"))?; }
         if usize::from(m.kind) >= cfg.n_kinds || m.nums.len() != cfg.move_nums || !m.cards.iter().all(|&c| card_ok(c))
             || !ent_ok(m.actor) || !ent_ok(m.target) {
             return Err(format!("move {k}: kind {}, {} numbers (the network reads {} kinds, {} numbers), or a card or entity out of range",

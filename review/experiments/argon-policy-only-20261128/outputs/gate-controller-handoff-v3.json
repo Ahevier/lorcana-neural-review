@@ -1,0 +1,12 @@
+{
+  "format": "lorcana-metadata-controller-handoff/1",
+  "old_pid": 37292,
+  "new_pid": 39070,
+  "reason": "avoid repeatedly parsing completed game JSON for progress; completed wrapper counts plus current raw line counts every10seconds",
+  "native_jobs_interrupted": false,
+  "native_games_rerun": 0,
+  "queued_request_changes": 0,
+  "controller_source_sha256": "0ee318fc1c028c6ea54683959e3abcb83ea11844860e83779cf07cc598c14ffc",
+  "log": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/outputs/gate-remainder-driver-v3.log",
+  "epoch": 1795882290.614437
+}

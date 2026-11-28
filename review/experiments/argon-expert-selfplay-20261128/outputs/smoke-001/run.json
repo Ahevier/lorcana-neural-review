@@ -1,0 +1,141 @@
+{
+  "automatic_long_run": false,
+  "budget_seconds": 120,
+  "cnr_format": "lorcana-cardnet-records/5",
+  "command": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_expert_selfplay",
+    "--teacher",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "--reference-v6",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "--encoder",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "--tasks",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/all.jsonl",
+    "--bank",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "--core-manifest",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001",
+    "--workers",
+    "1",
+    "--shard-index",
+    "0",
+    "--shards",
+    "24",
+    "--max-plies",
+    "3000",
+    "--budget-seconds",
+    "120"
+  ],
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "engine": {
+    "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": false,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "expected_games": 1,
+  "format": "lorcana-expert-selfplay-data/1",
+  "full_source_tasks": 24,
+  "game_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/games-00.jsonl",
+      "sha256": "9303ae46ec6900632783cd633436ac42c61c19d4bc9a814b0ccedb11abcc3382"
+    }
+  ],
+  "guard_policy_targets": "60000 EACH certified knownroot, notonechosenroot; NOT MC visitcount",
+  "knowledge_validation": "independent redeal checks record invariance only, NOT extra teacher worlds",
+  "max_plies": 3000,
+  "move_contract": "role-participants/6",
+  "native_binary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_expert_selfplay",
+    "sha256": "dbcb7051529ff6c4050ec7eda126ffb99037a849cbf8a4bb5878c0d537ac33eb"
+  },
+  "policy": {
+    "all_card_actions": true,
+    "cpuct": 0.75,
+    "critic": "originalG8",
+    "fast_sims": 0,
+    "fpu": 0.20000000298023224,
+    "full_prob": 1.0,
+    "guard": {
+      "enabled": true,
+      "max_depth": 32,
+      "max_nodes": 1024,
+      "version": "certified-winning-turn/2"
+    },
+    "hidden_worlds": 1,
+    "independent_four_world_teacher": false,
+    "mulligan": "value:4,4,32",
+    "noise": false,
+    "opening": "originalG8",
+    "redeal": "known",
+    "rng_rule": "mix64(3*2^62 | ((2*task.seed)&~(3<<62)) | physical_seat)",
+    "sims": 1024,
+    "temperature_moves": 0,
+    "trajectory_owner": "originalG8 EXPERT1024 both physical seats"
+  },
+  "policy_updates": 0,
+  "promotion": false,
+  "q_proof_kind": "postguard1 only for deterministically recertified known wins; preguard rawQ unavailable, never called oracle",
+  "record_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/obs-00.cnr",
+      "records": 194,
+      "sha256": "1d6057196fd385ecf4a0f232819fdb06fc8fadb66347459f791f121ea214d2db"
+    }
+  ],
+  "reference_v6": {
+    "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+    "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+    "moves_version": 6,
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "reading": {
+      "reader": "parts",
+      "residual": "on"
+    },
+    "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+    "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead"
+  },
+  "shard_assignment": "zero-based original task ordinal modulo shards",
+  "shard_index": 0,
+  "shards": 24,
+  "skip_policy_records": "value-mulligan decisions skip policy records; forced single-action records have unit target weight and exact zero real search visits; all actual moves retained in game replay",
+  "source_bank": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+  },
+  "source_core_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+    "sha256": "c8e94bba22d6e2eb8fe7dc0414797e316fc50d3a06aaf48304c043553daac0cf"
+  },
+  "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/all.jsonl",
+  "tasks_sha256": "733d70c5d59e8c5ae6b9533253c3bb946096be5d9a437390268235b9dabb4fc8",
+  "teacher": {
+    "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+    "moves_version": 4,
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "reading": {
+      "reader": "parts",
+      "residual": "on"
+    },
+    "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+    "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead"
+  },
+  "training_data": true,
+  "value_labels": "CNR z=ACTUAL completed expert outcome from record mover; root_value diagnostic only. Standard outcome training uses q_weight0.",
+  "verify": true,
+  "workers": 1
+}

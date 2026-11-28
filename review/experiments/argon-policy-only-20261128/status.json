@@ -1,0 +1,108 @@
+{
+  "accepted_checkpoint": "G8",
+  "active_job": null,
+  "automatic_long_run": false,
+  "candidate_qualified": false,
+  "collection_games_completed": 768,
+  "collection_games_planned": 768,
+  "confirmation_started": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_games_completed": 384,
+  "development_games_planned": 384,
+  "fit_status": "complete; finite2130updates",
+  "format": "lorcana-argon-policy-only-status/1",
+  "full_policy_records_completed": 96500,
+  "full_policy_records_planned": 96500,
+  "gameplay_strength_claim": false,
+  "gate_games_completed": 4032,
+  "gate_games_planned": 4032,
+  "gate_passed": false,
+  "gate_score": 0.5037202380952381,
+  "gate_shards": [
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 0
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 1
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 2
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 3
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 4
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 5
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 6
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 7
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 8
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 9
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 10
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 11
+    }
+  ],
+  "gate_shards_completed": 12,
+  "gate_shards_planned": 12,
+  "new_gameplay_games": 4416,
+  "observed_epoch": 1795882889.197067,
+  "owned_child_alive": false,
+  "promotion": false,
+  "remaining_global_seconds": 5559.874209880829,
+  "stage": "gate-failed",
+  "supervisor_alive": true,
+  "supervisor_idle": true,
+  "terminal": true,
+  "weights_updated": 2130
+}

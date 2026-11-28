@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "df27f95f907308136f83316f5c0716caa3096dd46aab3647aa2903e2f2e58318",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-004-bounded-head-only-fit/command.json",
+  "command_sha256": "d5c2fd252d44663bd118f04c8ae06585da39d401a90dbffe6e23e7ff2701b927",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r3-004-bounded-head-only-fit"
+}

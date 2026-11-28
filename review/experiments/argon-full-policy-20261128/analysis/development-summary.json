@@ -1,0 +1,113 @@
+{
+  "format": "lorcana-full-policy-development-curve/1",
+  "models": [
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4727708852288334,
+      "model_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+      "score": 0.5104166666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-init/result.json",
+        "sha256": "cf1211053237307e274398cf3aaa06ae8d44ff6a9ab2a512d6488591e4f727d4"
+      },
+      "step": null,
+      "tag": "init",
+      "upper95": 0.5480624481044998,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.49838195970371213,
+      "model_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+      "score": 0.5442708333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step0032/result.json",
+        "sha256": "934ea54cc2ab78b7105a2b3590804047e8a893eb197e308eebf3f3dfa0aaa12d"
+      },
+      "step": 32,
+      "tag": "step0032",
+      "upper95": 0.5901597069629546,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4864167221209779,
+      "model_sha256": "75b5a01e3585af1b95a6063e57583a3ad45b066a144704574b91d9ca4b4032e1",
+      "score": 0.5286458333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step0064/result.json",
+        "sha256": "178a68360b0604feba9394cb1cc00ab7991a2b97687aa11e59f17c832cf8a930"
+      },
+      "step": 64,
+      "tag": "step0064",
+      "upper95": 0.5708749445456889,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.5087270076667205,
+      "model_sha256": "a3adbcd635a469d33013ed7841857f3bd3f46790d84d83779cc1c2b7b8b79c5a",
+      "score": 0.5442708333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step0128/result.json",
+        "sha256": "8bbd7d99d5cc7ea80e0059459c948295ce012ab658174edb6f72af1169b4ca51"
+      },
+      "step": 128,
+      "tag": "step0128",
+      "upper95": 0.5798146589999462,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4819830422903429,
+      "model_sha256": "3febde9a09b97aa3e7bb5d71646c4cd15cd3a8c053f0fc532009c59d0009272a",
+      "score": 0.5208333333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step0256/result.json",
+        "sha256": "d05d4ee9ad2b9345db28bef0fef97e8156086312b7ee46c506a7c05a7f7741b6"
+      },
+      "step": 256,
+      "tag": "step0256",
+      "upper95": 0.5596836243763239,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4618825465351851,
+      "model_sha256": "2e80964bf278ea94ecc852b4dc74871c8418c7109d911d5b051a556c3c39c069",
+      "score": 0.5026041666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step0512/result.json",
+        "sha256": "99dc798341aa4cd251906ade217c99cac245f9c5d994dcca0b7ca0f24f47a684"
+      },
+      "step": 512,
+      "tag": "step0512",
+      "upper95": 0.5433257867981481,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.48468856232078456,
+      "model_sha256": "8998ea3d42a59eb00624e4b77995f05873c644973f7d3fd953019bc590d71f6a",
+      "score": 0.5260416666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/development-step1024/result.json",
+        "sha256": "8ab5babe9ee848eb003a104b23a9a4e2f8526fd1a87e614b554598815f86e1bf"
+      },
+      "step": 1024,
+      "tag": "step1024",
+      "upper95": 0.5673947710125486,
+      "valid": true
+    }
+  ],
+  "reporting_only": true,
+  "selection_truth": false,
+  "strength_claim": false
+}

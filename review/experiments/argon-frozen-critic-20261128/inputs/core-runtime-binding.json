@@ -1,0 +1,101 @@
+{
+  "abi": {
+    "case_file_sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c",
+    "case_manifest_sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "move_contract": "role-participants/6",
+    "record_format": "lorcana-cardnet-records/5",
+    "supported_actor_moves": [
+      4,
+      6
+    ]
+  },
+  "base_binding": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/core-runtime-binding.json",
+    "sha256": "df90dfe575a167355eb31959cf66a6fd07d963dfb5eec2313de5984d36a869bb"
+  },
+  "complete": true,
+  "critic_mode": "originalG8",
+  "current_actors_unchanged": true,
+  "format": "lorcana-frozen-critic-core-runtime-binding/1",
+  "game_runtime": {
+    "engine": {
+      "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games",
+    "run": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/gate-00/native/run.json",
+      "sha256": "d733d166611910edd242e1c8cec7f76db429c3bec7652ff5c1ad2f2375a10d0a"
+    },
+    "sha256": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af"
+  },
+  "historical_controls": [
+    {
+      "cases": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/cases.jsonl",
+        "sha256": "33aad71baad25991fe16218e45526354c9a746d0abf724ab3643b4b0e6794167"
+      },
+      "run": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/run.json",
+        "sha256": "a5e7914fc9bbe33b821c5967aea073fac55facb2b861ac6f2f92b1c878ccd037"
+      },
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00/summary.json",
+        "sha256": "eceb4d25d5a89fbe683c2059c20edba6c0a1879dc3c1cbdccf448a536eab5d13"
+      },
+      "tag": "g8",
+      "wrapper": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-g8-00-check/result.json",
+        "sha256": "b93e6e14a6c800700b8e46b55a932fe11ea580ec1f1d24b44efc14efc8fe522a"
+      }
+    },
+    {
+      "cases": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/cases.jsonl",
+        "sha256": "cd2a78560484b4eb546b00665f5f10a7cbebd36b41d1663632eaa1ed32fb20f1"
+      },
+      "run": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/run.json",
+        "sha256": "7ef50dba883e0102e22db8a66ef4f11544c2a6d3fe984bf884d36d46b323161c"
+      },
+      "summary": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00/summary.json",
+        "sha256": "a2d64629fc019c41fdac1aad42300e4f6d190b7fe305068750b579d4d2eb072a"
+      },
+      "tag": "init",
+      "wrapper": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/probe-init-00-check/result.json",
+        "sha256": "dc493659520bca91dadd9d18110b18128849f26e6c337faa85ab69d9464a2cad"
+      }
+    }
+  ],
+  "interpretation": "Exact archived executable and raw IDs retained. R5 byte-coverage proof includes every original R1 source/ABI definition; this is not the SELF-critic probe.",
+  "new_native_code": false,
+  "probe_runtime": {
+    "engine": {
+      "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "executable": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/chain_repair_probe",
+      "sha256": "edefa35500f58fd30f0bc3d57163024c8ab554a777725162fe980facaeb32764"
+    },
+    "source": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-repair-20261128/crates/planner/src/bin/chain_repair_probe.rs",
+      "sha256": "113794e70ad92a3abcd88868b3e939aabe7ac90cfc81d7f7f5c3e6585e1eb083"
+    },
+    "source_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/source-manifest.json",
+      "sha256": "295aae454112a7e33bc08028527b0100ecd543e43737af826126a7e985f3c29c"
+    }
+  },
+  "valid": true
+}

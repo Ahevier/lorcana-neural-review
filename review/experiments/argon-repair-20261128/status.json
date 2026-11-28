@@ -1,0 +1,283 @@
+{
+  "format": "lorcana-argon-repair-status/1",
+  "observed_epoch": 1795853704.6657522,
+  "observed_at": "2026-11-28T08:15:04.665753+00:00",
+  "stage": "bounded-repair-complete-no-strength-gain",
+  "active_job": null,
+  "supervisor_alive": true,
+  "owned_child_alive": false,
+  "accepted_bot": "G8",
+  "weights_updated": 256,
+  "new_gameplay_games": 4416,
+  "source_games": 288,
+  "reencoded_records": 30393,
+  "verification_planned": 1024,
+  "verification_completed": 1024,
+  "verification_shards": [
+    {
+      "shard": 0,
+      "positions": 128,
+      "reliable": 35,
+      "complete": true,
+      "seconds": 1.696503042
+    },
+    {
+      "shard": 1,
+      "positions": 128,
+      "reliable": 44,
+      "complete": true,
+      "seconds": 1.693457042
+    },
+    {
+      "shard": 2,
+      "positions": 128,
+      "reliable": 38,
+      "complete": true,
+      "seconds": 1.799412084
+    },
+    {
+      "shard": 3,
+      "positions": 128,
+      "reliable": 43,
+      "complete": true,
+      "seconds": 1.754127542
+    },
+    {
+      "shard": 4,
+      "positions": 128,
+      "reliable": 41,
+      "complete": true,
+      "seconds": 1.7025801249999999
+    },
+    {
+      "shard": 5,
+      "positions": 128,
+      "reliable": 49,
+      "complete": true,
+      "seconds": 1.7840530829999999
+    },
+    {
+      "shard": 6,
+      "positions": 128,
+      "reliable": 42,
+      "complete": true,
+      "seconds": 1.729330417
+    },
+    {
+      "shard": 7,
+      "positions": 128,
+      "reliable": 43,
+      "complete": true,
+      "seconds": 1.774158541
+    }
+  ],
+  "native_tests_passed": 227,
+  "native_tests_ignored": 4,
+  "wrapper_tests_passed": 18,
+  "python_tests_passed": 3356,
+  "python_tests_skipped": 3,
+  "selector_tests_passed": 21,
+  "serial_parallel_parity": "bitwise identical four-world evidence",
+  "deck_mutations": false,
+  "deck_search": false,
+  "promotion": false,
+  "automatic_long_run": false,
+  "training_data_assembled": true,
+  "development_cases": 179,
+  "fit_status": "complete; step64 selected for fresh evaluation; no promotion",
+  "optimizer_steps": 256,
+  "admissible_candidates": 3,
+  "fit_stop_reason": "first_uncertainty_kl_breach",
+  "training_draws_total": 32768,
+  "training_draws_by_kind": {
+    "anchor": 31743,
+    "proof": 655,
+    "verified_teacher": 370
+  },
+  "helper_tests_passed": 5,
+  "dashboard_tests_passed": 47,
+  "probe_model": "step0128",
+  "probe_models_planned": 5,
+  "probe_models_completed": 5,
+  "probes": [
+    {
+      "model": "g8",
+      "complete": true,
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.2397761314449143,
+          "cases": 96,
+          "guard_overrides": 57,
+          "live_raw_probability_mean": 0.23978303908809587,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.40625,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.47064170542892786,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47064291304758443,
+          "mean_score": 0.6265060240963856,
+          "mean_unguarded_score": 0.6265060240963856,
+          "outside_pair_untested_neutral": 9,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      }
+    },
+    {
+      "model": "init",
+      "complete": true,
+      "cases": 179,
+      "by_kind": {
+        "proof": {
+          "canonical_raw_probability_mean": 0.23982750167203457,
+          "cases": 96,
+          "guard_overrides": 57,
+          "live_raw_probability_mean": 0.23983441145615492,
+          "mean_score": 1.0,
+          "mean_unguarded_score": 0.40625,
+          "outside_pair_untested_neutral": 0,
+          "raw_probability_metric": "certified_set_probability_mass"
+        },
+        "verified_teacher": {
+          "canonical_raw_probability_mean": 0.4707894356862791,
+          "cases": 83,
+          "guard_overrides": 0,
+          "live_raw_probability_mean": 0.47079111328249185,
+          "mean_score": 0.6265060240963856,
+          "mean_unguarded_score": 0.6265060240963856,
+          "outside_pair_untested_neutral": 7,
+          "raw_probability_metric": "preferred_pair_conditional_probability"
+        }
+      }
+    }
+  ],
+  "candidate_selection": "selected",
+  "selected_candidate": {
+    "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+    "net_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2"
+  },
+  "fresh_gate_started": true,
+  "gate_games_planned": 4032,
+  "gate_games_completed": 4032,
+  "gate_shards_planned": 12,
+  "gate_shards_completed": 12,
+  "confirmation_started": false,
+  "gate_shards": [
+    {
+      "shard": 0,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 1,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 2,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 3,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 4,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 5,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 6,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 7,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 8,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 9,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 10,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    },
+    {
+      "shard": 11,
+      "completed_games": 336,
+      "planned_games": 336,
+      "complete": true
+    }
+  ],
+  "gate_score": 0.4982638888888889,
+  "gate_passed": false,
+  "gate_interval95": [
+    0.4853877086079836,
+    0.5111400691697943
+  ],
+  "migration_games_planned": 384,
+  "migration_games_completed": 384,
+  "reporting_tests_passed": 63,
+  "exporter_tests_passed": 6,
+  "javascript_syntax": "all3 parsed via JXA; no execution",
+  "learning_examples": 3,
+  "migration_score": 0.5182291666666666,
+  "migration_interval95": [
+    0.4789890812284512,
+    0.5574692521048821
+  ],
+  "migration_diagnostic_only": true
+}

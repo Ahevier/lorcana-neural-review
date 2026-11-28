@@ -1,0 +1,18 @@
+{
+  "accepted_checkpoint": "G8",
+  "active_jobs": [],
+  "automatic_long_run": false,
+  "complete": true,
+  "confirmation_started": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-r7-terminal-handoff/1",
+  "next_fit_started": false,
+  "observed_epoch": 1795882889.1973271,
+  "promotion": false,
+  "score_sha256": "106006719c085624ee29b83b7400947725b56538f1a643b385f7ebe80bc5bfdf",
+  "supervisor_queue": {
+    "pending": [],
+    "running": []
+  }
+}

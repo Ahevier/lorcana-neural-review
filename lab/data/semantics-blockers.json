@@ -1,0 +1,1681 @@
+{
+  "schema_version": 1,
+  "format": "Core",
+  "as_of": "2026-11-14",
+  "status": "resolved",
+  "primary_sources_only": true,
+  "review_document": "references/RULES_OPEN_QUESTIONS.md",
+  "rules_version": "2.3.0",
+  "rules_effective_date": "2026-10-16",
+  "rules_pdf_path": "references/rules-2026-10.pdf",
+  "rules_pdf_sha256": "8b7a458169978a13b688493d4b24d713bdc8baee32ce5e774b0515079a0b91fe",
+  "records": [
+    {
+      "id": "card:805",
+      "culture_invariant_id": 805,
+      "name": "Mulan - Elite Archer",
+      "status": "resolved_from_rules",
+      "category": "other_referent",
+      "ability_text": "During your turn, whenever this character deals damage to another character in a challenge, deal the same amount of damage to up to 2 other chosen characters.",
+      "question": "Does the surviving character damaged in the challenge count as an excluded referent for Triple Shot?",
+      "rule_anchors": [
+        {
+          "rule": "6.1.6",
+          "pdf_page": 27,
+          "text_line": 1014,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=27"
+        },
+        {
+          "rule": "6.1.3",
+          "pdf_page": 25,
+          "text_line": 957,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        },
+        {
+          "rule": "6.7.2.2",
+          "pdf_page": 36,
+          "text_line": 1419,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        },
+        {
+          "rule": "1.9.5",
+          "pdf_page": 8,
+          "text_line": 316,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=8"
+        },
+        {
+          "rule": "6.1.2",
+          "pdf_page": 25,
+          "text_line": 951,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        },
+        {
+          "rule": "6.2.2",
+          "pdf_page": 30,
+          "text_line": 1169,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=30"
+        },
+        {
+          "rule": "6.7.2.3",
+          "pdf_page": 36,
+          "text_line": 1422,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=805",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:805",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/fr-FR/?cardId=805",
+          "observed_date": "2026-11-14",
+          "role": "Localized sentence context; no explicit target-exclusion FAQ"
+        },
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/de-DE/?cardId=805",
+          "observed_date": "2026-11-14",
+          "role": "Localized sentence context; no explicit target-exclusion FAQ"
+        }
+      ],
+      "distinguishing_scenario": {
+        "source": "Mulan",
+        "initial_damaged_character": "D",
+        "D_survives": true,
+        "challenge_damage_dealt": 2,
+        "additional_character": "E"
+      },
+      "competing_outcomes": [
+        {
+          "interpretation": "source_and_explicit_ability_selections",
+          "D_is_extra_target_eligible": true,
+          "Mulan_is_eligible": false,
+          "selected": false
+        },
+        {
+          "interpretation": "trigger_damaged_character_is_also_referent",
+          "D_is_extra_target_eligible": false,
+          "Mulan_is_eligible": false,
+          "selected": true
+        }
+      ],
+      "precise_ruling_needed": [
+        "May surviving D be selected for Triple Shot?",
+        "Confirm whether identifying D in the trigger counts as selecting D under6.1.6.",
+        "Confirm Mulan source exclusion separately."
+      ],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "1. Mulan — Elite Archer: which characters are other?",
+      "catalog_admission": "implemented",
+      "other_inspected_printings": [
+        948,
+        2062,
+        3240
+      ],
+      "question_status": "Resolved by contextual rules derivation; no explicit card-specific FAQ is claimed.",
+      "resolution": {
+        "basis": "rules_derived_interpretation_not_explicit_card_faq",
+        "outcome": "Triple Shot excludes Mulan and the original damaged challenge character. It may choose zero, one, or two distinct remaining legal characters, then deals the triggering amount to all chosen recipients together.",
+        "selected_competing_interpretation": "trigger_damaged_character_is_also_referent",
+        "derivation": [
+          "CR 6.1.2 requires considering the entire context and structure of the ability, rather than treating only its post-comma effect as the context of another/other.",
+          "The trigger first distinguishes its source from another character damaged in the challenge. The subsequent other/another chosen recipient contrasts with those established challenge participants (CR 6.1.6). This is a contextual inference from the official text, not a specific FAQ.",
+          "CR 6.1.3 and 6.7.3 determine when choices occur and their legal requirements; they do not erase the earlier referent from the complete ability. Therefore the original challenge victim cannot be selected again, and the source is also excluded.",
+          "CR 6.1.3 permits up to zero and prohibits selecting a character twice. CR 6.7.2.2-6.7.2.3 requires choosing all extra recipients and preparing their damage before placement; CR 1.9.5 means reduced-to-zero taken damage still supplies the triggering dealt amount.",
+          "Only this exact contextual damage grammar binds the original event character as an excluded recipient. Other triggered abilities do not automatically inherit their event subject as a previous selection."
+        ],
+        "tests": [
+          "test_other_referents.py",
+          "test_damage_groups.py"
+        ],
+        "independent_rules_review": false
+      }
+    },
+    {
+      "id": "card:2510",
+      "culture_invariant_id": 2510,
+      "name": "Morgana Macawber - Reformed Spellcaster",
+      "status": "resolved_from_rules",
+      "category": "other_referent",
+      "ability_text": "When you play this character, you may choose an opposing character and move 1 damage from each other character to them.",
+      "question": "Does each other character exclude Morgana as well as the chosen recipient?",
+      "rule_anchors": [
+        {
+          "rule": "6.1.6",
+          "pdf_page": 27,
+          "text_line": 1014,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=27"
+        },
+        {
+          "rule": "1.9.2.4",
+          "pdf_page": 7,
+          "text_line": 289,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=7"
+        },
+        {
+          "rule": "6.7.2.3",
+          "pdf_page": 36,
+          "text_line": 1422,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        },
+        {
+          "rule": "7.7.4.2",
+          "pdf_page": 40,
+          "text_line": 1604,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=40"
+        },
+        {
+          "rule": "7.7.4.3",
+          "pdf_page": 40,
+          "text_line": 1606,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=40"
+        },
+        {
+          "rule": "6.1.2",
+          "pdf_page": 25,
+          "text_line": 951,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        },
+        {
+          "rule": "1.9.3",
+          "pdf_page": 7,
+          "text_line": 292,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=7"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=2510",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:2510",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=2388",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:2388",
+          "role": "Robot Queen setup damage and character-play trigger"
+        },
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/fr-FR/?cardId=2510",
+          "observed_date": "2026-11-14",
+          "role": "Localized sentence context; no explicit target-exclusion FAQ"
+        }
+      ],
+      "distinguishing_scenario": {
+        "Morgana_damage": 2,
+        "Morgana_printed_willpower": 6,
+        "chosen_recipient": "D",
+        "D_damage": 0,
+        "other_character": "E",
+        "E_damage": 1,
+        "prevention": false,
+        "other_damaged_characters": false,
+        "Morgana_damage_origin": "The Robot Queen character-play trigger resolved before Morgana play trigger",
+        "setup_steps": [
+          "Control The Robot Queen and another character E with 1 damage.",
+          "Play Morgana while retaining 1 ready ink; both character-play triggers enter the bag.",
+          "Choose The Robot Queen trigger first under 7.7.4.2-7.7.4.3; pay 1 ink and banish that item to deal 2 damage to chosen Morgana.",
+          "Morgana survives with 2 damage because her printed Willpower is 6.",
+          "Resolve Morgana play trigger and choose opposing D, which has 0 damage."
+        ]
+      },
+      "competing_outcomes": [
+        {
+          "interpretation": "exclude_source_and_selected_recipient",
+          "damage_moved_to_D": 1,
+          "Morgana_damage_remaining": 2,
+          "selected": false
+        },
+        {
+          "interpretation": "other_relative_to_selected_recipient",
+          "damage_moved_to_D": 2,
+          "Morgana_damage_remaining": 1,
+          "selected": true
+        }
+      ],
+      "precise_ruling_needed": [
+        "Does damaged Morgana contribute one counter?",
+        "Specify the complete donor set.",
+        "Confirm one incoming batch at D when several characters contribute."
+      ],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "3. Morgana Macawber — Reformed Spellcaster: does the source contribute damage?",
+      "catalog_admission": "implemented",
+      "question_status": "Resolved by contextual rules derivation; no explicit card-specific FAQ is claimed.",
+      "resolution": {
+        "basis": "rules_derived_interpretation_not_explicit_card_faq",
+        "outcome": "Choose one eligible opposing recipient. Remove up to one counter from every other character, including damaged Morgana herself, then put their combined total on that recipient as one incoming moved-damage batch.",
+        "selected_competing_interpretation": "other_relative_to_selected_recipient",
+        "derivation": [
+          "CR 6.1.2 requires reading choose an opposing character and move from each other character to them as one structured sentence. The explicit chosen recipient and the pronoun them supply the immediate contrast for each other.",
+          "CR 6.1.6 supplies both source-relative and previously-selected-card-relative uses of other. Here the explicit recipient is the latter contextual referent; imposing an additional source exclusion would discard that structure. This is a rules-derived inference, not a card-specific FAQ.",
+          "The donor set therefore includes damaged Morgana, whether her damage was inherited through Shift or taken while her triggered ability waited in the bag. CR 1.9.2.4 independently forbids the chosen recipient donating damage back to itself.",
+          "Donors are determined automatically, not chosen, so Ward and must-choose requirements constrain only the explicit destination. Only characters donate; locations and items do not.",
+          "CR 1.9.2.4 removes counters from the donors and puts them on the single recipient. The combined movement is one resolving effect (6.7.2.3); moved counters bypass Resist and would-be-dealt replacements, while would-take prevention may replace their incoming placement (1.9.3)."
+        ],
+        "tests": [
+          "test_other_referents.py"
+        ],
+        "independent_rules_review": false
+      }
+    },
+    {
+      "id": "card:2600",
+      "culture_invariant_id": 2600,
+      "name": "Roo - Little Helper",
+      "status": "resolved_from_rules",
+      "category": "intra_play_stack_transfer",
+      "ability_text": "Put this character facedown under one of your characters or locations with Boost.",
+      "question": "When Roo goes facedown under another card, what happens to cards already under Roo?",
+      "rule_anchors": [
+        {
+          "rule": "5.1.1.5",
+          "pdf_page": 19,
+          "text_line": 737,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=19"
+        },
+        {
+          "rule": "5.1.1.7",
+          "pdf_page": 19,
+          "text_line": 743,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=19"
+        },
+        {
+          "rule": "5.1.1.8",
+          "pdf_page": 20,
+          "text_line": 754,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "5.1.1.9",
+          "pdf_page": 20,
+          "text_line": 756,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "5.1.1.10",
+          "pdf_page": 20,
+          "text_line": 760,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "7.1.6",
+          "pdf_page": 38,
+          "text_line": 1521,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=38"
+        },
+        {
+          "rule": "7.4.2.1",
+          "pdf_page": 39,
+          "text_line": 1560,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=39"
+        },
+        {
+          "rule": "1.9.6",
+          "pdf_page": 8,
+          "text_line": 324,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=8"
+        },
+        {
+          "rule": "7.4.3",
+          "pdf_page": 39,
+          "text_line": 1563,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=39"
+        },
+        {
+          "rule": "8.4.3",
+          "pdf_page": 41,
+          "text_line": 1664,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=41"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=2600",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:2600",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_set_notes",
+          "url": "https://files.disneylorcana.com/Winterspell_SetReleaseNotes_EN.pdf",
+          "section": "Roo search",
+          "inspection_result": "No Roo FAQ located in pinned Winterspell notes."
+        }
+      ],
+      "distinguishing_scenario": {
+        "source": "Roo with existing under cards",
+        "receiver": "another own character or location with Boost",
+        "old_under_orientations": [
+          "facedown",
+          "faceup if legally present"
+        ]
+      },
+      "competing_outcomes": [
+        {
+          "interpretation": "whole_stack_accompanies_Roo",
+          "old_under_cards_move_to_receiver": true,
+          "old_under_orientation": "preserved"
+        },
+        {
+          "interpretation": "whole_stack_gains_facedown_state",
+          "old_under_cards_move_to_receiver": true,
+          "old_under_orientation": "facedown"
+        },
+        {
+          "interpretation": "only_Roo_transfers",
+          "old_under_cards_move_to_receiver": false,
+          "old_under_disposition": "Requires ruling; cannot discard or create a new faceup card by assumption."
+        }
+      ],
+      "precise_ruling_needed": [
+        "List every final stack membership.",
+        "Specify Roo and prior under-card orientations.",
+        "Clarify leaves-play versus leaving the Play zone for this operation.",
+        "Specify per-card under-put trigger count."
+      ],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "5. Roo — Little Helper: placing an existing stack under another card",
+      "catalog_admission": "implemented",
+      "resolution": {
+        "basis": "rules_derived_interpretation_not_explicit_card_faq",
+        "outcome": "Roo and every prior under-card join the selected other own Boost character or location as one ordered facedown block. Existing receiver order is preserved; the controller chooses the block insertion position. Only Roo leaves play; every transferred physical card generates under-put after the complete transfer.",
+        "derivation": [
+          "CR 5.1.1.8 makes a facedown or covered card not in play. Hopping In therefore makes the top Roo leave play while its physical card remains in the Play zone; this is not an ordinary zone change under 7.1.6.",
+          "CR 5.1.1.7 applies when the top card leaves play, not only when it leaves the Play zone. Every prior under-card accompanies Roo and gains its explicit facedown state. The old source stack dissolves; the explicit under instruction joins all those cards to the receiver stack. No card is left orphaned in Play.",
+          "CR 5.1.1.5 defines other cards under a card, excluding self-reception. With no specified position, the new ordered block can be inserted among the receiver existing under-cards; prior relative orders are preserved.",
+          "CR 7.4.2.1 makes all transferred faces private to both players, including cards that had been faceup. CR 8.4.3 distinguishes putting under from playing. Prior under-cards were already not in play and do not separately leave play or become banished.",
+          "CR 7.4.3 captures leaves-play observers before departure. Source-bound durations end when Roo leaves play, and 1.9.6 clears its damage even though the zone is unchanged. The receiver state is unchanged.",
+          "Every transferred physical card is put under the receiver by the same completed transfer. Under-put notifications occur once per physical card after all cards are attached, exposing only the public receiver and final count."
+        ],
+        "tests": [
+          "test_zone_rules.py"
+        ],
+        "independent_rules_review": false
+      }
+    },
+    {
+      "id": "card:3000",
+      "culture_invariant_id": 3000,
+      "name": "Sulley & Boo - Scare Buddies",
+      "status": "resolved_official_ruling",
+      "category": "dual_shift_location_merge",
+      "ability_text": "Combo Shift 4 ⬡ (You may pay 4 ⬡ to play this on top\nof one of your characters named Sulley, one named Boo,\nor one of each.)",
+      "question": "What location association follows a two-base Shift when the bases are at different locations, or exactly one base is at a location?",
+      "rule_anchors": [
+        {
+          "rule": "8.10.4.2",
+          "pdf_page": 42,
+          "text_line": 1705,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.5",
+          "pdf_page": 42,
+          "text_line": 1708,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.6",
+          "pdf_page": 42,
+          "text_line": 1712,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.8.3",
+          "pdf_page": 43,
+          "text_line": 1728,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "8.10.8.4",
+          "pdf_page": 43,
+          "text_line": 1731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "4.7.1",
+          "pdf_page": 18,
+          "text_line": 702,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=18"
+        },
+        {
+          "rule": "6.6.1.2",
+          "pdf_page": 34,
+          "text_line": 1353,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=34"
+        },
+        {
+          "rule": "8.1.2",
+          "pdf_page": 41,
+          "text_line": 1644,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=41"
+        },
+        {
+          "rule": "5.1.1",
+          "pdf_page": 19,
+          "text_line": 731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=19"
+        },
+        {
+          "rule": "5.1.3",
+          "pdf_page": 20,
+          "text_line": 778,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "5.6.6",
+          "pdf_page": 25,
+          "text_line": 937,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=3000",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:3000",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_set_notes",
+          "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-tcg-set-release-notes-attack-of-the-vine/",
+          "section": "Duo Shift / Combo Shift",
+          "inspection_result": "Explains distinct named bases, order, and dry/exerted combination; no different-location result specified."
+        },
+        {
+          "kind": "official_set_notes_pdf",
+          "url": "https://files.disneylorcana.com/Attack-of-the-Vine-Set-Release-Notes_EN.pdf",
+          "pinned_text_path": "references/attack-of-the-vine-set-notes.txt",
+          "pinned_text_sha256": "87015c5498f8d3a64ab80199dcec73cfb962ca0a84092402959119d8ae5136f8",
+          "provenance_path": "references/attack-of-the-vine-set-notes.provenance.json",
+          "pdf_pages": 30,
+          "text_sections": [
+            "Duo Shift: lines 141–187",
+            "Combo Shift: lines 190–234",
+            "Sulley & Boo FAQ: lines 657–672",
+            "Morph FAQ: lines 815–818",
+            "Mickey & Minnie FAQ: lines 1093–1107",
+            "Dash & Violet FAQ: lines 1356–1362"
+          ],
+          "inspection_result": "Full 30-page PDF text confirms distinct bases, order and mixed ready/dry states; no Shift location assignment or single-Shift location FAQ found."
+        },
+        {
+          "kind": "official_localized_rules",
+          "url": "https://files.disneylorcana.com/CRUpdate_FR_Oct-2026.pdf",
+          "sections": [
+            "4.7",
+            "5.1",
+            "5.6.6",
+            "8.10"
+          ],
+          "inspection_result": "French text agrees on explicit Shift state/effect inheritance and location departure; no two-base location rule found. English remains authoritative under 1.1.4."
+        },
+        {
+          "kind": "official_designer_article",
+          "url": "https://www.disneylorcana.com/en-GB/news/2026/07/an-ever-shifting-game",
+          "inspection_result": "Explains replacing two characters with one and Combo alternatives; no location relation or positional priority specified."
+        },
+        {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "section": "Sulley & Boo – Scare Buddies location Q&A",
+          "ruling_updated": "2026-09-02",
+          "local_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "evidence_kind": "explicit_official_card_faq"
+        }
+      ],
+      "distinguishing_scenario": {
+        "base_A_location": "L1",
+        "base_B_location": "L2",
+        "L1_differs_from_L2": true,
+        "two_named_bases_legal": true
+      },
+      "precise_ruling_needed": [],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "6. Duo/Combo Shift: official location ruling",
+      "catalog_admission": "implemented",
+      "known_inheritance": [
+        "Two distinct character bases are required, with one corresponding component name each; one dual-named card or Morph alone cannot count twice.",
+        "Either covered stack order is allowed under 8.10.8.3–8.10.8.4.",
+        "Drying if either base is drying; exerted if either base is exerted under 8.10.4.2.",
+        "Damage from both bases is retained under 8.10.6.",
+        "Applied effects on both bases are retained under 8.10.5; additive modifiers combine under 6.6.1.2 and keywords follow 8.1.2."
+      ],
+      "previous_ruling_questions": [
+        "Specify the resulting location association for bases at L1/L2 and at L1/no location, including when a prior location departure left one base unlocated.",
+        "State whether the result is at one location, multiple locations, or no location; identify any player choice or stack-order priority.",
+        "State whether combining the bases produces a moved event or merely changes the at-location relation."
+      ],
+      "resolution": {
+        "basis": "official_publisher_card_faq_with_general_keyword_applicability",
+        "outcome": "Choose one of the original bases' location positions, including no location if one base was unlocated. Different located bases allow either original location, not an arbitrary third location or no location. The Shift is not movement.",
+        "primary_source": {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "ruling_updated": "2026-09-02",
+          "evidence_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "evidence_sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "html_snapshot_path": "references/takara-tomy-shift-locations-2026-11-14.html.gz",
+          "html_uncompressed_sha256": "c4f27e52f07e5f261bd5c28d6f3c8c9eded64a5d8324a8a55622ecdb74649956",
+          "question_ja": "あるロケーションにいる《サリー》と、ロケーションにいない《ブー》の２体の上に《サリー＆ブー – 怖がらせコンビ》を変身させました。この場合、《サリー＆ブー》は必ずそのロケーションにいますか？",
+          "translation_note": "English translation in pinned evidence is an agent translation of the official Japanese, not an official English quotation."
+        },
+        "derivation": [
+          "The official Takara Tomy/Ravensburger card Q&A for Sulley & Boo, updated 2026-09-02, explicitly supplies both located/unlocated and distinct-location outcomes and states that this is not movement.",
+          "CR 8.10.8.4 defines Combo Shift as Shift and Duo Shift. Its two-base operation is the same Duo Shift operation defined in 8.10.8.3; the ruling therefore governs the two-base keyword operation on all three cards.",
+          "A single-base Shift retains its original position. For two bases with the same position the set of original positions has one outcome. With distinct positions the controller chooses explicitly, independently of covered-stack order.",
+          "Validate the chosen original position before any play payment or mutation, apply it before entry/played observers, and do not create moved events or spend move costs. Both bases' inherited effects, physical stacks and logical references are retained under the previously implemented general Shift rules."
+        ],
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "independent_rules_review": false
+      },
+      "previous_review": {
+        "superseded_by": "Official publisher Q&A, updated 2026-09-02",
+        "competing_outcomes": [
+          {
+            "interpretation": "choose_one_base_location",
+            "result": "L1 or L2; who chooses and whether stack order matters requires ruling."
+          },
+          {
+            "interpretation": "no_retained_location",
+            "result": "Neither L1 nor L2."
+          },
+          {
+            "interpretation": "retain_both_base_locations",
+            "result": "Both L1 and L2; no explicit prohibition located in pinned rules."
+          },
+          {
+            "interpretation": "stack_order_priority",
+            "result": "Location of the closest underlying base."
+          }
+        ],
+        "implementation": {
+          "status": "entailed_unlocated_merge_tested_whole_card_excluded",
+          "module": "shift_rules.py",
+          "tests": "test_shift_rules.TwoBaseShiftConformanceChecks",
+          "test_count": 15,
+          "supported_machinery": [
+            "Two distinct named physical bases, either stack order, Combo single-base alternative, Morph/Shift aliases without using one base twice.",
+            "Both original stacks and every physical card preserved in order, including faceup and facedown under-cards.",
+            "Damage summed; drying or exertion inherited from either base; additive modifiers, granted keywords, classifications and applied ability instances retained.",
+            "Both bases retain fixed and floating references through logical UID aliases; historical event-time physical identities and classifications remain immutable.",
+            "Independent granted ability limits preserved through merges; native ability limits distinguish physical cards; later replay receives a fresh logical identity.",
+            "All source/LKI snapshots taken before source-bound durations expire; both covered physical sources stop giving source-bound effects.",
+            "Paid/free hand, discard, deck and under-card origins use the exact announced physical copy; payment modifiers consumed once and both base discounts applied."
+          ],
+          "guard": "Any located two-base merge is rejected before payment or physical mutation. This conservative implementation guard is not a game rule; no compiler emits Duo/Combo modes and the complete cards remain excluded.",
+          "remaining_semantic_gap": "Location association and its event consequences; no arbitrary first-base anchor or default-unlocated rule is assumed."
+        },
+        "derivation_review": {
+          "basis": "official_rules_and_card_text_reassessed_without_requiring_card_specific_FAQ",
+          "not_a_model_limitation": "A set-valued location representation, a chosen single location, and an unlocated result are all implementable. Choosing among them needs a rule premise not present in the inspected material.",
+          "inference_checks": [
+            "8.10.5 retains applied effects, while 5.1.1 does not list at-location as an inherited state; neither statement defines how two different at-location relations combine.",
+            "8.10.8.3–8.10.8.4 permit ordering the covered cards. They do not associate either physical stack order with a preferred location. A UID anchor is an implementation representation, not such a rule.",
+            "4.7 specifies choosing one character and one location for a move. Duo/Combo Shift contains no corresponding destination choice, so it cannot silently authorize choosing either base location.",
+            "No inspected rule says covering two bases removes their location associations, so defaulting to no location is not established merely by omission.",
+            "No inspected rule explicitly prohibits a character having multiple location associations or directs their union. Absence of a prohibition does not select that outcome.",
+            "5.6.6 removes the relation when a location leaves; it establishes the one-located/one-unlocated setup, not the merged result while the remaining location stays in play."
+          ],
+          "search_scope": [
+            "Pinned authoritative English CR v2.3.0 and official French October CR, sections 4.7/5.1/5.6/8.10.",
+            "Complete official 30-page English Attack of the Vine release-note PDF, its official web article, and the official lead-designer Shift article.",
+            "Pinned official gallery text and empty additional_info on all three cards.",
+            "Official resources index and focused Disney Lorcana/Ravensburger-domain searches for Shift location FAQs; the official help center provided product support rather than card rulings."
+          ],
+          "conclusion": "Location remains unsupported by a defensible rule chain in the inspected primary material. The three complete cards remain excluded, despite tested unlocated merge machinery.",
+          "independent_rules_review": false
+        }
+      },
+      "implementation": {
+        "status": "complete_card_implemented",
+        "module": "shift_rules.py",
+        "other_module": "play_rules.py",
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "location_choices": "Each distinct original base position, independent of stack order. No move event or move cost.",
+        "origins": [
+          "hand",
+          "discard",
+          "deck",
+          "under"
+        ],
+        "payments": [
+          "paid",
+          "free",
+          "instructed"
+        ]
+      },
+      "official_outcomes": [
+        {
+          "base_locations": [
+            "L",
+            null
+          ],
+          "merged_location_choices": [
+            "L",
+            null
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "M"
+          ],
+          "merged_location_choices": [
+            "L",
+            "M"
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "L"
+          ],
+          "merged_location_choices": [
+            "L"
+          ]
+        },
+        {
+          "base_locations": [
+            null,
+            null
+          ],
+          "merged_location_choices": [
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card:3070",
+      "culture_invariant_id": 3070,
+      "name": "Mickey Mouse & Minnie Mouse - Adventuring Duo",
+      "status": "resolved_official_ruling",
+      "category": "dual_shift_location_merge",
+      "ability_text": "Duo Shift 0 ⬡ (You may pay 0 ⬡ to play this on\ntop of two of your characters, one named Mickey\nMouse and one named Minnie Mouse.)",
+      "question": "What location association follows a two-base Shift when the bases are at different locations, or exactly one base is at a location?",
+      "rule_anchors": [
+        {
+          "rule": "8.10.4.2",
+          "pdf_page": 42,
+          "text_line": 1705,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.5",
+          "pdf_page": 42,
+          "text_line": 1708,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.6",
+          "pdf_page": 42,
+          "text_line": 1712,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.8.3",
+          "pdf_page": 43,
+          "text_line": 1728,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "8.10.8.4",
+          "pdf_page": 43,
+          "text_line": 1731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "4.7.1",
+          "pdf_page": 18,
+          "text_line": 702,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=18"
+        },
+        {
+          "rule": "6.6.1.2",
+          "pdf_page": 34,
+          "text_line": 1353,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=34"
+        },
+        {
+          "rule": "8.1.2",
+          "pdf_page": 41,
+          "text_line": 1644,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=41"
+        },
+        {
+          "rule": "5.1.1",
+          "pdf_page": 19,
+          "text_line": 731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=19"
+        },
+        {
+          "rule": "5.1.3",
+          "pdf_page": 20,
+          "text_line": 778,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "5.6.6",
+          "pdf_page": 25,
+          "text_line": 937,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=3070",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:3070",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_set_notes",
+          "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-tcg-set-release-notes-attack-of-the-vine/",
+          "section": "Duo Shift / Combo Shift",
+          "inspection_result": "Explains distinct named bases, order, and dry/exerted combination; no different-location result specified."
+        },
+        {
+          "kind": "official_set_notes_pdf",
+          "url": "https://files.disneylorcana.com/Attack-of-the-Vine-Set-Release-Notes_EN.pdf",
+          "pinned_text_path": "references/attack-of-the-vine-set-notes.txt",
+          "pinned_text_sha256": "87015c5498f8d3a64ab80199dcec73cfb962ca0a84092402959119d8ae5136f8",
+          "provenance_path": "references/attack-of-the-vine-set-notes.provenance.json",
+          "pdf_pages": 30,
+          "text_sections": [
+            "Duo Shift: lines 141–187",
+            "Combo Shift: lines 190–234",
+            "Sulley & Boo FAQ: lines 657–672",
+            "Morph FAQ: lines 815–818",
+            "Mickey & Minnie FAQ: lines 1093–1107",
+            "Dash & Violet FAQ: lines 1356–1362"
+          ],
+          "inspection_result": "Full 30-page PDF text confirms distinct bases, order and mixed ready/dry states; no Shift location assignment or single-Shift location FAQ found."
+        },
+        {
+          "kind": "official_localized_rules",
+          "url": "https://files.disneylorcana.com/CRUpdate_FR_Oct-2026.pdf",
+          "sections": [
+            "4.7",
+            "5.1",
+            "5.6.6",
+            "8.10"
+          ],
+          "inspection_result": "French text agrees on explicit Shift state/effect inheritance and location departure; no two-base location rule found. English remains authoritative under 1.1.4."
+        },
+        {
+          "kind": "official_designer_article",
+          "url": "https://www.disneylorcana.com/en-GB/news/2026/07/an-ever-shifting-game",
+          "inspection_result": "Explains replacing two characters with one and Combo alternatives; no location relation or positional priority specified."
+        },
+        {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "section": "Sulley & Boo – Scare Buddies location Q&A",
+          "ruling_updated": "2026-09-02",
+          "local_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "evidence_kind": "explicit_official_card_faq"
+        }
+      ],
+      "distinguishing_scenario": {
+        "base_A_location": "L1",
+        "base_B_location": "L2",
+        "L1_differs_from_L2": true,
+        "two_named_bases_legal": true
+      },
+      "precise_ruling_needed": [],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "6. Duo/Combo Shift: official location ruling",
+      "catalog_admission": "implemented",
+      "known_inheritance": [
+        "Two distinct character bases are required, with one corresponding component name each; one dual-named card or Morph alone cannot count twice.",
+        "Either covered stack order is allowed under 8.10.8.3–8.10.8.4.",
+        "Drying if either base is drying; exerted if either base is exerted under 8.10.4.2.",
+        "Damage from both bases is retained under 8.10.6.",
+        "Applied effects on both bases are retained under 8.10.5; additive modifiers combine under 6.6.1.2 and keywords follow 8.1.2."
+      ],
+      "previous_ruling_questions": [
+        "Specify the resulting location association for bases at L1/L2 and at L1/no location, including when a prior location departure left one base unlocated.",
+        "State whether the result is at one location, multiple locations, or no location; identify any player choice or stack-order priority.",
+        "State whether combining the bases produces a moved event or merely changes the at-location relation."
+      ],
+      "resolution": {
+        "basis": "official_publisher_card_faq_with_general_keyword_applicability",
+        "outcome": "Choose one of the original bases' location positions, including no location if one base was unlocated. Different located bases allow either original location, not an arbitrary third location or no location. The Shift is not movement.",
+        "primary_source": {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "ruling_updated": "2026-09-02",
+          "evidence_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "evidence_sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "html_snapshot_path": "references/takara-tomy-shift-locations-2026-11-14.html.gz",
+          "html_uncompressed_sha256": "c4f27e52f07e5f261bd5c28d6f3c8c9eded64a5d8324a8a55622ecdb74649956",
+          "question_ja": "あるロケーションにいる《サリー》と、ロケーションにいない《ブー》の２体の上に《サリー＆ブー – 怖がらせコンビ》を変身させました。この場合、《サリー＆ブー》は必ずそのロケーションにいますか？",
+          "translation_note": "English translation in pinned evidence is an agent translation of the official Japanese, not an official English quotation."
+        },
+        "derivation": [
+          "The official Takara Tomy/Ravensburger card Q&A for Sulley & Boo, updated 2026-09-02, explicitly supplies both located/unlocated and distinct-location outcomes and states that this is not movement.",
+          "CR 8.10.8.4 defines Combo Shift as Shift and Duo Shift. Its two-base operation is the same Duo Shift operation defined in 8.10.8.3; the ruling therefore governs the two-base keyword operation on all three cards.",
+          "A single-base Shift retains its original position. For two bases with the same position the set of original positions has one outcome. With distinct positions the controller chooses explicitly, independently of covered-stack order.",
+          "Validate the chosen original position before any play payment or mutation, apply it before entry/played observers, and do not create moved events or spend move costs. Both bases' inherited effects, physical stacks and logical references are retained under the previously implemented general Shift rules."
+        ],
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "independent_rules_review": false
+      },
+      "previous_review": {
+        "superseded_by": "Official publisher Q&A, updated 2026-09-02",
+        "competing_outcomes": [
+          {
+            "interpretation": "choose_one_base_location",
+            "result": "L1 or L2; who chooses and whether stack order matters requires ruling."
+          },
+          {
+            "interpretation": "no_retained_location",
+            "result": "Neither L1 nor L2."
+          },
+          {
+            "interpretation": "retain_both_base_locations",
+            "result": "Both L1 and L2; no explicit prohibition located in pinned rules."
+          },
+          {
+            "interpretation": "stack_order_priority",
+            "result": "Location of the closest underlying base."
+          }
+        ],
+        "implementation": {
+          "status": "entailed_unlocated_merge_tested_whole_card_excluded",
+          "module": "shift_rules.py",
+          "tests": "test_shift_rules.TwoBaseShiftConformanceChecks",
+          "test_count": 15,
+          "supported_machinery": [
+            "Two distinct named physical bases, either stack order, Combo single-base alternative, Morph/Shift aliases without using one base twice.",
+            "Both original stacks and every physical card preserved in order, including faceup and facedown under-cards.",
+            "Damage summed; drying or exertion inherited from either base; additive modifiers, granted keywords, classifications and applied ability instances retained.",
+            "Both bases retain fixed and floating references through logical UID aliases; historical event-time physical identities and classifications remain immutable.",
+            "Independent granted ability limits preserved through merges; native ability limits distinguish physical cards; later replay receives a fresh logical identity.",
+            "All source/LKI snapshots taken before source-bound durations expire; both covered physical sources stop giving source-bound effects.",
+            "Paid/free hand, discard, deck and under-card origins use the exact announced physical copy; payment modifiers consumed once and both base discounts applied."
+          ],
+          "guard": "Any located two-base merge is rejected before payment or physical mutation. This conservative implementation guard is not a game rule; no compiler emits Duo/Combo modes and the complete cards remain excluded.",
+          "remaining_semantic_gap": "Location association and its event consequences; no arbitrary first-base anchor or default-unlocated rule is assumed."
+        },
+        "derivation_review": {
+          "basis": "official_rules_and_card_text_reassessed_without_requiring_card_specific_FAQ",
+          "not_a_model_limitation": "A set-valued location representation, a chosen single location, and an unlocated result are all implementable. Choosing among them needs a rule premise not present in the inspected material.",
+          "inference_checks": [
+            "8.10.5 retains applied effects, while 5.1.1 does not list at-location as an inherited state; neither statement defines how two different at-location relations combine.",
+            "8.10.8.3–8.10.8.4 permit ordering the covered cards. They do not associate either physical stack order with a preferred location. A UID anchor is an implementation representation, not such a rule.",
+            "4.7 specifies choosing one character and one location for a move. Duo/Combo Shift contains no corresponding destination choice, so it cannot silently authorize choosing either base location.",
+            "No inspected rule says covering two bases removes their location associations, so defaulting to no location is not established merely by omission.",
+            "No inspected rule explicitly prohibits a character having multiple location associations or directs their union. Absence of a prohibition does not select that outcome.",
+            "5.6.6 removes the relation when a location leaves; it establishes the one-located/one-unlocated setup, not the merged result while the remaining location stays in play."
+          ],
+          "search_scope": [
+            "Pinned authoritative English CR v2.3.0 and official French October CR, sections 4.7/5.1/5.6/8.10.",
+            "Complete official 30-page English Attack of the Vine release-note PDF, its official web article, and the official lead-designer Shift article.",
+            "Pinned official gallery text and empty additional_info on all three cards.",
+            "Official resources index and focused Disney Lorcana/Ravensburger-domain searches for Shift location FAQs; the official help center provided product support rather than card rulings."
+          ],
+          "conclusion": "Location remains unsupported by a defensible rule chain in the inspected primary material. The three complete cards remain excluded, despite tested unlocated merge machinery.",
+          "independent_rules_review": false
+        }
+      },
+      "implementation": {
+        "status": "complete_card_implemented",
+        "module": "shift_rules.py",
+        "other_module": "play_rules.py",
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "location_choices": "Each distinct original base position, independent of stack order. No move event or move cost.",
+        "origins": [
+          "hand",
+          "discard",
+          "deck",
+          "under"
+        ],
+        "payments": [
+          "paid",
+          "free",
+          "instructed"
+        ]
+      },
+      "official_outcomes": [
+        {
+          "base_locations": [
+            "L",
+            null
+          ],
+          "merged_location_choices": [
+            "L",
+            null
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "M"
+          ],
+          "merged_location_choices": [
+            "L",
+            "M"
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "L"
+          ],
+          "merged_location_choices": [
+            "L"
+          ]
+        },
+        {
+          "base_locations": [
+            null,
+            null
+          ],
+          "merged_location_choices": [
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card:3104",
+      "culture_invariant_id": 3104,
+      "name": "Dash Parr & Violet Parr - Super Siblings",
+      "status": "resolved_official_ruling",
+      "category": "dual_shift_location_merge",
+      "ability_text": "Combo Shift 6 ⬡ (You may pay 6 ⬡ to play this on\ntop of one of your characters named Dash Parr, one\nnamed Violet Parr, or one of each.)",
+      "question": "What location association follows a two-base Shift when the bases are at different locations, or exactly one base is at a location?",
+      "rule_anchors": [
+        {
+          "rule": "8.10.4.2",
+          "pdf_page": 42,
+          "text_line": 1705,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.5",
+          "pdf_page": 42,
+          "text_line": 1708,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.6",
+          "pdf_page": 42,
+          "text_line": 1712,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=42"
+        },
+        {
+          "rule": "8.10.8.3",
+          "pdf_page": 43,
+          "text_line": 1728,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "8.10.8.4",
+          "pdf_page": 43,
+          "text_line": 1731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=43"
+        },
+        {
+          "rule": "4.7.1",
+          "pdf_page": 18,
+          "text_line": 702,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=18"
+        },
+        {
+          "rule": "6.6.1.2",
+          "pdf_page": 34,
+          "text_line": 1353,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=34"
+        },
+        {
+          "rule": "8.1.2",
+          "pdf_page": 41,
+          "text_line": 1644,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=41"
+        },
+        {
+          "rule": "5.1.1",
+          "pdf_page": 19,
+          "text_line": 731,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=19"
+        },
+        {
+          "rule": "5.1.3",
+          "pdf_page": 20,
+          "text_line": 778,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=20"
+        },
+        {
+          "rule": "5.6.6",
+          "pdf_page": 25,
+          "text_line": 937,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=3104",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:3104",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_set_notes",
+          "url": "https://disneylorcana.com/en/news/2026/07/disney-lorcana-tcg-set-release-notes-attack-of-the-vine/",
+          "section": "Duo Shift / Combo Shift",
+          "inspection_result": "Explains distinct named bases, order, and dry/exerted combination; no different-location result specified."
+        },
+        {
+          "kind": "official_set_notes_pdf",
+          "url": "https://files.disneylorcana.com/Attack-of-the-Vine-Set-Release-Notes_EN.pdf",
+          "pinned_text_path": "references/attack-of-the-vine-set-notes.txt",
+          "pinned_text_sha256": "87015c5498f8d3a64ab80199dcec73cfb962ca0a84092402959119d8ae5136f8",
+          "provenance_path": "references/attack-of-the-vine-set-notes.provenance.json",
+          "pdf_pages": 30,
+          "text_sections": [
+            "Duo Shift: lines 141–187",
+            "Combo Shift: lines 190–234",
+            "Sulley & Boo FAQ: lines 657–672",
+            "Morph FAQ: lines 815–818",
+            "Mickey & Minnie FAQ: lines 1093–1107",
+            "Dash & Violet FAQ: lines 1356–1362"
+          ],
+          "inspection_result": "Full 30-page PDF text confirms distinct bases, order and mixed ready/dry states; no Shift location assignment or single-Shift location FAQ found."
+        },
+        {
+          "kind": "official_localized_rules",
+          "url": "https://files.disneylorcana.com/CRUpdate_FR_Oct-2026.pdf",
+          "sections": [
+            "4.7",
+            "5.1",
+            "5.6.6",
+            "8.10"
+          ],
+          "inspection_result": "French text agrees on explicit Shift state/effect inheritance and location departure; no two-base location rule found. English remains authoritative under 1.1.4."
+        },
+        {
+          "kind": "official_designer_article",
+          "url": "https://www.disneylorcana.com/en-GB/news/2026/07/an-ever-shifting-game",
+          "inspection_result": "Explains replacing two characters with one and Combo alternatives; no location relation or positional priority specified."
+        },
+        {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "section": "Sulley & Boo – Scare Buddies location Q&A",
+          "ruling_updated": "2026-09-02",
+          "local_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "evidence_kind": "explicit_official_card_faq"
+        }
+      ],
+      "distinguishing_scenario": {
+        "base_A_location": "L1",
+        "base_B_location": "L2",
+        "L1_differs_from_L2": true,
+        "two_named_bases_legal": true
+      },
+      "precise_ruling_needed": [],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "6. Duo/Combo Shift: official location ruling",
+      "catalog_admission": "implemented",
+      "known_inheritance": [
+        "Two distinct character bases are required, with one corresponding component name each; one dual-named card or Morph alone cannot count twice.",
+        "Either covered stack order is allowed under 8.10.8.3–8.10.8.4.",
+        "Drying if either base is drying; exerted if either base is exerted under 8.10.4.2.",
+        "Damage from both bases is retained under 8.10.6.",
+        "Applied effects on both bases are retained under 8.10.5; additive modifiers combine under 6.6.1.2 and keywords follow 8.1.2."
+      ],
+      "previous_ruling_questions": [
+        "Specify the resulting location association for bases at L1/L2 and at L1/no location, including when a prior location departure left one base unlocated.",
+        "State whether the result is at one location, multiple locations, or no location; identify any player choice or stack-order priority.",
+        "State whether combining the bases produces a moved event or merely changes the at-location relation."
+      ],
+      "resolution": {
+        "basis": "official_publisher_card_faq_with_general_keyword_applicability",
+        "outcome": "Choose one of the original bases' location positions, including no location if one base was unlocated. Different located bases allow either original location, not an arbitrary third location or no location. The Shift is not movement.",
+        "primary_source": {
+          "url": "https://www.takaratomy.co.jp/products/disneylorcana/rule-faq/qa/?anchor=true&search_sort=card_number&word=",
+          "publisher": "Takara Tomy — official Japanese Disney Lorcana website",
+          "ruling_updated": "2026-09-02",
+          "evidence_path": "references/takara-tomy-shift-locations-2026-11-14.json",
+          "evidence_sha256": "124f02a8194b3ef9a68320ef53a59f1933078e20a77720f537f824c4f5ef9aac",
+          "html_snapshot_path": "references/takara-tomy-shift-locations-2026-11-14.html.gz",
+          "html_uncompressed_sha256": "c4f27e52f07e5f261bd5c28d6f3c8c9eded64a5d8324a8a55622ecdb74649956",
+          "question_ja": "あるロケーションにいる《サリー》と、ロケーションにいない《ブー》の２体の上に《サリー＆ブー – 怖がらせコンビ》を変身させました。この場合、《サリー＆ブー》は必ずそのロケーションにいますか？",
+          "translation_note": "English translation in pinned evidence is an agent translation of the official Japanese, not an official English quotation."
+        },
+        "derivation": [
+          "The official Takara Tomy/Ravensburger card Q&A for Sulley & Boo, updated 2026-09-02, explicitly supplies both located/unlocated and distinct-location outcomes and states that this is not movement.",
+          "CR 8.10.8.4 defines Combo Shift as Shift and Duo Shift. Its two-base operation is the same Duo Shift operation defined in 8.10.8.3; the ruling therefore governs the two-base keyword operation on all three cards.",
+          "A single-base Shift retains its original position. For two bases with the same position the set of original positions has one outcome. With distinct positions the controller chooses explicitly, independently of covered-stack order.",
+          "Validate the chosen original position before any play payment or mutation, apply it before entry/played observers, and do not create moved events or spend move costs. Both bases' inherited effects, physical stacks and logical references are retained under the previously implemented general Shift rules."
+        ],
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "independent_rules_review": false
+      },
+      "previous_review": {
+        "superseded_by": "Official publisher Q&A, updated 2026-09-02",
+        "competing_outcomes": [
+          {
+            "interpretation": "choose_one_base_location",
+            "result": "L1 or L2; who chooses and whether stack order matters requires ruling."
+          },
+          {
+            "interpretation": "no_retained_location",
+            "result": "Neither L1 nor L2."
+          },
+          {
+            "interpretation": "retain_both_base_locations",
+            "result": "Both L1 and L2; no explicit prohibition located in pinned rules."
+          },
+          {
+            "interpretation": "stack_order_priority",
+            "result": "Location of the closest underlying base."
+          }
+        ],
+        "implementation": {
+          "status": "entailed_unlocated_merge_tested_whole_card_excluded",
+          "module": "shift_rules.py",
+          "tests": "test_shift_rules.TwoBaseShiftConformanceChecks",
+          "test_count": 15,
+          "supported_machinery": [
+            "Two distinct named physical bases, either stack order, Combo single-base alternative, Morph/Shift aliases without using one base twice.",
+            "Both original stacks and every physical card preserved in order, including faceup and facedown under-cards.",
+            "Damage summed; drying or exertion inherited from either base; additive modifiers, granted keywords, classifications and applied ability instances retained.",
+            "Both bases retain fixed and floating references through logical UID aliases; historical event-time physical identities and classifications remain immutable.",
+            "Independent granted ability limits preserved through merges; native ability limits distinguish physical cards; later replay receives a fresh logical identity.",
+            "All source/LKI snapshots taken before source-bound durations expire; both covered physical sources stop giving source-bound effects.",
+            "Paid/free hand, discard, deck and under-card origins use the exact announced physical copy; payment modifiers consumed once and both base discounts applied."
+          ],
+          "guard": "Any located two-base merge is rejected before payment or physical mutation. This conservative implementation guard is not a game rule; no compiler emits Duo/Combo modes and the complete cards remain excluded.",
+          "remaining_semantic_gap": "Location association and its event consequences; no arbitrary first-base anchor or default-unlocated rule is assumed."
+        },
+        "derivation_review": {
+          "basis": "official_rules_and_card_text_reassessed_without_requiring_card_specific_FAQ",
+          "not_a_model_limitation": "A set-valued location representation, a chosen single location, and an unlocated result are all implementable. Choosing among them needs a rule premise not present in the inspected material.",
+          "inference_checks": [
+            "8.10.5 retains applied effects, while 5.1.1 does not list at-location as an inherited state; neither statement defines how two different at-location relations combine.",
+            "8.10.8.3–8.10.8.4 permit ordering the covered cards. They do not associate either physical stack order with a preferred location. A UID anchor is an implementation representation, not such a rule.",
+            "4.7 specifies choosing one character and one location for a move. Duo/Combo Shift contains no corresponding destination choice, so it cannot silently authorize choosing either base location.",
+            "No inspected rule says covering two bases removes their location associations, so defaulting to no location is not established merely by omission.",
+            "No inspected rule explicitly prohibits a character having multiple location associations or directs their union. Absence of a prohibition does not select that outcome.",
+            "5.6.6 removes the relation when a location leaves; it establishes the one-located/one-unlocated setup, not the merged result while the remaining location stays in play."
+          ],
+          "search_scope": [
+            "Pinned authoritative English CR v2.3.0 and official French October CR, sections 4.7/5.1/5.6/8.10.",
+            "Complete official 30-page English Attack of the Vine release-note PDF, its official web article, and the official lead-designer Shift article.",
+            "Pinned official gallery text and empty additional_info on all three cards.",
+            "Official resources index and focused Disney Lorcana/Ravensburger-domain searches for Shift location FAQs; the official help center provided product support rather than card rulings."
+          ],
+          "conclusion": "Location remains unsupported by a defensible rule chain in the inspected primary material. The three complete cards remain excluded, despite tested unlocated merge machinery.",
+          "independent_rules_review": false
+        }
+      },
+      "implementation": {
+        "status": "complete_card_implemented",
+        "module": "shift_rules.py",
+        "other_module": "play_rules.py",
+        "tests": [
+          "test_shift_locations.py",
+          "test_shift_rules.TwoBaseShiftConformanceChecks"
+        ],
+        "location_choices": "Each distinct original base position, independent of stack order. No move event or move cost.",
+        "origins": [
+          "hand",
+          "discard",
+          "deck",
+          "under"
+        ],
+        "payments": [
+          "paid",
+          "free",
+          "instructed"
+        ]
+      },
+      "official_outcomes": [
+        {
+          "base_locations": [
+            "L",
+            null
+          ],
+          "merged_location_choices": [
+            "L",
+            null
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "M"
+          ],
+          "merged_location_choices": [
+            "L",
+            "M"
+          ]
+        },
+        {
+          "base_locations": [
+            "L",
+            "L"
+          ],
+          "merged_location_choices": [
+            "L"
+          ]
+        },
+        {
+          "base_locations": [
+            null,
+            null
+          ],
+          "merged_location_choices": [
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card:3390",
+      "culture_invariant_id": 3390,
+      "name": "Wasabi - Called into Battle",
+      "status": "resolved_from_rules",
+      "category": "other_referent",
+      "ability_text": "During your turn, whenever this character deals damage to another character in a challenge, deal damage equal to this character's ¤ to another chosen character.",
+      "question": "May Twin Blades choose the same surviving character D that Wasabi damaged in the challenge?",
+      "rule_anchors": [
+        {
+          "rule": "6.1.6",
+          "pdf_page": 27,
+          "text_line": 1014,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=27"
+        },
+        {
+          "rule": "6.7.2.2",
+          "pdf_page": 36,
+          "text_line": 1419,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        },
+        {
+          "rule": "6.7.7",
+          "pdf_page": 37,
+          "text_line": 1475,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=37"
+        },
+        {
+          "rule": "1.9.5",
+          "pdf_page": 8,
+          "text_line": 316,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=8"
+        },
+        {
+          "rule": "6.1.2",
+          "pdf_page": 25,
+          "text_line": 951,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=25"
+        },
+        {
+          "rule": "6.2.2",
+          "pdf_page": 30,
+          "text_line": 1169,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=30"
+        },
+        {
+          "rule": "6.7.2.3",
+          "pdf_page": 36,
+          "text_line": 1422,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=3390",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:3390",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/fr-FR/?cardId=3390",
+          "observed_date": "2026-11-14",
+          "role": "Localized sentence context; no explicit target-exclusion FAQ"
+        }
+      ],
+      "distinguishing_scenario": {
+        "source": "Wasabi",
+        "initial_damaged_character": "D",
+        "D_survives": true,
+        "additional_character": "E"
+      },
+      "competing_outcomes": [
+        {
+          "interpretation": "source_and_explicit_ability_selections",
+          "D_is_extra_target_eligible": true,
+          "Wasabi_is_eligible": false,
+          "selected": false
+        },
+        {
+          "interpretation": "trigger_damaged_character_is_also_referent",
+          "D_is_extra_target_eligible": false,
+          "Wasabi_is_eligible": false,
+          "selected": true
+        }
+      ],
+      "precise_ruling_needed": [
+        "State whether Twin Blades can choose D again.",
+        "Define whether its trigger reference counts as a previous selection by the ability."
+      ],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "2. Wasabi — Called into Battle: same referent question",
+      "catalog_admission": "implemented",
+      "question_status": "Resolved by contextual rules derivation; no explicit card-specific FAQ is claimed.",
+      "resolution": {
+        "basis": "rules_derived_interpretation_not_explicit_card_faq",
+        "outcome": "Twin Blades excludes Wasabi and the original damaged challenge character. It must choose one remaining eligible character if able, using Wasabi current Strength, or the original source last-known Strength if absent.",
+        "selected_competing_interpretation": "trigger_damaged_character_is_also_referent",
+        "derivation": [
+          "CR 6.1.2 requires considering the entire context and structure of the ability, rather than treating only its post-comma effect as the context of another/other.",
+          "The trigger first distinguishes its source from another character damaged in the challenge. The subsequent other/another chosen recipient contrasts with those established challenge participants (CR 6.1.6). This is a contextual inference from the official text, not a specific FAQ.",
+          "CR 6.1.3 and 6.7.3 determine when choices occur and their legal requirements; they do not erase the earlier referent from the complete ability. Therefore the original challenge victim cannot be selected again, and the source is also excluded.",
+          "Another chosen character is mandatory when an eligible recipient exists. CR 6.7.2.2 computes damage as the effect resolves, using current source Strength; CR 6.7.7 supplies the original source last-known Strength if it is no longer in play.",
+          "Only this exact contextual damage grammar binds the original event character as an excluded recipient. Other triggered abilities do not automatically inherit their event subject as a previous selection."
+        ],
+        "tests": [
+          "test_other_referents.py",
+          "test_damage_groups.py"
+        ],
+        "independent_rules_review": false
+      }
+    },
+    {
+      "id": "card:3423",
+      "culture_invariant_id": 3423,
+      "name": "Baymax - Amped Up",
+      "status": "resolved_from_rules",
+      "category": "ink_drop_replacement_scope",
+      "ability_text": "If you would get an ink drop, you may put the top card of your deck into your inkwell facedown and exerted instead.",
+      "question": "What exactly does one accepted Supercharge replace inside Get3 ink drops?",
+      "rule_anchors": [
+        {
+          "rule": "1.13.1.2",
+          "pdf_page": 9,
+          "text_line": 373,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=9"
+        },
+        {
+          "rule": "6.5.2",
+          "pdf_page": 33,
+          "text_line": 1288,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=33"
+        },
+        {
+          "rule": "6.5.3",
+          "pdf_page": 33,
+          "text_line": 1293,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=33"
+        },
+        {
+          "rule": "6.5.4",
+          "pdf_page": 33,
+          "text_line": 1300,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=33"
+        },
+        {
+          "rule": "6.5.5",
+          "pdf_page": 33,
+          "text_line": 1302,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=33"
+        },
+        {
+          "rule": "6.5.8",
+          "pdf_page": 34,
+          "text_line": 1334,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=34"
+        },
+        {
+          "rule": "1.12.2",
+          "pdf_page": 9,
+          "text_line": 364,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=9"
+        },
+        {
+          "rule": "7.5.2",
+          "pdf_page": 39,
+          "text_line": 1571,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=39"
+        },
+        {
+          "rule": "6.5.1",
+          "pdf_page": 33,
+          "text_line": 1283,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=33"
+        },
+        {
+          "rule": "6.1.4",
+          "pdf_page": 26,
+          "text_line": 979,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=26"
+        },
+        {
+          "rule": "6.7.2.3",
+          "pdf_page": 36,
+          "text_line": 1422,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=36"
+        },
+        {
+          "rule": "7.5.6",
+          "pdf_page": 40,
+          "text_line": 1587,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=40"
+        },
+        {
+          "rule": "6.1.5.1",
+          "pdf_page": 26,
+          "text_line": 991,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=26"
+        },
+        {
+          "rule": "6.7.6",
+          "pdf_page": 37,
+          "text_line": 1457,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=37"
+        },
+        {
+          "rule": "6.7.6.1",
+          "pdf_page": 37,
+          "text_line": 1464,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=37"
+        },
+        {
+          "rule": "7.1.6",
+          "pdf_page": 38,
+          "text_line": 1521,
+          "local_path": "references/rules-2026-10.txt",
+          "official_url": "https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=38"
+        }
+      ],
+      "official_sources": [
+        {
+          "kind": "official_gallery",
+          "url": "https://cards.disneylorcana.com/en-US/?cardId=3423",
+          "pinned_path": "references/official-gallery-2026-11-14.html.gz",
+          "anchor": "culture_invariant_id:3423",
+          "additional_info_empty": true
+        },
+        {
+          "kind": "official_set_notes",
+          "url": "https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-set-release-notes-hyperia-city/",
+          "section": "Baymax – Amped Up",
+          "inspection_result": "FAQ explains Shift drop removal is not paying ink; it does not address Supercharge replacement scope."
+        }
+      ],
+      "distinguishing_scenario": {
+        "Baymax_copies": 1,
+        "effect": "Get3 ink drops",
+        "deck_nonempty": true,
+        "Supercharge_accepted": true
+      },
+      "competing_outcomes": [
+        {
+          "interpretation": "replace_one_counter_in_batch",
+          "new_ink_drops": 2,
+          "inkwell_cards_added_exerted": 1
+        },
+        {
+          "interpretation": "replace_whole_gain_instruction",
+          "new_ink_drops": 0,
+          "inkwell_cards_added_exerted": 1
+        },
+        {
+          "interpretation": "per_counter_events",
+          "new_ink_drops": 0,
+          "inkwell_cards_added_exerted": 3,
+          "support": "No explicit per-counter replacement-event rule located."
+        }
+      ],
+      "precise_ruling_needed": [
+        "Give exact counts for one Baymax and Get3.",
+        "Give exact counts for two Baymax copies and Get3.",
+        "Define reuse across two gain instructions in one resolving event.",
+        "State whether declining one offer exhausts the replacement chance for that event."
+      ],
+      "review_document": "references/RULES_OPEN_QUESTIONS.md",
+      "review_section": "4. Baymax — Amped Up: replacing a multi-drop effect",
+      "catalog_admission": "implemented",
+      "other_inspected_printings": [
+        3502
+      ],
+      "resolution": {
+        "basis": "rules_derived_interpretation_not_explicit_card_faq",
+        "outcome": "Supercharge replaces one ink-drop counter with one facedown exerted top-deck card. Get 3 yields two counters and one card when accepted. Multiple copies do not increase that replacement.",
+        "derivation": [
+          "The singular phrase an ink drop identifies one counter. CR 6.5.1 permits replacing only part of a resolving event; replacing all counters would expand the singular condition without card text.",
+          "CR 6.5.2 groups the whole resolving ability into one event. Under 6.5.5 each particular replacement instance gets one chance across all gain instructions, including a declined offer. A later entering copy (new UID and physical-source identity) gets its own chance if no identical replacement has applied; a cover/restore of the same logical source does not refresh its chance.",
+          "CR 6.5.8 prevents duplicate applicable instances from applying to the same event. The affected player chooses the source copy; controller-relative replacements for different players affect their respective gains.",
+          "The replacement does not have a cost or an if-you-do condition. With an empty deck an accepted replacement does as much as possible: no card enters and the replaced counter is not gained (6.1.4,6.7.2.3).",
+          "CR 6.5.4 suppresses gain notifications for the replaced counter; 7.5.6 keeps the added card private.",
+          "CR 6.7.6 orders multi-player gains active player first, regardless of controller; 6.7.6.1 performs the gain for all players before a separate lore effect.",
+          "CR 6.5.4 says a replaced gain never happens, and 6.1.5.1 requires the requested A to complete before an If-you-do B. Replacing any requested drop makes that gain incomplete; fresh gain instructions reset success rather than inheriting an unrelated failure. Full Core Blinding Chem Ball and Prototype Chem Ball are tested with accepted and declined Supercharge."
+        ],
+        "tests": [
+          "test_ink_replacements.py"
+        ],
+        "independent_rules_review": false
+      }
+    }
+  ],
+  "resolved_card_count": 8,
+  "unresolved_card_count": 0
+}

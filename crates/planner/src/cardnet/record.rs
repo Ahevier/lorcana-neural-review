@@ -33,6 +33,10 @@ use crate::az::f16_bits;
 use crate::pycompat::f16_to_f32;
 
 pub const FORMAT: &str = "lorcana-cardnet-records/5";
+/// V6 uses this unchanged sparse wire format with an explicit exact move width.
+/// Tail participant masks are integral <=255 and survive f16 exactly. Model/run
+/// metadata stamps `cardnet::MOVE_CONTRACT_V6`; old-width records cannot train V6.
+pub const MOVE_CONTRACT_V6: &str = super::MOVE_CONTRACT_V6;
 
 /// Where a record came from (format 5's origin byte; format 4's `assisted` byte gives 0 or 1).
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Hash, PartialOrd, Ord)]

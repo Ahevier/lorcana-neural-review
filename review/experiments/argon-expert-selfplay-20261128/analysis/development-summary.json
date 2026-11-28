@@ -1,0 +1,72 @@
+{
+  "format": "lorcana-expert-development-curve/1",
+  "models": [
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4668267341330272,
+      "model_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+      "passes": null,
+      "score": 0.5052083333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-parent-retry-001/result.json",
+        "sha256": "a48e617d7fcac0bcb2a4a5d370ff10fb0f5b37205d021c58fde60c58d5a0540d"
+      },
+      "step": null,
+      "tag": "parent",
+      "upper95": 0.5435899325336395,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.3994875748915029,
+      "model_sha256": "192c419bb208d2d1009831acab62133548e490b47ea3557dd46d7d737d92d1d9",
+      "passes": 1,
+      "score": 0.4427083333333333,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-pass01/result.json",
+        "sha256": "5da42cf28db408bcddec9158e2009c211f584b5e36e8e58cb04b833509da4305"
+      },
+      "step": 1,
+      "tag": "pass01",
+      "upper95": 0.48592909177516375,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.37583408365541554,
+      "model_sha256": "6a94959e2edaee277ff69815d2331dccb3b65268786b230f9013385a6e2c7501",
+      "passes": 4,
+      "score": 0.4166666666666667,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-pass04/result.json",
+        "sha256": "9fcec2d4bf8933be8b8a2ac0fd8f97e0ae358357b24b8158b3042ab8f82d842d"
+      },
+      "step": 4,
+      "tag": "pass04",
+      "upper95": 0.45749924967791783,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.34336767970696913,
+      "model_sha256": "8258ff30969b5377a7dadd3da50107f8cd03cda719f3c69837a41023f7a2c652",
+      "passes": 12,
+      "score": 0.3880208333333333,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/development-pass12/result.json",
+        "sha256": "7b17fc5e71d2731d0b2c642a26c53cf84737f71850ee392bfce7af953b8b4870"
+      },
+      "step": 12,
+      "tag": "pass12",
+      "upper95": 0.4326739869596975,
+      "valid": true
+    }
+  ],
+  "reporting_only": true,
+  "selection_truth": false,
+  "strength_claim": false
+}

@@ -1,0 +1,181 @@
+{
+  "bound_metadata": {
+    "candidate_cases": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/proof-pass12/cases.jsonl",
+      "sha256": "5e22d8947927be6e53cc4ed7c154b1e0ac530a851ef389c18c2271ef74e7c0ed"
+    },
+    "candidate_run": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/proof-pass12/run.json",
+      "sha256": "f2d8e72322114b53864c9e4414770a034c0300963ddc59d4cbb6f1ecd127808a"
+    },
+    "fixed_cases": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl",
+      "sha256": "881166ae341f2eafc315bc50c9bb1944fcc782f1e86460e9df8ad54679d36e6c"
+    },
+    "fixed_manifest": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/inputs/development-cases.jsonl.manifest.json",
+      "sha256": "c220fe3e009644f753deb12508ff526ec7f3a292aacfbe30b62609401ce68f1e"
+    },
+    "g8_cases": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/proof-g8/cases.jsonl",
+      "sha256": "33aad71baad25991fe16218e45526354c9a746d0abf724ab3643b4b0e6794167"
+    },
+    "g8_run": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/proof-g8/run.json",
+      "sha256": "8527f512fd9634a7ff8ead0f4e9c2084f2ab7cf90995fb4d38af4f1fea751afb"
+    },
+    "selection": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/analysis/selected-candidate.json",
+      "sha256": "bc323a80224c76cf6498eee8b75b1d3b89677eab3553afd7a316bcd8e820f417"
+    }
+  },
+  "case_id": "arp28-193280000060-126",
+  "case_seed": 7178746355258039069,
+  "format": "lorcana-frozen-critic-proof-case-evidence/1",
+  "game": 193280000060,
+  "gameplay_strength_claim": false,
+  "ink_pair": "Ruby/Sapphire",
+  "learned_combo_claim": false,
+  "legal_actions": 11,
+  "limitations": [
+    "Fixed development diagnostic used in checkpoint selection; not an independent strength test.",
+    "Stored comparison is unguarded 64-simulation search with identical original G8 critic/openers, not a raw-network-only comparison.",
+    "Both guarded players already select the same certified finishing quest; this example establishes no additional deployed win.",
+    "The known certified set is sufficient, not an exhaustive set of every possible winning root.",
+    "Any rendered continuation must be the unchanged original source game, never an invented candidate continuation.",
+    "No learned-combo or general gameplay-strength claim follows from this one position.",
+    "Card name, board and final quest outcome remain unrendered until the unchanged model-free helper is approved and legally replays the source on Air."
+  ],
+  "live_publication": false,
+  "mover": 0,
+  "original_source": {
+    "actual_played_legal_index": 7,
+    "game_file": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-01.jsonl",
+      "sha256": "1e04a9252fce8a0f82c78740ba40eebe67d4fcf7ebae255a23851aca61608f10"
+    },
+    "source_line": 17,
+    "tasks": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/tasks.jsonl",
+      "sha256": "646854ab8516c6385bbb1476b8c171019c09a7ddcb8d68b4fe130332baa9e7b6"
+    },
+    "trajectory_actor": "original G8 source game, not an R6 candidate match"
+  },
+  "ply": 126,
+  "raw_network_improvement_claim": false,
+  "record_payload_sha256": "70e7eaa465a43f6dba6a60c08cba525c9b196beaf4a2d8c5ad39e0885f64e3b7",
+  "recorded_probe_comparison": {
+    "candidate_pass12_with_original_g8_critic": {
+      "guard": {
+        "original_pick": 7,
+        "original_pick_visits": 51,
+        "policy_target": "one_hot_certified_finishing_quest_v1",
+        "proof_kind": "finishing_quest",
+        "proof_nodes": 0,
+        "search_winning_visits": 51,
+        "selected_pick": 7,
+        "sequence": [],
+        "winning_indices": [
+          7
+        ]
+      },
+      "guarded_search": {
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      },
+      "unguarded_search": {
+        "chosen_root_visits": 51,
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      }
+    },
+    "certificate_kind": "finishing_quest",
+    "certificate_status": "deterministically_recertified_win_set",
+    "g8": {
+      "guard": {
+        "original_pick": 10,
+        "original_pick_visits": 6,
+        "policy_target": "one_hot_certified_finishing_quest_v1",
+        "proof_kind": "finishing_quest",
+        "proof_nodes": 0,
+        "search_winning_visits": 6,
+        "selected_pick": 7,
+        "sequence": [],
+        "winning_indices": [
+          7
+        ]
+      },
+      "guarded_search": {
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      },
+      "unguarded_search": {
+        "chosen_root_visits": 6,
+        "in_known_certified_set": false,
+        "legal_index": 10,
+        "move": "EndTurn"
+      }
+    },
+    "guarded_both_choose_the_same_certified_finish": true,
+    "known_certified_root_indices": [
+      7
+    ]
+  },
+  "run": "argon-frozen-critic-20261128",
+  "runtime_identity": {
+    "all_non_actor_identity_fields_identical": true,
+    "candidate_actor": {
+      "bin_sha256": "8258ff30969b5377a7dadd3da50107f8cd03cda719f3c69837a41023f7a2c652",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "855121320b6fa5edc5a42668937d4eac53eac5aab89cab18d47472f737408631",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/fit-pass12/net.json"
+    },
+    "critic": {
+      "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json"
+    },
+    "engine": {
+      "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "g8_actor": {
+      "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+      "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+      "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+      "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json"
+    }
+  },
+  "selector": {
+    "EndTurn_cases": 2,
+    "qualifying_cases_before_EndTurn_filter": 41,
+    "rule": "Filter shared proof cases where G8 unguarded root is outside the known certified set, candidate root is inside it, and both guarded choices are inside it; retain literal G8 EndTurn; take lexicographically first case_id.",
+    "selected_rank": 1
+  },
+  "settings": {
+    "cpuct": 0.75,
+    "critic": "originalG8",
+    "fpu": 0.20000000298023224,
+    "guard_depth": 32,
+    "guard_nodes": 1024,
+    "guard_version": "certified-winning-turn/2",
+    "known_worlds": 1,
+    "mulligan": "originalG8 value:4,4,32",
+    "noise": false,
+    "per_case_seed": 98080000000,
+    "sims": 64,
+    "temperature_moves": 0
+  },
+  "source_cnr_payload_sha256": "dfae848c006a5ec9e5ca1019e82d758f69f7f658579454728003f24e774d30ba",
+  "status": "source_prepared_only_no_frames_or_live_publication"
+}

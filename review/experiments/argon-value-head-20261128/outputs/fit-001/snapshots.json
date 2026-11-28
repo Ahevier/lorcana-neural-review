@@ -1,0 +1,782 @@
+[
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 32,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.11016154281765828,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.17936356715456686,
+        "value_mse": 0.07820338789311282,
+        "value_mse_gain_over_initial": 0.0029932600178543584,
+        "value_rmse": 0.27964868655710295
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.9517354147146212,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.04826458528537878,
+        "value_mse": 0.03833647098939252,
+        "value_mse_gain_over_initial": -0.0018154880622152688,
+        "value_rmse": 0.1957970147611871
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 4016,
+      "proof": 80
+    },
+    "training_draws_total": 4096,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.1129871955444339,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.1666535650156779,
+        "value_mse": 0.07181855025456738,
+        "value_mse_gain_over_initial": 0.002450582811949358,
+        "value_rmse": 0.267989832371617
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9314691568625734,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.06853084313742658,
+        "value_mse": 0.07275701702191072,
+        "value_mse_gain_over_initial": -0.0033467516307919376,
+        "value_rmse": 0.2697350867460715
+      }
+    },
+    "weights": {
+      "bin_sha256": "6c5de41f3ce09083f16e178f06dc77f4d542d76d050534686e0c87950bdf881c",
+      "header_sha256": "7109f02af61571e1be1b1933d4a67915100f7b8fa118b3d0a0c77f1e7c2dade0",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0032/net.json",
+      "step": 32
+    }
+  },
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 64,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.09910450051747878,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.17636682387962607,
+        "value_mse": 0.07594509803231113,
+        "value_mse_gain_over_initial": 0.005251549878656048,
+        "value_rmse": 0.2755813818680629
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.9504903898026452,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.04950961019735475,
+        "value_mse": 0.03981419363651078,
+        "value_mse_gain_over_initial": -0.0032932107093335346,
+        "value_rmse": 0.19953494339716735
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 8025,
+      "proof": 167
+    },
+    "training_draws_total": 8192,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.10292089372259786,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.16405421106164572,
+        "value_mse": 0.07000359836324876,
+        "value_mse_gain_over_initial": 0.004265534703267976,
+        "value_rmse": 0.2645819312864141
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9298599277827757,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.07014007221722433,
+        "value_mse": 0.07550427211655214,
+        "value_mse_gain_over_initial": -0.006094006725433361,
+        "value_rmse": 0.27478040708273244
+      }
+    },
+    "weights": {
+      "bin_sha256": "98c7e5c47408f6b20011258d84582566524dbdd2ea7cbb87427fd566723b3437",
+      "header_sha256": "972577d93c1d9097b9a95bbf9e5d848f44be312cf27c4cf533fea0d0858dd599",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+      "step": 64
+    }
+  },
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 128,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.08186519878371666,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.17181744360602577,
+        "value_mse": 0.07250118689702004,
+        "value_mse_gain_over_initial": 0.00869546101394715,
+        "value_rmse": 0.26926044436013996
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.9488121797007736,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.05118782029922643,
+        "value_mse": 0.0420592683741249,
+        "value_mse_gain_over_initial": -0.005538285446947658,
+        "value_rmse": 0.2050835643685883
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 16044,
+      "proof": 340
+    },
+    "training_draws_total": 16384,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.0873918752564708,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.1602914194514507,
+        "value_mse": 0.06738110476691926,
+        "value_mse_gain_over_initial": 0.006888028299597468,
+        "value_rmse": 0.25957870630488794
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9274389870623325,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.07256101293766752,
+        "value_mse": 0.0799301080723509,
+        "value_mse_gain_over_initial": -0.010519842681232128,
+        "value_rmse": 0.28271913283743444
+      }
+    },
+    "weights": {
+      "bin_sha256": "a897e7496581c1b687562502178e694448a95618f9021bc9121198c9a474821c",
+      "header_sha256": "ef7ca16ac280d8cfb66aec0549868550344c77bb2f7628a68fc75c13b023f00e",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0128/net.json",
+      "step": 128
+    }
+  },
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 256,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.06272609890553274,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.16659679445683015,
+        "value_mse": 0.06858551461223833,
+        "value_mse_gain_over_initial": 0.01261113329872886,
+        "value_rmse": 0.26188836288051887
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.9468614777062563,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.05313852229374367,
+        "value_mse": 0.04497847347139349,
+        "value_mse_gain_over_initial": -0.008457490544216247,
+        "value_rmse": 0.21208128977209068
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 32117,
+      "proof": 651
+    },
+    "training_draws_total": 32768,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.07039884625897148,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.15630817606429223,
+        "value_mse": 0.06468082170667663,
+        "value_mse_gain_over_initial": 0.009588311359840099,
+        "value_rmse": 0.25432424521990943
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9244180530415359,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.07558194695846408,
+        "value_mse": 0.0855326300419902,
+        "value_mse_gain_over_initial": -0.016122364650871423,
+        "value_rmse": 0.2924596212163146
+      }
+    },
+    "weights": {
+      "bin_sha256": "56239764195c72af4d5fe364117596c6fb843d60e6d140a9752840a2eac9ac40",
+      "header_sha256": "ab3d0adde6f9ef957813021bf838b8dc8fe492519a64ddde212b1c824adcacf7",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0256/net.json",
+      "step": 256
+    }
+  },
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 512,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.05664444223246898,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.1599106405603098,
+        "value_mse": 0.06405960630316751,
+        "value_mse_gain_over_initial": 0.017137041607799674,
+        "value_rmse": 0.2530999926968934
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.9479440530174531,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.05205594698254694,
+        "value_mse": 0.04535850328881975,
+        "value_mse_gain_over_initial": -0.008837520361642499,
+        "value_rmse": 0.21297535840753912
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 64226,
+      "proof": 1310
+    },
+    "training_draws_total": 65536,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.06574162298041107,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.15140004722658634,
+        "value_mse": 0.06181533176917447,
+        "value_mse_gain_over_initial": 0.012453801297342271,
+        "value_rmse": 0.24862689269098479
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9239835382459012,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.07601646175409885,
+        "value_mse": 0.08781862832997764,
+        "value_mse_gain_over_initial": -0.018408362938858856,
+        "value_rmse": 0.2963420799177492
+      }
+    },
+    "weights": {
+      "bin_sha256": "5dc6cad56182605babd1be5180ced67981ef7c8df9f0af89b0fac446ffdac5c7",
+      "header_sha256": "c7ecd91578d0f80e6011eecab5b90dcb6b1efd0c31d7d9f8fcc397bd6c09205b",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0512/net.json",
+      "step": 512
+    }
+  },
+  {
+    "admissible": true,
+    "nonvalue_arrays_bitwise_unchanged": true,
+    "parameter_freeze": {
+      "baseline_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "current_frozen_sha256": "9a8108ef9bcf647e9bfefc1f2f96d10a89532f82ccd9e6de165dec07cd1652e5",
+      "frozen_arrays": [
+        "eh",
+        "ea",
+        "wa",
+        "ba",
+        "wc",
+        "bc",
+        "we",
+        "be",
+        "wknown",
+        "bknown",
+        "wpend",
+        "bpend",
+        "wpick",
+        "bpick",
+        "w1",
+        "b1",
+        "w2",
+        "b2",
+        "um",
+        "uh",
+        "bp",
+        "wp",
+        "everb",
+        "equant",
+        "epos",
+        "ebranch",
+        "ws",
+        "bs",
+        "erole",
+        "eattr",
+        "evalue",
+        "wl",
+        "bl",
+        "efull"
+      ],
+      "frozen_parameters": 734768,
+      "hash_order": "ALL_ARRAYS excluding wv,bv; native array index order; each f32.to_bits().to_le_bytes(); empty arrays contribute zero bytes",
+      "matches_baseline": true,
+      "trainable_arrays": [
+        "wv",
+        "bv"
+      ],
+      "trainable_parameters": 129
+    },
+    "raw_metrics_are_not_gameplay_evidence": true,
+    "raw_policy_bitwise_unchanged": true,
+    "step": 1024,
+    "trainable_arrays": [
+      "wv",
+      "bv"
+    ],
+    "training": {
+      "full_teacher": {
+        "initial_value_mse": 0.08119664791096719,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2367533243254736,
+        "prediction_mean": 0.05412975532865947,
+        "raw_policy_mismatched_records": 0,
+        "records": 21997,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05207789537287093,
+        "value_mae": 0.1540439937523075,
+        "value_mse": 0.05987991201961507,
+        "value_mse_gain_over_initial": 0.02131673589135212,
+        "value_rmse": 0.24470372293779077
+      },
+      "proof": {
+        "initial_value_mse": 0.036520982927177245,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.2177214523408415,
+        "prediction_mean": 0.949561931142871,
+        "raw_policy_mismatched_records": 0,
+        "records": 447,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.05043806885712899,
+        "value_mse": 0.04524595797790312,
+        "value_mse_gain_over_initial": -0.008724975050725876,
+        "value_rmse": 0.2127109728667121
+      }
+    },
+    "training_draws_by_kind": {
+      "full_teacher": 128464,
+      "proof": 2608
+    },
+    "training_draws_total": 131072,
+    "validation": {
+      "full_teacher": {
+        "initial_value_mse": 0.07426913306651674,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.266142092861598,
+        "prediction_mean": 0.06433116679148519,
+        "raw_policy_mismatched_records": 0,
+        "records": 7808,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 0.05831040602760233,
+        "value_mae": 0.1474078138035297,
+        "value_mse": 0.05918683191821931,
+        "value_mse_gain_over_initial": 0.015082301148297428,
+        "value_rmse": 0.24328343946561448
+      },
+      "proof": {
+        "initial_value_mse": 0.06941026539111878,
+        "max_abs_logit_difference": 0.0,
+        "policy_reference_cross_entropy": 1.264454513615711,
+        "prediction_mean": 0.9238318502770883,
+        "raw_policy_mismatched_records": 0,
+        "records": 141,
+        "selection_role": "diagnostic only; value-target fit does not establish stronger gameplay",
+        "target_mean": 1.0,
+        "value_mae": 0.07616814972291179,
+        "value_mse": 0.0895150360619736,
+        "value_mse_gain_over_initial": -0.020104770670854817,
+        "value_rmse": 0.2991906349837401
+      }
+    },
+    "weights": {
+      "bin_sha256": "8bfa0a3b6571191273cbe8f37c17672bb5e642b4591a49e544b0b0a56191cf90",
+      "header_sha256": "e093f8b65087941d3265feae2f07708029b9467ae279f6453d6b92bec4da0443",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-1024/net.json",
+      "step": 1024
+    }
+  }
+]

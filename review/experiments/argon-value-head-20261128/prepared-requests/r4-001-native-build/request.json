@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/build_value_heads.py",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/build-checks-001"
+  ],
+  "automatic_long_run": false,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs",
+  "deck_mutations": false,
+  "deck_search": false,
+  "id": "r4-001-native-build",
+  "immutable_paths": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/inputs/source-manifest.json",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/build_value_heads.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/lifecycle.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/PLAN.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/SELECTION.md",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner/src/bin/chain_value_head_fit.rs",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner/src/bin/chain_value_head_probe.rs"
+  ],
+  "kind": "read_only",
+  "promote": false,
+  "timeout_seconds": 1800
+}

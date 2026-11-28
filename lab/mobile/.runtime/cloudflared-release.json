@@ -1,0 +1,6 @@
+{
+  "tag": "2026.11.0",
+  "asset": "cloudflared-darwin-arm64.tgz",
+  "sha256": "8c2f90277ef06a6080bb40b964d33f09f1188102f8798f2e344174b6cf41accf",
+  "release_digest_verified": true
+}

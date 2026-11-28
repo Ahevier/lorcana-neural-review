@@ -1,0 +1,490 @@
+{
+  "after_challenge_a": {
+    "x": {
+      "lore": 20,
+      "outcome": "Win(0)",
+      "summary": {
+        "active": 0,
+        "players": [
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1",
+              "Sergeant Tibbs - Courageous Cat|X|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [
+              "Next Stop, Olympus",
+              "Next Stop, Olympus",
+              "Next Stop, Olympus"
+            ],
+            "drops": 0,
+            "hand": [],
+            "ink": 6,
+            "inked": 0,
+            "inkwell": [
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs"
+            ],
+            "lore": 20,
+            "ready_ink": 0
+          },
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|X|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [],
+            "drops": 0,
+            "hand": [],
+            "ink": 0,
+            "inked": 0,
+            "inkwell": [],
+            "lore": 0,
+            "ready_ink": 0
+          }
+        ],
+        "turn": 1,
+        "winner": 0
+      }
+    },
+    "y": {
+      "lore": 19,
+      "outcome": "Ongoing",
+      "summary": {
+        "active": 0,
+        "players": [
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [
+              "Next Stop, Olympus",
+              "Next Stop, Olympus",
+              "Next Stop, Olympus",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "drops": 0,
+            "hand": [],
+            "ink": 6,
+            "inked": 0,
+            "inkwell": [
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs"
+            ],
+            "lore": 19,
+            "ready_ink": 0
+          },
+          {
+            "board": [],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "drops": 0,
+            "hand": [],
+            "ink": 0,
+            "inked": 0,
+            "inkwell": [],
+            "lore": 0,
+            "ready_ink": 0
+          }
+        ],
+        "turn": 1,
+        "winner": null
+      }
+    }
+  },
+  "before_challenge": {
+    "x": {
+      "full_obs": "Obs { scalars: [0.9, 0.0, 0.9, 0.2, 0.1, 0.05, 1.0, 0.6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.033333335, 0.033333335, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.025, 0.0, 1.0, 0.2, 0.2, 0.0, 0.0, 0.1, 0.0, 0.1, 0.0, 0.13333334, 0.13333334, 0.06666667, 0.06666667, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.6, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.3, 0.0, 0.8, 0.2, 0.0, 0.0, 0.0], entities: [Entity { card: 982, mine: true, at: 65535, under: [], dyn_: [1.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0] }, Entity { card: 982, mine: true, at: 65535, under: [], dyn_: [1.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0] }, Entity { card: 982, mine: false, at: 65535, under: [], dyn_: [0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 0.0] }], zones: [[], [785, 785, 785], [], [982, 982, 65535, 65535, 65535, 65535, 65535, 65535], [982, 982]], known: [], pending: [], resolving: None, picked: [] }",
+      "moves": "[(MoveCode { kind: 11, flag: 0, extra: 0, src: 982, dst: 982, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 2, tflags: 5, nval: 0, zone: 0, fight: 7, to_def: 2, to_atk: 2, actor: PermCode { flags: 7, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 1 }, target: PermCode { flags: 5, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 11, cards: [982, 982, 65535, 65535, 65535], actor: 0, target: 2, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.2, 0.2, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 128.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] }), (MoveCode { kind: 11, flag: 0, extra: 0, src: 982, dst: 982, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 2, tflags: 5, nval: 0, zone: 0, fight: 7, to_def: 2, to_atk: 2, actor: PermCode { flags: 7, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 1 }, target: PermCode { flags: 5, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 11, cards: [982, 982, 65535, 65535, 65535], actor: 1, target: 2, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.2, 0.2, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 128.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] }), (MoveCode { kind: 16, flag: 0, extra: 0, src: -1, dst: -1, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 0, tflags: 0, nval: 0, zone: 0, fight: 0, to_def: 0, to_atk: 0, actor: PermCode { flags: 0, strength: 0, willpower: 0, damage: 0, lore: 0, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, target: PermCode { flags: 0, strength: 0, willpower: 0, damage: 0, lore: 0, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 16, cards: [65535, 65535, 65535, 65535, 65535], actor: 65535, target: 65535, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] })]",
+      "summary": {
+        "active": 0,
+        "players": [
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1",
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [
+              "Next Stop, Olympus",
+              "Next Stop, Olympus",
+              "Next Stop, Olympus"
+            ],
+            "drops": 0,
+            "hand": [],
+            "ink": 6,
+            "inked": 0,
+            "inkwell": [
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs"
+            ],
+            "lore": 18,
+            "ready_ink": 0
+          },
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|X|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [],
+            "drops": 0,
+            "hand": [],
+            "ink": 0,
+            "inked": 0,
+            "inkwell": [],
+            "lore": 0,
+            "ready_ink": 0
+          }
+        ],
+        "turn": 1,
+        "winner": null
+      }
+    },
+    "y": {
+      "full_obs": "Obs { scalars: [0.9, 0.0, 0.9, 0.2, 0.1, 0.05, 1.0, 0.6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.033333335, 0.033333335, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.025, 0.0, 1.0, 0.2, 0.2, 0.0, 0.0, 0.1, 0.0, 0.1, 0.0, 0.13333334, 0.13333334, 0.06666667, 0.06666667, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.6, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.3, 0.0, 0.8, 0.2, 0.0, 0.0, 0.0], entities: [Entity { card: 982, mine: true, at: 65535, under: [], dyn_: [1.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0] }, Entity { card: 982, mine: true, at: 65535, under: [], dyn_: [1.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.0] }, Entity { card: 982, mine: false, at: 65535, under: [], dyn_: [0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 0.0] }], zones: [[], [785, 785, 785], [], [982, 982, 65535, 65535, 65535, 65535, 65535, 65535], [982, 982]], known: [], pending: [], resolving: None, picked: [] }",
+      "moves": "[(MoveCode { kind: 11, flag: 0, extra: 0, src: 982, dst: 982, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 2, tflags: 5, nval: 0, zone: 0, fight: 7, to_def: 2, to_atk: 2, actor: PermCode { flags: 7, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 1 }, target: PermCode { flags: 5, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 11, cards: [982, 982, 65535, 65535, 65535], actor: 0, target: 2, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.2, 0.2, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 128.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] }), (MoveCode { kind: 11, flag: 0, extra: 0, src: 982, dst: 982, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 2, tflags: 5, nval: 0, zone: 0, fight: 7, to_def: 2, to_atk: 2, actor: PermCode { flags: 7, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 1 }, target: PermCode { flags: 5, strength: 2, willpower: 2, damage: 0, lore: 1, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 11, cards: [982, 982, 65535, 65535, 65535], actor: 1, target: 2, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.2, 0.2, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.2, 0.2, 0.0, 0.2, 0.25, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 128.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] }), (MoveCode { kind: 16, flag: 0, extra: 0, src: -1, dst: -1, ctx: 0, pick: -1, about: -1, aux: -1, damage: 0, willpower: 0, tflags: 0, nval: 0, zone: 0, fight: 0, to_def: 0, to_atk: 0, actor: PermCode { flags: 0, strength: 0, willpower: 0, damage: 0, lore: 0, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, target: PermCode { flags: 0, strength: 0, willpower: 0, damage: 0, lore: 0, under: 0, kw: 0, challenger: 0, resist: 0, singer: 0, status: 0 }, exposed: 0, exposed_free: 0, preview: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }, MoveObs { kind: 16, cards: [65535, 65535, 65535, 65535, 65535], actor: 65535, target: 65535, nums: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] })]",
+      "summary": {
+        "active": 0,
+        "players": [
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1",
+              "Sergeant Tibbs - Courageous Cat|R|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [
+              "Next Stop, Olympus",
+              "Next Stop, Olympus",
+              "Next Stop, Olympus"
+            ],
+            "drops": 0,
+            "hand": [],
+            "ink": 6,
+            "inked": 0,
+            "inkwell": [
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs",
+              "Ariel - On Human Legs"
+            ],
+            "lore": 18,
+            "ready_ink": 0
+          },
+          {
+            "board": [
+              "Sergeant Tibbs - Courageous Cat|X|dry|dmg0|at:-|under0|s2w2l1"
+            ],
+            "deck": [
+              "Sergeant Tibbs - Courageous Cat",
+              "Sergeant Tibbs - Courageous Cat"
+            ],
+            "discard": [],
+            "drops": 0,
+            "hand": [],
+            "ink": 0,
+            "inked": 0,
+            "inkwell": [],
+            "lore": 0,
+            "ready_ink": 0
+          }
+        ],
+        "turn": 1,
+        "winner": null
+      }
+    }
+  },
+  "checks": {
+    "all_v6_move_obs_equal": true,
+    "challenge_rewards_differ": true,
+    "expected_lore_20_vs_19": true,
+    "full_obs_equal": true,
+    "identical_legal_rows": true,
+    "neural_inference": false,
+    "no_checkpoint_loaded": true,
+    "v6": 6
+  },
+  "complete": true,
+  "fixture": {
+    "branches": {
+      "x": [
+        0,
+        1,
+        0
+      ],
+      "y": [
+        0,
+        1,
+        1
+      ]
+    },
+    "card_ids": {
+      "goofy": 124,
+      "olympus": 2318
+    },
+    "claims_tournament_deck_legality": false,
+    "completed_game": false,
+    "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "hand": [
+      "Next Stop, Olympus",
+      "Next Stop, Olympus",
+      "Next Stop, Olympus"
+    ],
+    "kind": "constructed_rules_fixture",
+    "opponent_board": [
+      {
+        "card": "Sergeant Tibbs - Courageous Cat",
+        "dry": true,
+        "ready": false,
+        "slot": 2,
+        "type": "Character"
+      }
+    ],
+    "own_board": [
+      {
+        "card": "Sergeant Tibbs - Courageous Cat",
+        "dry": true,
+        "ready": true,
+        "slot": 0,
+        "type": "Character"
+      },
+      {
+        "card": "Sergeant Tibbs - Courageous Cat",
+        "dry": true,
+        "ready": true,
+        "slot": 1,
+        "type": "Character"
+      }
+    ],
+    "own_lore": 18,
+    "ready_ink": 6,
+    "remaining_decks": [
+      [
+        "Sergeant Tibbs - Courageous Cat",
+        "Sergeant Tibbs - Courageous Cat"
+      ],
+      [
+        "Sergeant Tibbs - Courageous Cat",
+        "Sergeant Tibbs - Courageous Cat"
+      ]
+    ],
+    "source_helpers": [
+      "Game::from_setup",
+      "Game::test_main",
+      "Game::test_ink",
+      "Game::test_lore",
+      "Game::test_spawn"
+    ]
+  },
+  "format": "lorcana-model-free-input-alias-diagnostic/1",
+  "moves": {
+    "x": [
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 11,
+        "legal_index": 3,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 0",
+        "legal_count": 3,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(0)"
+      },
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 8,
+        "legal_index": 2,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 1",
+        "legal_count": 3,
+        "legal_index": 1,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(1)"
+      },
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 5,
+        "legal_index": 1,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 0",
+        "legal_count": 3,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(0)"
+      },
+      {
+        "actor": 0,
+        "description": "challenge Sergeant Tibbs - Courageous Cat vs Sergeant Tibbs - Courageous Cat",
+        "legal_count": 3,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Challenge { attacker: 0, defender: 2 }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 0",
+        "legal_count": 2,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(0)"
+      }
+    ],
+    "y": [
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 11,
+        "legal_index": 3,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 0",
+        "legal_count": 3,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(0)"
+      },
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 8,
+        "legal_index": 2,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 1",
+        "legal_count": 3,
+        "legal_index": 1,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(1)"
+      },
+      {
+        "actor": 0,
+        "description": "play Next Stop, Olympus (Cast { exerted: false })",
+        "legal_count": 5,
+        "legal_index": 1,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Play { hand: 0, how: Cast { exerted: false } }"
+      },
+      {
+        "actor": 0,
+        "description": "choose 1",
+        "legal_count": 3,
+        "legal_index": 1,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Choose(1)"
+      },
+      {
+        "actor": 0,
+        "description": "challenge Sergeant Tibbs - Courageous Cat vs Sergeant Tibbs - Courageous Cat",
+        "legal_count": 3,
+        "legal_index": 0,
+        "lore_before": [
+          18,
+          0
+        ],
+        "move": "Challenge { attacker: 0, defender: 2 }"
+      }
+    ]
+  },
+  "scope": "Constructed rules fixture; all actual actions checked legal; no model inference, training, search or encoding changes.",
+  "valid": true
+}

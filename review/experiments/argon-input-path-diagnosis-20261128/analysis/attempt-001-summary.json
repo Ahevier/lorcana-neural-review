@@ -1,0 +1,60 @@
+{
+  "active_jobs": [],
+  "all_pinned_source_cache_inputs_unchanged": true,
+  "build_seconds_from_log": 1.76,
+  "build_succeeded": true,
+  "compiled_binary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/target-001/release/cardnet-input-path-diagnosis",
+    "sha256": "815f97317f9ec855bb286110c810ff81693664c2d2cdd46b231d728f3dab9b41"
+  },
+  "compiler_log": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-001/compiler-identity.log",
+    "sha256": "56625f11cb9e645f8e638a6bcdf0565a20a8724585b537b8548886789b9f77be"
+  },
+  "complete": true,
+  "core_files_verified_unchanged": 770,
+  "experiment_succeeded": false,
+  "format": "lorcana-model-free-alias-attempt/1",
+  "frozen_tool_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/tool/Cargo.toml",
+    "sha256": "9eaf9b90b4792c30032ff5b8173515fce0c7b0d0986f70f10fdbdb00b8ad3f2f"
+  },
+  "frozen_tool_source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/tool/src/main.rs",
+    "sha256": "1cb8ba7a38cec844a02b6157695e800a9fa266cc408f9acd66986df1290fcfe7"
+  },
+  "input_alias_established": false,
+  "lock_receipt": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-001/lock-only-package-change.json",
+    "sha256": "f6d15000feebcfc3a5a41a9d9fb8c4a35b89410fde280e1039fa1e11618af6d3"
+  },
+  "neural_models_loaded": 0,
+  "new_matches": 0,
+  "observed_epoch": 1795888679.805814,
+  "outer_execution": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r8-007-input-alias-diagnostic/execution.json",
+    "sha256": "74bc66092b7f553880a9278272832f3a040696e25d9bbaf50aa968be7d884006"
+  },
+  "outer_outcome": "failed",
+  "outer_returncode": 1,
+  "queues": {
+    "pending": [],
+    "running": []
+  },
+  "remaining_global_seconds": 5369.06152009964,
+  "remaining_reporting_seconds": 164.463791847229,
+  "reproduction": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/outputs/input-alias-001/reproduction.json",
+    "sha256": "e2eb8a28ce3dedbed395be42fc6be972b1dbac074ab9ec96cfd36a6110439715"
+  },
+  "retries": 0,
+  "runtime_error": "fixture card lacks CardNet token row",
+  "searches": 0,
+  "source_inputs": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/inputs/diagnostic-inputs.json",
+    "sha256": "b81f7e5c773ad5b4bc14c725af460b73af6a3ca9a5188d03489bdc9702c52fc0"
+  },
+  "source_or_fixture_adjustments": false,
+  "training_updates": 0,
+  "wall_seconds": 10.336030006408691
+}

@@ -1,0 +1,56 @@
+{
+  "folder": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/preview-20261115-153235",
+  "started_at_unix": 1794774755.679414,
+  "phase": "running",
+  "children": {
+    "ui": {
+      "port": 8766,
+      "tunnel_pid": 28450,
+      "tunnel_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/preview-20261115-153235/ui-tunnel.log",
+      "url": "https://posting-forming-operator-attempted.trycloudflare.com",
+      "server_pid": 28796,
+      "server_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/preview-20261115-153235/ui-server.log"
+    },
+    "backend": {
+      "port": 8769,
+      "tunnel_pid": 28451,
+      "tunnel_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/preview-20261115-153235/backend-tunnel.log",
+      "tunnel_stopped": true
+    },
+    "agents": {
+      "port": 8770,
+      "tunnel_pid": 28452,
+      "tunnel_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/mobile/.runtime/preview-20261115-153235/agents-tunnel.log",
+      "tunnel_stopped": true
+    }
+  },
+  "training_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/output/experiments/second-window-20261115/run-r2",
+  "training_pid": 18753,
+  "deployment": "standalone",
+  "credential_isolation_verified": true,
+  "idle_sleep_assertion_pid": 28797,
+  "phone_url": "https://posting-forming-operator-attempted.trycloudflare.com/?key=0gPLlHUxj7mjPLghf_fxGop1Pt0R930C",
+  "verification": {
+    "public_root_status_without_key": 403,
+    "authenticated_page": true,
+    "authenticated_bundle_no_management_credentials": true,
+    "real_game_created": true,
+    "opening_hand_available": true,
+    "cards_in_client": 1227,
+    "phone_link_redirect_and_cookie_verified": true
+  },
+  "training_verification": {
+    "verified_at_unix": 1794775059.2052789,
+    "same_supervisor_and_worker_pids": true,
+    "source_hashes_unchanged": true,
+    "completed_games_since_website_start": {
+      "neural": 362,
+      "neural_control": 1081,
+      "pps": 516,
+      "voyager": 195,
+      "switch": 0
+    },
+    "training_not_restarted": true
+  },
+  "qr_path": "/Users/alexhevier/.codex/visualizations/2026/11/15/01a1e0e2-2643-77c2-96f7-e630a22b336d/ink-and-lore-phone-qr.png"
+}

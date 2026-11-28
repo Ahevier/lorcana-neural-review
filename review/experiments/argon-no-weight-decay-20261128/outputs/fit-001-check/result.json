@@ -1,0 +1,66 @@
+{
+  "automatic_long_run": false,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/prepared-requests/r8-002-wd0-fit/command.json",
+    "sha256": "739caed5f9ae04748ad140f831a5f492fc9c1222b754ea025f12e4b262d5fd0d"
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "finite_weights": true,
+  "format": "lorcana-no-weight-decay-generic-fit/1",
+  "generic_wd": 0,
+  "header": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/net.json",
+    "sha256": "799c5b7a8c6e229d64359ed1d982740c4debcafe6027da5ecdfcd953faa6ef64"
+  },
+  "identity": {
+    "bin_sha256": "d5cabef94a65bd4b87a5eeb5f1d682eb1c2de11b02c2f7a38e902b6b309668c9",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/net.json",
+    "net_sha256": "799c5b7a8c6e229d64359ed1d982740c4debcafe6027da5ecdfcd953faa6ef64"
+  },
+  "policy_ce": true,
+  "promotion": false,
+  "residual_decay": 1,
+  "residual_drop": 0.25,
+  "stats": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/train.stats.json",
+    "sha256": "f535cdaf7a02c8862c4661aeeee8d286656cf36ae5e13332f99588449ed4163a"
+  },
+  "steps": 2130,
+  "total_draws": 1090560,
+  "unused_value_head_sentinel": {
+    "arrays": [
+      "wv",
+      "bv"
+    ],
+    "bitwise_unchanged": true,
+    "final_sha256": "45328fa25b4de4f74cb7c6dff49ea526666032ae8cd61cbc22817331ecb9a53b",
+    "initial_sha256": "45328fa25b4de4f74cb7c6dff49ea526666032ae8cd61cbc22817331ecb9a53b"
+  },
+  "value_weight": 0,
+  "weights": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-no-weight-decay-20261128/outputs/fit-001/net.bin",
+    "sha256": "d5cabef94a65bd4b87a5eeb5f1d682eb1c2de11b02c2f7a38e902b6b309668c9"
+  }
+}

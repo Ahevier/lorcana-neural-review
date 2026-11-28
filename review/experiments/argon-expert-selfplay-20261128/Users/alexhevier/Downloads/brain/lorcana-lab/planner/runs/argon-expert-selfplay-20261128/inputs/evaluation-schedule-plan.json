@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "historical_declared_ranges_checked": 66,
+  "no_games_or_models_executed": true,
+  "prepared": true,
+  "schedules": [
+    {
+      "games": 384,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/manifest.json",
+      "manifest_sha256": "383ffa1f5329967ebf764da81787d740da2020c06a1d9c7399ae0187a440342e",
+      "phase": "development",
+      "seed_range": [
+        98240000000,
+        98240000095
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/development/all.jsonl",
+      "tasks_sha256": "af2acc6ffbbcc09baa746f9552e61c43aacd90790b2d33b433424fe8dc55b305"
+    },
+    {
+      "games": 4032,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/gate/manifest.json",
+      "manifest_sha256": "e8020f7f34f5ba6620e8e583409a2ead5d36af8cb33b95f15f55cb941c041578",
+      "phase": "gate",
+      "seed_range": [
+        98250000000,
+        98250001007
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/gate/all.jsonl",
+      "tasks_sha256": "6d16af204a42b46fbc730c3d114638f7d5b4b51f1a512124886c198165e54f75"
+    },
+    {
+      "games": 4032,
+      "manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/confirmation/manifest.json",
+      "manifest_sha256": "db00b62d0d93848bc24dfcce9374ae69ce0efd6852278b0caed535762a8490d8",
+      "phase": "confirmation",
+      "seed_range": [
+        98260000000,
+        98260001007
+      ],
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/confirmation/all.jsonl",
+      "tasks_sha256": "532c8f0a5a0ee2488d97708da4cc73934222a53882645794928da5401971badd"
+    }
+  ],
+  "source_bank": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "clusters": 96,
+  "deck_mutations": false,
+  "games": 384,
+  "kind": "fixed-development-games",
+  "launched": false,
+  "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+  "prepared": true,
+  "promotion": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-012-development-step0064/request.json",
+  "request_sha256": "59f3b0848e47b3de694495e900209898b1aa70495d6f3048048be2fc0b633aca",
+  "step": 64
+}

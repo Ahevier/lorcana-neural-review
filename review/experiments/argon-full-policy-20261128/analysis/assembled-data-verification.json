@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "records": 30393,
+  "counts": {
+    "full_teacher": 29805,
+    "proof": 588
+  },
+  "splits": {
+    "training/full_teacher": 21997,
+    "training/proof": 447,
+    "development/full_teacher": 7808,
+    "development/proof": 141
+  },
+  "every_label_line_verbatim": true,
+  "original_cnr_unchanged": true,
+  "original_producer_sha256": "2d8e4d16e9776a66ae16337c362e5084b0b81836e385c549a4a66191179e4171",
+  "assembler_sha256": "1dee83d938d1509da69d635f7e8225778969fcf214bab830aeb19727c6597ce1",
+  "labels_sha256": "02a574eaf19d682435c5f96e876e44a49e3636094e9670f366a53f57f874925a",
+  "policy_updates": 0
+}

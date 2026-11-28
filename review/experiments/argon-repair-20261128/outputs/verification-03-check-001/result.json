@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "d8a5e121caef9f9c927307fd9ba658e6b43889286462d8bd38c24192a8c49f4a",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/commands/045-argon-verification-03.json",
+  "command_sha256": "d8ecd69965bc5ddfd5302cdbf3708de996a17fc92747775e41869bd4cc949ead",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "fresh-world-verification-03"
+}

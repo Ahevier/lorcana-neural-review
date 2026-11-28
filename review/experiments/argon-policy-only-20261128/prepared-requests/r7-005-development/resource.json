@@ -1,0 +1,7 @@
+{
+  "category": "development",
+  "format": "lorcana-r7-resource-job/1",
+  "global_cap_seconds": 10800,
+  "job_id": "r7-005-development",
+  "max_seconds": 180
+}

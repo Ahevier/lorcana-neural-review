@@ -1,0 +1,109 @@
+{
+  "active_jobs": [],
+  "category_caps_seconds": {
+    "collection": 3600,
+    "confirmation": 1500,
+    "development": 1200,
+    "gate": 1500,
+    "smoke": 300
+  },
+  "category_seconds": {
+    "collection": 0.0,
+    "confirmation": 0.0,
+    "development": 0.0,
+    "fit": 0.0,
+    "gate": 0.0,
+    "preparation": 45.77143859863281,
+    "smoke": 10.22747015953064
+  },
+  "format": "lorcana-r5-resource-snapshot/1",
+  "global_cap_seconds": 10800,
+  "includes_failures": true,
+  "jobs": [
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795869710.070116,
+      "declaration": {
+        "category": "preparation",
+        "historical_exception": true,
+        "job_id": "r5-001-collector-focused-build",
+        "max_seconds": 1500,
+        "path": null,
+        "previously_reported_seconds": 35.393466,
+        "sha256": null
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-001-collector-focused-build/execution.json",
+      "execution_sha256": "e02c0f1d6a9cd8ca1ffe4f42a3f09328d6a5d62ff9dc81873599d84244e71a73",
+      "finished_epoch": 1795869745.463582,
+      "job_id": "r5-001-collector-focused-build",
+      "outcome": "complete",
+      "seconds": 35.393465995788574
+    },
+    {
+      "active": false,
+      "category": "smoke",
+      "claimed_epoch": 1795869895.908274,
+      "declaration": {
+        "category": "smoke",
+        "job_id": "r5-002-smoke",
+        "max_seconds": 180,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-002-smoke/resource.json",
+        "sha256": "b02385ac76582cae0d610a9a2b99dd98f5b62e956338235302f3b97b2d0243e3"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-002-smoke/execution.json",
+      "execution_sha256": "04e447ac6c69bdc9025a3bfcdb14f2a2e273920f270bacb5aca956d32c6d9890",
+      "finished_epoch": 1795869906.135744,
+      "job_id": "r5-002-smoke",
+      "outcome": "complete",
+      "seconds": 10.22747015953064
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795870206.929239,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-003-preparation-checks",
+        "max_seconds": 360,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-003-preparation-checks/resource.json",
+        "sha256": "875f17f3b9021c76b999b2b658e89759313e82079ba2e29026e1913926dcafc3"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-003-preparation-checks/execution.json",
+      "execution_sha256": "e74a3873816dfe5ff3ccaa75db23ba842abf97fcc7388706754c8c9166bf9dec",
+      "finished_epoch": 1795870212.116531,
+      "job_id": "r5-003-preparation-checks",
+      "outcome": "failed",
+      "seconds": 5.187291860580444
+    },
+    {
+      "active": false,
+      "category": "preparation",
+      "claimed_epoch": 1795870392.617818,
+      "declaration": {
+        "category": "preparation",
+        "job_id": "r5-004-preparation-completion",
+        "max_seconds": 180,
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-004-preparation-completion/resource.json",
+        "sha256": "0e9bee78a72a8763f81d56667d9f5ae1b61bd69d70e8e9c7354518259fd81516"
+      },
+      "execution": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-004-preparation-completion/execution.json",
+      "execution_sha256": "885533640fa7e10ef29bad8ea846e5d9ac704e6601e372a0f23a2115854e54e6",
+      "finished_epoch": 1795870397.8084989,
+      "job_id": "r5-004-preparation-completion",
+      "outcome": "complete",
+      "seconds": 5.190680742263794
+    }
+  ],
+  "now": 1795870661.709785,
+  "remaining_category_seconds": {
+    "collection": 3600.0,
+    "confirmation": 1500.0,
+    "development": 1200.0,
+    "gate": 1500.0,
+    "smoke": 289.77252984046936
+  },
+  "remaining_global_seconds": 10744.001091241837,
+  "total_seconds": 55.99890875816345,
+  "wall_rule": "sum claimed_epoch to finished_epoch, or now if active"
+}

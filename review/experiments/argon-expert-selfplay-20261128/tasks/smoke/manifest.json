@@ -1,0 +1,31 @@
+{
+  "deals": 12,
+  "deck_mutations": false,
+  "evaluation_games": 48,
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/tasks/smoke/all.jsonl",
+  "pair_player_game_appearances": {
+    "Amber/Amethyst": 4,
+    "Amber/Emerald": 4,
+    "Amber/Ruby": 4,
+    "Amber/Steel": 4,
+    "Amethyst/Ruby": 4,
+    "Amethyst/Sapphire": 4,
+    "Amethyst/Steel": 4,
+    "Emerald/Ruby": 4,
+    "Emerald/Sapphire": 4,
+    "Emerald/Steel": 4,
+    "Ruby/Sapphire": 4,
+    "Sapphire/Steel": 4
+  },
+  "role": "training",
+  "sample_seed": "argon-expert-selfplay:smoke-001",
+  "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+  "seed_range": [
+    98229000000,
+    98229000011
+  ],
+  "selfplay_games": 24,
+  "sha256": "733d70c5d59e8c5ae6b9533253c3bb946096be5d9a437390268235b9dabb4fc8",
+  "source_lists": 24,
+  "tasks": 24
+}

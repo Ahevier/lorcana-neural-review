@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_dashboard.py",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/dashboard-checks-001"
+  ],
+  "automatic_long_run": false,
+  "cwd": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs",
+  "deck_mutations": false,
+  "deck_search": false,
+  "id": "r4-008a-dashboard-checks",
+  "immutable_paths": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/observer/full_policy_reader.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/observer/test_full_policy_reader.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/observer/argon_reader.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/observer/server.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/observer/static/chain.js",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/check_dashboard.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/run_native.py",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/jobs/lifecycle.py"
+  ],
+  "kind": "read_only",
+  "promote": false,
+  "source_manifest": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/inputs/runtime-source-manifest.json",
+  "timeout_seconds": 360
+}

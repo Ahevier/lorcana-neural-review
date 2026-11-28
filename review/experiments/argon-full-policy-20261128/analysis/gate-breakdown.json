@@ -1,0 +1,119 @@
+{
+  "by_ink_pair": {
+    "Amber/Amethyst": {
+      "draws": 0,
+      "games": 336,
+      "losses": 146,
+      "score": 0.5654761904761905,
+      "wins": 190
+    },
+    "Amber/Emerald": {
+      "draws": 0,
+      "games": 336,
+      "losses": 158,
+      "score": 0.5297619047619048,
+      "wins": 178
+    },
+    "Amber/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 184,
+      "score": 0.4523809523809524,
+      "wins": 152
+    },
+    "Amber/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 140,
+      "score": 0.5833333333333334,
+      "wins": 196
+    },
+    "Amethyst/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 161,
+      "score": 0.5208333333333334,
+      "wins": 175
+    },
+    "Amethyst/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 167,
+      "score": 0.5029761904761905,
+      "wins": 169
+    },
+    "Amethyst/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 161,
+      "score": 0.5208333333333334,
+      "wins": 175
+    },
+    "Emerald/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 200,
+      "score": 0.40476190476190477,
+      "wins": 136
+    },
+    "Emerald/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 161,
+      "score": 0.5208333333333334,
+      "wins": 175
+    },
+    "Emerald/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 152,
+      "score": 0.5476190476190477,
+      "wins": 184
+    },
+    "Ruby/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 214,
+      "score": 0.3630952380952381,
+      "wins": 122
+    },
+    "Sapphire/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 173,
+      "score": 0.4851190476190476,
+      "wins": 163
+    }
+  },
+  "by_start": {
+    "first": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 847,
+      "score": 0.5798611111111112,
+      "wins": 1169
+    },
+    "second": {
+      "draws": 0,
+      "games": 2016,
+      "losses": 1170,
+      "score": 0.41964285714285715,
+      "wins": 846
+    }
+  },
+  "complete": true,
+  "no_new_games": true,
+  "overall": {
+    "draws": 0,
+    "games": 4032,
+    "losses": 2017,
+    "score": 0.49975198412698413,
+    "wins": 2015
+  },
+  "reporting_only": true,
+  "scope": "fixed twelve supplied ink pairs; descriptive breakdown, not separate hypothesis tests",
+  "source_score": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/analysis/gate-score.json",
+    "sha256": "f8876ec88f5681e713e9d3f0bae543f6c363442a9f44ccf1d5e5ed59b2dd4b21"
+  }
+}

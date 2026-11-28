@@ -1,0 +1,13 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "dbcb7051529ff6c4050ec7eda126ffb99037a849cbf8a4bb5878c0d537ac33eb",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-026-collection-016/command.json",
+  "command_sha256": "4691c60b6da0aa68e68e2f47e8958d21d97365f474a73e43a65381ac4eae11db",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "resource_category": "collection",
+  "stage": "r5-026-collection-016"
+}

@@ -1,0 +1,144 @@
+{
+  "complete": true,
+  "source": "final authoritative verified-pair labels only; no gate states",
+  "records": 335,
+  "by_split": {
+    "training": {
+      "preferred": 210,
+      "nonpreferred": 42,
+      "outside_tested_pair": 0
+    },
+    "development": {
+      "preferred": 66,
+      "nonpreferred": 17,
+      "outside_tested_pair": 0
+    }
+  },
+  "by_ink_pair": {
+    "Amber/Emerald": {
+      "training": {
+        "preferred": 19,
+        "nonpreferred": 4
+      },
+      "development": {
+        "preferred": 4
+      }
+    },
+    "Amethyst/Steel": {
+      "training": {
+        "preferred": 14,
+        "nonpreferred": 4
+      },
+      "development": {
+        "preferred": 8,
+        "nonpreferred": 2
+      }
+    },
+    "Emerald/Ruby": {
+      "training": {
+        "nonpreferred": 3,
+        "preferred": 19
+      },
+      "development": {
+        "nonpreferred": 2,
+        "preferred": 5
+      }
+    },
+    "Amber/Amethyst": {
+      "training": {
+        "preferred": 21,
+        "nonpreferred": 4
+      },
+      "development": {
+        "preferred": 3
+      }
+    },
+    "Ruby/Sapphire": {
+      "training": {
+        "preferred": 16,
+        "nonpreferred": 3
+      },
+      "development": {
+        "nonpreferred": 2,
+        "preferred": 3
+      }
+    },
+    "Sapphire/Steel": {
+      "training": {
+        "preferred": 16,
+        "nonpreferred": 1
+      },
+      "development": {
+        "nonpreferred": 3,
+        "preferred": 7
+      }
+    },
+    "Amber/Ruby": {
+      "training": {
+        "preferred": 17,
+        "nonpreferred": 5
+      },
+      "development": {
+        "preferred": 6,
+        "nonpreferred": 1
+      }
+    },
+    "Amethyst/Sapphire": {
+      "training": {
+        "preferred": 18,
+        "nonpreferred": 2
+      },
+      "development": {
+        "preferred": 5
+      }
+    },
+    "Emerald/Sapphire": {
+      "training": {
+        "preferred": 18,
+        "nonpreferred": 2
+      },
+      "development": {
+        "preferred": 8,
+        "nonpreferred": 2
+      }
+    },
+    "Emerald/Steel": {
+      "training": {
+        "preferred": 13,
+        "nonpreferred": 4
+      },
+      "development": {
+        "preferred": 7,
+        "nonpreferred": 1
+      }
+    },
+    "Amethyst/Ruby": {
+      "training": {
+        "preferred": 20,
+        "nonpreferred": 3
+      },
+      "development": {
+        "nonpreferred": 2,
+        "preferred": 6
+      }
+    },
+    "Amber/Steel": {
+      "training": {
+        "preferred": 19,
+        "nonpreferred": 7
+      },
+      "development": {
+        "preferred": 4,
+        "nonpreferred": 2
+      }
+    }
+  },
+  "reversed_by_split_and_actual_action": {
+    "training/nonpreferred": 6,
+    "training/preferred": 14,
+    "development/preferred": 3,
+    "development/nonpreferred": 1
+  },
+  "semantics": "Actual recorded deployed64 action is post-guard. Preferred/nonpreferred are the reliable fresh-world compared pair; outside is untested, not wrong. This classifies opportunity, not observed training benefit.",
+  "model_or_game_execution": false
+}

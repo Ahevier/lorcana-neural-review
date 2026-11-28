@@ -1,0 +1,49 @@
+{
+  "a": "head-only-development-candidate",
+  "a_score": 0.5208333333333334,
+  "a_wins_by_seat": [
+    104,
+    96
+  ],
+  "b": "accepted-G8",
+  "definitions": {
+    "a_score": "(A wins + draws / 2) / (games won, lost or drawn); errors and unfinished games excluded",
+    "starter_wins": "games won by the side that took the first turn"
+  },
+  "draws": 0,
+  "engine": {
+    "commit": "a62b6e1062a7783f8b3575842994a0aa936904d3",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": true,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "errors": 0,
+  "eval_only": true,
+  "format": "lorcana-rust-eval-summary/1",
+  "games": 384,
+  "games_per_hour": 11730.493871918014,
+  "games_per_worker": [
+    94,
+    91,
+    97,
+    102
+  ],
+  "mean_plies": 129.04427083333334,
+  "per_worker_second": {
+    "games_per_hour": 2948.154653680416
+  },
+  "replaced_workers": 0,
+  "run": "run.json",
+  "starter_wins": 208,
+  "unfinished": 0,
+  "verify": {
+    "checked": 384,
+    "failed": []
+  },
+  "wall_seconds": 117.846700667,
+  "wins": {
+    "a": 200,
+    "b": 184
+  }
+}

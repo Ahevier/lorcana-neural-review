@@ -1,0 +1,120 @@
+{
+  "by_color": {
+    "Amber/Amethyst": {
+      "draws": 0,
+      "games": 336,
+      "losses": 164,
+      "score": 0.5119047619047619,
+      "wins": 172
+    },
+    "Amber/Emerald": {
+      "draws": 0,
+      "games": 336,
+      "losses": 161,
+      "score": 0.5208333333333334,
+      "wins": 175
+    },
+    "Amber/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 180,
+      "score": 0.4642857142857143,
+      "wins": 156
+    },
+    "Amber/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 144,
+      "score": 0.5714285714285714,
+      "wins": 192
+    },
+    "Amethyst/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 152,
+      "score": 0.5476190476190477,
+      "wins": 184
+    },
+    "Amethyst/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 159,
+      "score": 0.5267857142857143,
+      "wins": 177
+    },
+    "Amethyst/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 164,
+      "score": 0.5119047619047619,
+      "wins": 172
+    },
+    "Emerald/Ruby": {
+      "draws": 0,
+      "games": 336,
+      "losses": 192,
+      "score": 0.42857142857142855,
+      "wins": 144
+    },
+    "Emerald/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 131,
+      "score": 0.6101190476190477,
+      "wins": 205
+    },
+    "Emerald/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 144,
+      "score": 0.5714285714285714,
+      "wins": 192
+    },
+    "Ruby/Sapphire": {
+      "draws": 0,
+      "games": 336,
+      "losses": 226,
+      "score": 0.3273809523809524,
+      "wins": 110
+    },
+    "Sapphire/Steel": {
+      "draws": 0,
+      "games": 336,
+      "losses": 184,
+      "score": 0.4523809523809524,
+      "wins": 152
+    }
+  },
+  "complete": true,
+  "first": {
+    "draws": 0,
+    "games": 2016,
+    "losses": 854,
+    "score": 0.5763888888888888,
+    "wins": 1162
+  },
+  "format": "lorcana-r7-completed-gate-breakdown/1",
+  "new_games": 0,
+  "outcome": {
+    "draws": 0,
+    "games": 4032,
+    "losses": 2001,
+    "score": 0.5037202380952381,
+    "wins": 2031
+  },
+  "promotion": false,
+  "scope": "Candidate-relative score against G8 on fixed source decks; not intrinsic color strength; reporting only.",
+  "second": {
+    "draws": 0,
+    "games": 2016,
+    "losses": 1147,
+    "score": 0.4310515873015873,
+    "wins": 869
+  },
+  "source_score": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-policy-only-20261128/analysis/gate-score.json",
+    "sha256": "106006719c085624ee29b83b7400947725b56538f1a643b385f7ebe80bc5bfdf"
+  },
+  "training": false,
+  "valid": true
+}

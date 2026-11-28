@@ -1,0 +1,113 @@
+{
+  "format": "lorcana-value-head-development-curve/1",
+  "models": [
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.5051988304186975,
+      "model_sha256": "90a88b4b5211901e9230e615628845f9b5102f577b05efd45e9ec03b57838aa2",
+      "score": 0.5442708333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-parent/result.json",
+        "sha256": "d100823cb2fec282494a6630f22f618bc546cd862ac34842b1e5046a293d4250"
+      },
+      "step": null,
+      "tag": "init",
+      "upper95": 0.5833428362479692,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.48407207121028567,
+      "model_sha256": "6c5de41f3ce09083f16e178f06dc77f4d542d76d050534686e0c87950bdf881c",
+      "score": 0.5208333333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step0032/result.json",
+        "sha256": "9936000d7f2f5af3978e98bcb244e5ebb4beecaa0355597a2d338ea5fe0abec3"
+      },
+      "step": 32,
+      "tag": "step0032",
+      "upper95": 0.557594595456381,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.5142141811589018,
+      "model_sha256": "98c7e5c47408f6b20011258d84582566524dbdd2ea7cbb87427fd566723b3437",
+      "score": 0.5494791666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step0064/result.json",
+        "sha256": "f12279e58413e5b36c8ea97d4a2e081dd73942b9a06a7c0180105338bad30ba8"
+      },
+      "step": 64,
+      "tag": "step0064",
+      "upper95": 0.5847441521744314,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4659661958762232,
+      "model_sha256": "a897e7496581c1b687562502178e694448a95618f9021bc9121198c9a474821c",
+      "score": 0.5026041666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step0128/result.json",
+        "sha256": "aa0c757a89ca2745f18e0bf825fb3bcd0287554961b40847f646c143788e9747"
+      },
+      "step": 128,
+      "tag": "step0128",
+      "upper95": 0.5392421374571101,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.46942321927799424,
+      "model_sha256": "56239764195c72af4d5fe364117596c6fb843d60e6d140a9752840a2eac9ac40",
+      "score": 0.5104166666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step0256/result.json",
+        "sha256": "ab4544cc458344e0888e6546debd4e5f9aed3a0f0f4f8e5d86462811175fefdf"
+      },
+      "step": 256,
+      "tag": "step0256",
+      "upper95": 0.551410114055339,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.4973968595910193,
+      "model_sha256": "5dc6cad56182605babd1be5180ced67981ef7c8df9f0af89b0fac446ffdac5c7",
+      "score": 0.5364583333333334,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step0512/result.json",
+        "sha256": "9f670919a195d155ee16ab6e0da7495f04c2706776e5398b865687302f34f0d3"
+      },
+      "step": 512,
+      "tag": "step0512",
+      "upper95": 0.5755198070756474,
+      "valid": true
+    },
+    {
+      "complete": true,
+      "games": 384,
+      "lower95": 0.5099882987937754,
+      "model_sha256": "8bfa0a3b6571191273cbe8f37c17672bb5e642b4591a49e544b0b0a56191cf90",
+      "score": 0.5494791666666666,
+      "source": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/development-step1024/result.json",
+        "sha256": "a58286bf3d0e02a32be7bf42cc0f90399ab1fae632b369027b7c39a462f20a84"
+      },
+      "step": 1024,
+      "tag": "step1024",
+      "upper95": 0.5889700345395579,
+      "valid": true
+    }
+  ],
+  "reporting_only": true,
+  "selection_truth": false,
+  "strength_claim": false
+}

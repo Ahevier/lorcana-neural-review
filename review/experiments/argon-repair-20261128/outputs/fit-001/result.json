@@ -1,0 +1,6009 @@
+{
+  "admissible_snapshots": [
+    {
+      "bin_sha256": "2c56089eb8128e3a102babc50699d53bc31d841b007125a47982e315c763541e",
+      "header_sha256": "dbf78fe1037aafb85c81eecdf17b22fc3d03b2700e197dc313e325a4ced8fa75",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0032/net.json",
+      "step": 32
+    },
+    {
+      "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+      "header_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+      "step": 64
+    },
+    {
+      "bin_sha256": "3f817ee7a8b0548ca5c6ddee5fa59d0e1803fde9a8ac637e6dda47d330b24e83",
+      "header_sha256": "fdbf2766cab4e47fc10a49482c2a3419fcd9edca2e23a10601a8ab2f3fc11ac5",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0128/net.json",
+      "step": 128
+    }
+  ],
+  "automatic_long_run": false,
+  "cohort_counts": {
+    "training/anchor": 21745,
+    "training/proof": 447,
+    "training/verified_teacher": 252,
+    "validation/anchor": 7725,
+    "validation/proof": 141,
+    "validation/verified_teacher": 83
+  },
+  "complete": true,
+  "exported": false,
+  "external_g8_critic_and_opening_required": true,
+  "format": "lorcana-semantic-actor-fit/3",
+  "frozen_value_head_unchanged": true,
+  "implementation_version": 3,
+  "optimizer_steps": 256,
+  "promotion": false,
+  "recipe": {
+    "automatic_long_run": false,
+    "baseline_reference": "migrated V6 initialization; intentionally not asserted identical to historical V4 G8 policy",
+    "batch": 128,
+    "checkpoints": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "cohort_counts": {
+      "training/anchor": 21745,
+      "training/proof": 447,
+      "training/verified_teacher": 252,
+      "validation/anchor": 7725,
+      "validation/proof": 141,
+      "validation/verified_teacher": 83
+    },
+    "deck_mutations": false,
+    "deck_search": false,
+    "format": "lorcana-semantic-actor-fit-plan/3",
+    "implementation_version": 3,
+    "initialization": {
+      "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+      "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json"
+    },
+    "learning_rate": 0.0001,
+    "move_contract": "role-participants/6",
+    "preservation_rule": {
+      "cohort": "uncertain anchor development only",
+      "empty_anchor_cohort": "valid; report no uncertainty retention estimate",
+      "maximum_mean_kl_from_initial_v6": 0.005,
+      "raw_top1_retention_stops_training": false,
+      "stop_at_first_kl_breach": true
+    },
+    "promotion": false,
+    "sampling": "uniform ALL training-state records with replacement; no correction/proof oversampling",
+    "scope": "all actor/shared parameters except frozen wv,bv; fresh Adam; no value loss/decay/residual changes; external frozen historical G8 critic and opening required",
+    "seed": 96850000000,
+    "selection": "NONE IN FITTER: archive every reached snapshot, list admissible snapshots for separately pinned composed64 development comparison; do not select or claim strength from CE/raw agreement",
+    "source": {
+      "actor_initialization": {
+        "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+        "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+        "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json"
+      },
+      "checkpoint": {
+        "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+        "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+        "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+        "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+        "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json"
+      },
+      "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/final",
+      "labels_file": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/final/labels.jsonl",
+        "records": 30393,
+        "sha256": "2b9f2bbf6c78bf030e998c9e777668c65ebc56620eb98a2d9e5a3cd959e81f08"
+      },
+      "record_files": [
+        {
+          "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/final/obs.cnr",
+          "records": 30393,
+          "sha256": "9c6229a0db1266dfa9310adee81059b8882d43e618b5371c324703a1e651dbe6"
+        }
+      ],
+      "run_sha256": "617af4d611b56a8c1ee1601b3bd74451d7e7d97d635fb6f166dafacb51d8cccf",
+      "source_original": {
+        "checkpoint": {
+          "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+          "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+          "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+          "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+          "reading": {
+            "reader": "parts",
+            "residual": "on"
+          },
+          "schema_id": "35a47abe02dd4eff6bd742178d8cdb99ed6ab79cf8f1233d48566dca6fc85273",
+          "tokens_sha256": "b02f94f2a2f36bbd7d8a738af500c80f2fe3ad0bbdaccf5247c7c8fbd3021ead"
+        },
+        "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001",
+        "game_files": [
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-00.jsonl",
+            "sha256": "75f4f16f9bba6cf3197298c2fcb881d0e3191cc1bc8ea390ec5ab12552c26fb3"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-01.jsonl",
+            "sha256": "1e04a9252fce8a0f82c78740ba40eebe67d4fcf7ebae255a23851aca61608f10"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-02.jsonl",
+            "sha256": "bc5c948e3d03220f658185b681ce0a4f3c480a6465b0ab75cc67ea90279f9f62"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-03.jsonl",
+            "sha256": "5af7de7e4227e822dd7f24a95dbb9ff1a376dc9b0c1747da72a03abd5d892fd0"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/games-00.jsonl",
+            "sha256": "f0ebc8824d3fb648830d80bd6ab61ddf3748d8f52b678a7b79ae0e214555262c"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/games-01.jsonl",
+            "sha256": "3a1a06338fd4b63cbd494fe2178f04d43ee16a1be148f0821b2a3992807bdeb1"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/games-02.jsonl",
+            "sha256": "20a37da29f1a06bb0e3fa962cc9092d6c75db4877070625d90fc6d42fe42f52a"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/games-03.jsonl",
+            "sha256": "61e45e65643c01d4a7469388c5aae59e504ba369e4fe967bafec61ebc3f4e20e"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/games-00.jsonl",
+            "sha256": "6afac1704ab0287b92e5bde97ad7fc37b5a98c4378c13b1e16d01e9ab2929f33"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/games-01.jsonl",
+            "sha256": "65e215bce6920095b9fd23fc179557b6e2b1438e8351b96c3ff29b0d1fc21a5e"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/games-02.jsonl",
+            "sha256": "d0a9c218c6a980396cd6d6b34ab74cb7eae95f898878859a6c1b5ee34296a50c"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/games-03.jsonl",
+            "sha256": "4806479ca8ae37c823bd5087a378c957dcd1971751d91e7d6f2ec707efdcd231"
+          }
+        ],
+        "games": 288,
+        "record_files": [
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/obs-00.cnr",
+            "records": 2478,
+            "sha256": "0f717714fc7fa27764d0bb28787dfc10ff722afb3e5cd288b089c6617545ac68"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/obs-01.cnr",
+            "records": 2799,
+            "sha256": "2e5f96095974bb9a3581337318a5aed91356467988cb1cb6e11e63813e1a3237"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/obs-02.cnr",
+            "records": 2621,
+            "sha256": "bb449536ccd34e7e543aca25496bff3e6ac04eb632eb1654d05dbd4eadf9978c"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/obs-03.cnr",
+            "records": 2354,
+            "sha256": "079b39405e9ef57305b21165389b08e245a5a00586c941ca1063f0ec4cb887f9"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/obs-00.cnr",
+            "records": 2598,
+            "sha256": "5c5c5282351905dfd459bdb204d084b926185eb093ae68fffae1d9fe61a231ad"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/obs-01.cnr",
+            "records": 2547,
+            "sha256": "2991efc4862b842f9ec0162a249e780775950be52ca93a79c89de9611a2d1bd1"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/obs-02.cnr",
+            "records": 2505,
+            "sha256": "8681695c4e168a57d2fcafa2eb564354dab3d93075ea2cd02b3e276a2d46279e"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/obs-03.cnr",
+            "records": 2620,
+            "sha256": "dd4cd02cb98f90791fbe02af77a715196cc2b99dc36ceb2db9664343d329612a"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/obs-00.cnr",
+            "records": 2590,
+            "sha256": "cdf45646b56d934aa3c2c0bbb7c427f5a316a83895721d1492e78fbee4de460f"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/obs-01.cnr",
+            "records": 2639,
+            "sha256": "2511ab7a015d91153178724905b6886bd9b828eb0d2933e5a4921511a2cd8442"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/obs-02.cnr",
+            "records": 2230,
+            "sha256": "e854c371270303e7a7f9561c80f83ee0c9b6885d02c4ce29f643be831b691080"
+          },
+          {
+            "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/obs-03.cnr",
+            "records": 2412,
+            "sha256": "bfc444904d39c2484ab6cf629cde2f82d4ef2e02888caf6f57e83865082884b3"
+          }
+        ],
+        "records": 30393,
+        "run_sha256": "28ed207b427c0359fd7836a48b47e14c2c165f423d40d262d441795dc3dddb49",
+        "summary_sha256": "7b8f078010288aca93205a8b036003fa20461e8bbe69a23709e6d10ecab7f83e",
+        "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/tasks.jsonl",
+        "tasks_sha256": "646854ab8516c6385bbb1476b8c171019c09a7ddcb8d68b4fe130332baa9e7b6"
+      },
+      "summary_sha256": "397ab309dbe4b8347a2a38c8f729b8e957a8dfd575df2596b43adf5362041ef7",
+      "tasks": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/tasks.jsonl",
+      "tasks_sha256": "646854ab8516c6385bbb1476b8c171019c09a7ddcb8d68b4fe130332baa9e7b6",
+      "verification_inputs": [
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-00",
+          "plan_sha256": "f56a16c0b39650ca498a670da21faf66c8f9dc854b302691971acdc27fcefddc",
+          "results_sha256": "c2c811f993b7f1d984b0d1fac2f66a7aec819e246ff1ba23320fa86449ee70a6",
+          "summary_sha256": "e792ff6d9d0e6d32f44949c77224842688eb541c94bfa51cb46569367f670fad"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-01",
+          "plan_sha256": "0a5121d9b6a12ab82fe42724d046d6bd001d98f181149c893fd1462e6ec04382",
+          "results_sha256": "d859c364c52b36d169ed7d18d9124953ce728aff7d474cb8ec527ceb2d1e6b39",
+          "summary_sha256": "df1b3373698163bcd126cb523a46ed17031cb26d3134e32be6351b3b428e6fa0"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-02",
+          "plan_sha256": "6f01649fefe6814325cbd29c09f8948700d9df30e16bcc0e47c1e3a8dba0a873",
+          "results_sha256": "b761a6ea242ae302a76f92fd939d41c5eee46c646ba0a5b948e3353861c7309b",
+          "summary_sha256": "701460c6c6c395a344ed24da573d9390af0ffdda476381a3f4edf6b80136ad9a"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-03",
+          "plan_sha256": "7a9bc1b5b0408f202473582147d259763404ead52e17e3d9b2d13d051e9443c5",
+          "results_sha256": "cfb683a6ab1e950b922c469f8c3274c8bc8e4b333731cc12c09e70d38cd24724",
+          "summary_sha256": "6006192148ba5a9b11fdafb57f04fbbf33dcdd2526b43ab7e2eec78f192594ce"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-04",
+          "plan_sha256": "f32908fed3c5cc7d5b13c04c16565ebec71a1b0ff7395492796ca7ec1434c900",
+          "results_sha256": "3c4fa84fea2be1f60949b60646a0222f47bbf6bac5b2980c2a052e09d8bc671c",
+          "summary_sha256": "85729f9aa1dd4376bfc896caba2548af5e23f32e36bb73d3d182da2fd41dbcda"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-05",
+          "plan_sha256": "c56bb8398a9c8c1470f629c014b8488708468d357ed831297c8edb539e8588f4",
+          "results_sha256": "145988b9f43a14b0ae0b19d76b6871d44403db53130027f8ba6e9a0541ac2297",
+          "summary_sha256": "2781e25db06a5dee426fb8395c907c669b86a5d252ef24dfe63304dd2e151bd0"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-06",
+          "plan_sha256": "f587c5fcb7673a2d0e8df7310b5ef0f0434529f952ab23b64fd5b41565aad887",
+          "results_sha256": "40de3d37b22645b00241bcb8171d0aecc4a536f89224b6d637c1eb45691fe187",
+          "summary_sha256": "b9a7f0c05e31d0bb5ab16859e81cd3265d2b991b39fa08eb49e9ca482b71ac8b"
+        },
+        {
+          "directory": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/verification-07",
+          "plan_sha256": "e1ded25c30cac387306e3885303f9e8b84537df1de5e1b9f01695e08a6f03ed9",
+          "results_sha256": "167c139556e5424811d1c0efb80432575a7cc8acc6cbf85a2c8266f10db96b81",
+          "summary_sha256": "13a9a2b4a351fb805b1fb14970dccf8cac3db7fe960bdca01026c8fc37993e73"
+        }
+      ],
+      "verification_recipe": {
+        "actor_initialization": {
+          "bin_sha256": "d4f76987e6f13de6ce367c686d170a34db01aaf6488036d41773ae53aedb0dc1",
+          "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+          "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+          "header_sha256": "aa17107092cbf349748d7b14fe94adb113c66c7a51c102a05bca20e4c3fa9522",
+          "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+          "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json"
+        },
+        "candidates_file": {
+          "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/prepared/candidates.jsonl",
+          "records": 1024,
+          "sha256": "f591602a6dd82c002dc550e6a4c1279be85bb8710f18cadc7cc2a51a2de2e55b"
+        },
+        "checkpoint": {
+          "bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+          "encoder": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+          "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+          "header_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+          "net": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+          "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json"
+        },
+        "criterion": "strict all-world sign, abs(mean)>=.05, abs(mean)>2*SE; pairwise heuristic only",
+        "deck_mutations": false,
+        "deck_search": false,
+        "format": "lorcana-cardnet-repair-verification/1",
+        "min_visits_per_compared_action": 64,
+        "policy_updates": 0,
+        "prepared": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/data/prepared",
+        "prepared_run_sha256": "3f114041b33ff4633e4ff8d656f3ab47f6a9059bd885ea91cb64568d08da1cbc",
+        "promotion": false,
+        "shards": 8,
+        "sims_per_world": 256,
+        "target_kind": "pair_mass_reallocation",
+        "world_seed": 96790000000,
+        "world_workers": 4,
+        "worlds": 4
+      }
+    },
+    "split_rule": "validation iff mix64(game / 2) % 5 == 0; both starts of a source deal stay together",
+    "steps_maximum": 512,
+    "targets": {
+      "anchor": "initial V6 soft distribution on uncertain/unverified positions",
+      "proof": "initial V6 probabilities conditioned on ALL certified winning rows",
+      "representation_aliases": "targets are not projected: ordinary CE sums tied-logit gradients; exact target support and outside-pair mass are preserved, and collisions are reported without asserting action equivalence",
+      "verified_teacher": "within-pair mass reallocation: keep outside-pair mass, move pair mass onto verified preferred row, then .95 target + .05 initial V6; pairwise preference only, independent of guarded student agreement"
+    },
+    "threads": 2,
+    "wall_budget_behavior": "cooperative: stop only at archived scheduled boundaries; wrapper owns hard deadline; estimate each next interval before starting it",
+    "wall_budget_seconds": 1600
+  },
+  "selected_checkpoint": null,
+  "selection_pending": "separate composed64 development comparison; no gameplay strength inferred here",
+  "snapshots": [
+    {
+      "admissible": true,
+      "raw_metrics_are_not_gameplay_evidence": true,
+      "step": 32,
+      "training_draws_by_kind": {
+        "anchor": 3981,
+        "proof": 72,
+        "verified_teacher": 43
+      },
+      "training_draws_total": 4096,
+      "validation": {
+        "anchor": {
+          "accepted_probability_mass": 0.4855207137973766,
+          "accepted_probability_mass_gain": 0.0017859544241427216,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.3243725548021301,
+          "fit_target_entropy": 1.3214428048025229,
+          "fit_target_kl": 0.0029297499996072647,
+          "initial_accepted_probability_mass": 0.4837347593732339,
+          "initial_v6_row_agreement": 1.0,
+          "kl_from_initial_v6": 0.0029297499996072747,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.9455445544554455,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000008,
+              "records": 202
+            },
+            {
+              "agreement": 0.9581881533101045,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000011,
+              "records": 287
+            },
+            {
+              "agreement": 0.936,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000013,
+              "records": 250
+            },
+            {
+              "agreement": 0.9248826291079812,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000021,
+              "records": 213
+            },
+            {
+              "agreement": 0.9671052631578947,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000024,
+              "records": 152
+            },
+            {
+              "agreement": 0.9345238095238095,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000026,
+              "records": 168
+            },
+            {
+              "agreement": 0.8985507246376812,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000030,
+              "records": 207
+            },
+            {
+              "agreement": 0.8993288590604027,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000034,
+              "records": 149
+            },
+            {
+              "agreement": 0.923469387755102,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000035,
+              "records": 196
+            },
+            {
+              "agreement": 0.8969465648854962,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 262
+            },
+            {
+              "agreement": 0.9798994974874372,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 199
+            },
+            {
+              "agreement": 0.912568306010929,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 183
+            },
+            {
+              "agreement": 0.9512195121951219,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000045,
+              "records": 410
+            },
+            {
+              "agreement": 0.8947368421052632,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 209
+            },
+            {
+              "agreement": 0.7159763313609467,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000055,
+              "records": 169
+            },
+            {
+              "agreement": 0.8904109589041096,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000069,
+              "records": 146
+            },
+            {
+              "agreement": 0.9783549783549783,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 231
+            },
+            {
+              "agreement": 0.9475982532751092,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000077,
+              "records": 229
+            },
+            {
+              "agreement": 0.9463806970509383,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 373
+            },
+            {
+              "agreement": 0.9591836734693877,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000085,
+              "records": 196
+            },
+            {
+              "agreement": 0.9358108108108109,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000086,
+              "records": 296
+            },
+            {
+              "agreement": 0.8823529411764706,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 136
+            },
+            {
+              "agreement": 0.8854166666666666,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000102,
+              "records": 96
+            },
+            {
+              "agreement": 0.9661016949152542,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000104,
+              "records": 177
+            },
+            {
+              "agreement": 0.9170506912442397,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 217
+            },
+            {
+              "agreement": 0.9370629370629371,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000110,
+              "records": 286
+            },
+            {
+              "agreement": 0.9135135135135135,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000115,
+              "records": 185
+            },
+            {
+              "agreement": 0.9354838709677419,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 93
+            },
+            {
+              "agreement": 0.9356435643564357,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000119,
+              "records": 202
+            },
+            {
+              "agreement": 0.893048128342246,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000120,
+              "records": 187
+            },
+            {
+              "agreement": 0.9401709401709402,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000121,
+              "records": 117
+            },
+            {
+              "agreement": 0.9455782312925171,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000123,
+              "records": 147
+            },
+            {
+              "agreement": 0.9490445859872612,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000127,
+              "records": 157
+            },
+            {
+              "agreement": 0.9408602150537635,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000129,
+              "records": 186
+            },
+            {
+              "agreement": 0.9010989010989011,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000136,
+              "records": 91
+            },
+            {
+              "agreement": 0.9665071770334929,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000139,
+              "records": 209
+            },
+            {
+              "agreement": 0.8961538461538462,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000141,
+              "records": 260
+            },
+            {
+              "agreement": 0.8452380952380952,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000142,
+              "records": 252
+            }
+          ],
+          "records": 7725,
+          "row_agreement_gain": -0.0749514563106796,
+          "row_max_agreement": 0.9250485436893204,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "proof": {
+          "accepted_probability_mass": 0.3346024253067759,
+          "accepted_probability_mass_gain": 0.08009526707732839,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.6418953155095668,
+          "fit_target_entropy": 0.2762322434371526,
+          "fit_target_kl": 1.3656630720724143,
+          "initial_accepted_probability_mass": 0.2545071582294476,
+          "initial_v6_row_agreement": 0.3463356973995272,
+          "kl_from_initial_v6": 0.054345179274135465,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.625,
+              "initial_v6_agreement": 0.375,
+              "pair": 96640000008,
+              "records": 4
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000011,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000013,
+              "records": 4
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.8055555555555555,
+              "initial_v6_agreement": 0.6388888888888888,
+              "pair": 96640000024,
+              "records": 6
+            },
+            {
+              "agreement": 0.4,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000026,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000035,
+              "records": 3
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000039,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 0.6,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000044,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000045,
+              "records": 2
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.6,
+              "pair": 96640000051,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000055,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000069,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000077,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000086,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000096,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000102,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000104,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000105,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.2,
+              "pair": 96640000115,
+              "records": 5
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000116,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000120,
+              "records": 4
+            },
+            {
+              "agreement": 0.8333333333333334,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000121,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000123,
+              "records": 3
+            },
+            {
+              "agreement": 0.7,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000127,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000136,
+              "records": 3
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000139,
+              "records": 6
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000142,
+              "records": 3
+            }
+          ],
+          "records": 141,
+          "row_agreement_gain": 0.3794326241134751,
+          "row_max_agreement": 0.7257683215130023,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "verified_teacher": {
+          "accepted_probability_mass": 0.3323945928129945,
+          "accepted_probability_mass_gain": 0.00021202494653605177,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 33,
+          "fit_target_ce": 1.612754800087114,
+          "fit_target_entropy": 1.146359791993694,
+          "fit_target_kl": 0.46639500809341977,
+          "initial_accepted_probability_mass": 0.33218256786645844,
+          "initial_v6_row_agreement": 0.3253012048192771,
+          "kl_from_initial_v6": 0.002467195127644747,
+          "pairwise_conditional_probability_gain": -0.00022028382081483628,
+          "pairwise_initial_conditional_probability": 0.4707894356862791,
+          "pairwise_initial_logodds": -0.10988465328532529,
+          "pairwise_initial_order_agreement": 0.3373493975903614,
+          "pairwise_logodds": -0.12511406686291637,
+          "pairwise_order_agreement": 0.3373493975903614,
+          "pairwise_preferred_conditional_probability": 0.4705691518654643,
+          "pairwise_records": 83,
+          "per_deal": [
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000008,
+              "records": 10
+            },
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000011,
+              "records": 5
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000013,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000026,
+              "records": 1
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000035,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000045,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000069,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000077,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000086,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000104,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000115,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 0.4,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000120,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000121,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000123,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000127,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000142,
+              "records": 2
+            }
+          ],
+          "records": 83,
+          "row_agreement_gain": 0.0,
+          "row_max_agreement": 0.3253012048192771,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        }
+      },
+      "weights": {
+        "bin_sha256": "2c56089eb8128e3a102babc50699d53bc31d841b007125a47982e315c763541e",
+        "header_sha256": "dbf78fe1037aafb85c81eecdf17b22fc3d03b2700e197dc313e325a4ced8fa75",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0032/net.json",
+        "step": 32
+      }
+    },
+    {
+      "admissible": true,
+      "raw_metrics_are_not_gameplay_evidence": true,
+      "step": 64,
+      "training_draws_by_kind": {
+        "anchor": 7948,
+        "proof": 146,
+        "verified_teacher": 98
+      },
+      "training_draws_total": 8192,
+      "validation": {
+        "anchor": {
+          "accepted_probability_mass": 0.48680225107825786,
+          "accepted_probability_mass_gain": 0.003067491705024007,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.3254572414695898,
+          "fit_target_entropy": 1.3214428048025229,
+          "fit_target_kl": 0.004014436667066871,
+          "initial_accepted_probability_mass": 0.4837347593732339,
+          "initial_v6_row_agreement": 1.0,
+          "kl_from_initial_v6": 0.004014436667067076,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.9455445544554455,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000008,
+              "records": 202
+            },
+            {
+              "agreement": 0.9581881533101045,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000011,
+              "records": 287
+            },
+            {
+              "agreement": 0.924,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000013,
+              "records": 250
+            },
+            {
+              "agreement": 0.9295774647887324,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000021,
+              "records": 213
+            },
+            {
+              "agreement": 0.9605263157894737,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000024,
+              "records": 152
+            },
+            {
+              "agreement": 0.9226190476190477,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000026,
+              "records": 168
+            },
+            {
+              "agreement": 0.8792270531400966,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000030,
+              "records": 207
+            },
+            {
+              "agreement": 0.8993288590604027,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000034,
+              "records": 149
+            },
+            {
+              "agreement": 0.9030612244897959,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000035,
+              "records": 196
+            },
+            {
+              "agreement": 0.8931297709923665,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 262
+            },
+            {
+              "agreement": 0.9396984924623115,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 199
+            },
+            {
+              "agreement": 0.9234972677595629,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 183
+            },
+            {
+              "agreement": 0.9390243902439024,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000045,
+              "records": 410
+            },
+            {
+              "agreement": 0.8899521531100478,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 209
+            },
+            {
+              "agreement": 0.6863905325443787,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000055,
+              "records": 169
+            },
+            {
+              "agreement": 0.8356164383561644,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000069,
+              "records": 146
+            },
+            {
+              "agreement": 0.9437229437229437,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 231
+            },
+            {
+              "agreement": 0.9388646288209607,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000077,
+              "records": 229
+            },
+            {
+              "agreement": 0.9597855227882037,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 373
+            },
+            {
+              "agreement": 0.9438775510204082,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000085,
+              "records": 196
+            },
+            {
+              "agreement": 0.9358108108108109,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000086,
+              "records": 296
+            },
+            {
+              "agreement": 0.8308823529411765,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 136
+            },
+            {
+              "agreement": 0.875,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000102,
+              "records": 96
+            },
+            {
+              "agreement": 0.9717514124293786,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000104,
+              "records": 177
+            },
+            {
+              "agreement": 0.9216589861751152,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 217
+            },
+            {
+              "agreement": 0.9055944055944056,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000110,
+              "records": 286
+            },
+            {
+              "agreement": 0.9027027027027027,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000115,
+              "records": 185
+            },
+            {
+              "agreement": 0.9247311827956989,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 93
+            },
+            {
+              "agreement": 0.9158415841584159,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000119,
+              "records": 202
+            },
+            {
+              "agreement": 0.8877005347593583,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000120,
+              "records": 187
+            },
+            {
+              "agreement": 0.9316239316239316,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000121,
+              "records": 117
+            },
+            {
+              "agreement": 0.9455782312925171,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000123,
+              "records": 147
+            },
+            {
+              "agreement": 0.9554140127388535,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000127,
+              "records": 157
+            },
+            {
+              "agreement": 0.9193548387096774,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000129,
+              "records": 186
+            },
+            {
+              "agreement": 0.9010989010989011,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000136,
+              "records": 91
+            },
+            {
+              "agreement": 0.9521531100478469,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000139,
+              "records": 209
+            },
+            {
+              "agreement": 0.9038461538461539,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000141,
+              "records": 260
+            },
+            {
+              "agreement": 0.8531746031746031,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000142,
+              "records": 252
+            }
+          ],
+          "records": 7725,
+          "row_agreement_gain": -0.08440129449838188,
+          "row_max_agreement": 0.9155987055016181,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "proof": {
+          "accepted_probability_mass": 0.3606450536013871,
+          "accepted_probability_mass_gain": 0.10613789537193953,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.5446298925715503,
+          "fit_target_entropy": 0.2762322434371526,
+          "fit_target_kl": 1.2683976491343976,
+          "initial_accepted_probability_mass": 0.2545071582294476,
+          "initial_v6_row_agreement": 0.3463356973995272,
+          "kl_from_initial_v6": 0.09239029360876662,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.625,
+              "initial_v6_agreement": 0.375,
+              "pair": 96640000008,
+              "records": 4
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000011,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000013,
+              "records": 4
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.8055555555555555,
+              "initial_v6_agreement": 0.6388888888888888,
+              "pair": 96640000024,
+              "records": 6
+            },
+            {
+              "agreement": 0.6,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000026,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000035,
+              "records": 3
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000039,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 0.6,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000044,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000045,
+              "records": 2
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.6,
+              "pair": 96640000051,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000055,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000069,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000077,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000086,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000096,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000102,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000104,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000105,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.2,
+              "pair": 96640000115,
+              "records": 5
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000116,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000120,
+              "records": 4
+            },
+            {
+              "agreement": 0.8333333333333334,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000121,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000123,
+              "records": 3
+            },
+            {
+              "agreement": 0.7,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000127,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000136,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000139,
+              "records": 6
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000142,
+              "records": 3
+            }
+          ],
+          "records": 141,
+          "row_agreement_gain": 0.40425531914893614,
+          "row_max_agreement": 0.7505910165484633,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "verified_teacher": {
+          "accepted_probability_mass": 0.33295281232104573,
+          "accepted_probability_mass_gain": 0.0007702444545872489,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 33,
+          "fit_target_ce": 1.6141879310556155,
+          "fit_target_entropy": 1.146359791993694,
+          "fit_target_kl": 0.46782813906192156,
+          "initial_accepted_probability_mass": 0.33218256786645844,
+          "initial_v6_row_agreement": 0.3253012048192771,
+          "kl_from_initial_v6": 0.0036687774363728942,
+          "pairwise_conditional_probability_gain": 0.0017428312958069206,
+          "pairwise_initial_conditional_probability": 0.4707894356862791,
+          "pairwise_initial_logodds": -0.10988465328532529,
+          "pairwise_initial_order_agreement": 0.3373493975903614,
+          "pairwise_logodds": -0.1200664718467069,
+          "pairwise_order_agreement": 0.3614457831325301,
+          "pairwise_preferred_conditional_probability": 0.472532266982086,
+          "pairwise_records": 83,
+          "per_deal": [
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000008,
+              "records": 10
+            },
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000011,
+              "records": 5
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000013,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000026,
+              "records": 1
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000035,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000045,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000069,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000077,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000086,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000104,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000115,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 0.4,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000120,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000121,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000123,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000127,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000142,
+              "records": 2
+            }
+          ],
+          "records": 83,
+          "row_agreement_gain": 0.012048192771084338,
+          "row_max_agreement": 0.3373493975903614,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        }
+      },
+      "weights": {
+        "bin_sha256": "42aee8a3fafc65f24813102cf7be5453ba0b776bd00cb563ad5be526944d847a",
+        "header_sha256": "0e7434c3c8036c6a079cedd75f1d9bb9a3a46ce329bea3a897d3f95218a316e2",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0064/net.json",
+        "step": 64
+      }
+    },
+    {
+      "admissible": true,
+      "raw_metrics_are_not_gameplay_evidence": true,
+      "step": 128,
+      "training_draws_by_kind": {
+        "anchor": 15897,
+        "proof": 303,
+        "verified_teacher": 184
+      },
+      "training_draws_total": 16384,
+      "validation": {
+        "anchor": {
+          "accepted_probability_mass": 0.4844925235948259,
+          "accepted_probability_mass_gain": 0.0007577642215920372,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.3258772193056882,
+          "fit_target_entropy": 1.3214428048025229,
+          "fit_target_kl": 0.0044344145031654375,
+          "initial_accepted_probability_mass": 0.4837347593732339,
+          "initial_v6_row_agreement": 1.0,
+          "kl_from_initial_v6": 0.004434414503165781,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.9207920792079208,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000008,
+              "records": 202
+            },
+            {
+              "agreement": 0.9581881533101045,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000011,
+              "records": 287
+            },
+            {
+              "agreement": 0.928,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000013,
+              "records": 250
+            },
+            {
+              "agreement": 0.9342723004694836,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000021,
+              "records": 213
+            },
+            {
+              "agreement": 0.9407894736842105,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000024,
+              "records": 152
+            },
+            {
+              "agreement": 0.9345238095238095,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000026,
+              "records": 168
+            },
+            {
+              "agreement": 0.893719806763285,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000030,
+              "records": 207
+            },
+            {
+              "agreement": 0.8791946308724832,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000034,
+              "records": 149
+            },
+            {
+              "agreement": 0.923469387755102,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000035,
+              "records": 196
+            },
+            {
+              "agreement": 0.8893129770992366,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 262
+            },
+            {
+              "agreement": 0.9547738693467337,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 199
+            },
+            {
+              "agreement": 0.9180327868852459,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 183
+            },
+            {
+              "agreement": 0.9414634146341463,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000045,
+              "records": 410
+            },
+            {
+              "agreement": 0.8947368421052632,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 209
+            },
+            {
+              "agreement": 0.7041420118343196,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000055,
+              "records": 169
+            },
+            {
+              "agreement": 0.8561643835616438,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000069,
+              "records": 146
+            },
+            {
+              "agreement": 0.948051948051948,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 231
+            },
+            {
+              "agreement": 0.9170305676855895,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000077,
+              "records": 229
+            },
+            {
+              "agreement": 0.9490616621983914,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 373
+            },
+            {
+              "agreement": 0.9336734693877551,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000085,
+              "records": 196
+            },
+            {
+              "agreement": 0.9391891891891891,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000086,
+              "records": 296
+            },
+            {
+              "agreement": 0.8382352941176471,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 136
+            },
+            {
+              "agreement": 0.8958333333333334,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000102,
+              "records": 96
+            },
+            {
+              "agreement": 0.9548022598870056,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000104,
+              "records": 177
+            },
+            {
+              "agreement": 0.9032258064516129,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 217
+            },
+            {
+              "agreement": 0.9195804195804196,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000110,
+              "records": 286
+            },
+            {
+              "agreement": 0.9027027027027027,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000115,
+              "records": 185
+            },
+            {
+              "agreement": 0.9247311827956989,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 93
+            },
+            {
+              "agreement": 0.9158415841584159,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000119,
+              "records": 202
+            },
+            {
+              "agreement": 0.893048128342246,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000120,
+              "records": 187
+            },
+            {
+              "agreement": 0.9316239316239316,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000121,
+              "records": 117
+            },
+            {
+              "agreement": 0.9659863945578231,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000123,
+              "records": 147
+            },
+            {
+              "agreement": 0.9171974522292994,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000127,
+              "records": 157
+            },
+            {
+              "agreement": 0.9408602150537635,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000129,
+              "records": 186
+            },
+            {
+              "agreement": 0.9120879120879121,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000136,
+              "records": 91
+            },
+            {
+              "agreement": 0.9569377990430622,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000139,
+              "records": 209
+            },
+            {
+              "agreement": 0.8923076923076924,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000141,
+              "records": 260
+            },
+            {
+              "agreement": 0.8531746031746031,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000142,
+              "records": 252
+            }
+          ],
+          "records": 7725,
+          "row_agreement_gain": -0.08427184466019418,
+          "row_max_agreement": 0.9157281553398058,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "proof": {
+          "accepted_probability_mass": 0.39441292093851005,
+          "accepted_probability_mass_gain": 0.1399057627090625,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.4376130843411135,
+          "fit_target_entropy": 0.2762322434371526,
+          "fit_target_kl": 1.161380840903961,
+          "initial_accepted_probability_mass": 0.2545071582294476,
+          "initial_v6_row_agreement": 0.3463356973995272,
+          "kl_from_initial_v6": 0.15706746841921893,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.625,
+              "initial_v6_agreement": 0.375,
+              "pair": 96640000008,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000011,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000013,
+              "records": 4
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.8055555555555555,
+              "initial_v6_agreement": 0.6388888888888888,
+              "pair": 96640000024,
+              "records": 6
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000026,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000035,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000039,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 0.6,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000044,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000045,
+              "records": 2
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.6,
+              "pair": 96640000051,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000055,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000069,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000077,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000086,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000096,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000102,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000104,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000105,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.2,
+              "pair": 96640000115,
+              "records": 5
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000116,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000120,
+              "records": 4
+            },
+            {
+              "agreement": 0.8333333333333334,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000121,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000123,
+              "records": 3
+            },
+            {
+              "agreement": 0.7,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000127,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000136,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000139,
+              "records": 6
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000142,
+              "records": 3
+            }
+          ],
+          "records": 141,
+          "row_agreement_gain": 0.42553191489361697,
+          "row_max_agreement": 0.7718676122931442,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "verified_teacher": {
+          "accepted_probability_mass": 0.3318786212212635,
+          "accepted_probability_mass_gain": -0.0003039466451949912,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 33,
+          "fit_target_ce": 1.607183742807151,
+          "fit_target_entropy": 1.146359791993694,
+          "fit_target_kl": 0.4608239508134569,
+          "initial_accepted_probability_mass": 0.33218256786645844,
+          "initial_v6_row_agreement": 0.3253012048192771,
+          "kl_from_initial_v6": 0.002992766014648307,
+          "pairwise_conditional_probability_gain": 0.0010945271796757427,
+          "pairwise_initial_conditional_probability": 0.4707894356862791,
+          "pairwise_initial_logodds": -0.10988465328532529,
+          "pairwise_initial_order_agreement": 0.3373493975903614,
+          "pairwise_logodds": -0.11880915190081999,
+          "pairwise_order_agreement": 0.3373493975903614,
+          "pairwise_preferred_conditional_probability": 0.47188396286595485,
+          "pairwise_records": 83,
+          "per_deal": [
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000008,
+              "records": 10
+            },
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000011,
+              "records": 5
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000013,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000026,
+              "records": 1
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000035,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000045,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000069,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000077,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000086,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000104,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000115,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 0.4,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000120,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000121,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000123,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000127,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000142,
+              "records": 2
+            }
+          ],
+          "records": 83,
+          "row_agreement_gain": 0.0,
+          "row_max_agreement": 0.3253012048192771,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        }
+      },
+      "weights": {
+        "bin_sha256": "3f817ee7a8b0548ca5c6ddee5fa59d0e1803fde9a8ac637e6dda47d330b24e83",
+        "header_sha256": "fdbf2766cab4e47fc10a49482c2a3419fcd9edca2e23a10601a8ab2f3fc11ac5",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0128/net.json",
+        "step": 128
+      }
+    },
+    {
+      "admissible": false,
+      "raw_metrics_are_not_gameplay_evidence": true,
+      "step": 256,
+      "training_draws_by_kind": {
+        "anchor": 31743,
+        "proof": 655,
+        "verified_teacher": 370
+      },
+      "training_draws_total": 32768,
+      "validation": {
+        "anchor": {
+          "accepted_probability_mass": 0.48332522535433337,
+          "accepted_probability_mass_gain": -0.0004095340189005024,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.3281333602313674,
+          "fit_target_entropy": 1.3214428048025229,
+          "fit_target_kl": 0.006690555428844735,
+          "initial_accepted_probability_mass": 0.4837347593732339,
+          "initial_v6_row_agreement": 1.0,
+          "kl_from_initial_v6": 0.00669055542884183,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.9504950495049505,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000008,
+              "records": 202
+            },
+            {
+              "agreement": 0.9477351916376306,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000011,
+              "records": 287
+            },
+            {
+              "agreement": 0.916,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000013,
+              "records": 250
+            },
+            {
+              "agreement": 0.9154929577464789,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000021,
+              "records": 213
+            },
+            {
+              "agreement": 0.9276315789473685,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000024,
+              "records": 152
+            },
+            {
+              "agreement": 0.9285714285714286,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000026,
+              "records": 168
+            },
+            {
+              "agreement": 0.8647342995169082,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000030,
+              "records": 207
+            },
+            {
+              "agreement": 0.87248322147651,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000034,
+              "records": 149
+            },
+            {
+              "agreement": 0.8928571428571429,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000035,
+              "records": 196
+            },
+            {
+              "agreement": 0.8854961832061069,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 262
+            },
+            {
+              "agreement": 0.9045226130653267,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 199
+            },
+            {
+              "agreement": 0.8852459016393442,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 183
+            },
+            {
+              "agreement": 0.9365853658536586,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000045,
+              "records": 410
+            },
+            {
+              "agreement": 0.8373205741626795,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 209
+            },
+            {
+              "agreement": 0.6804733727810651,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000055,
+              "records": 169
+            },
+            {
+              "agreement": 0.8493150684931506,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000069,
+              "records": 146
+            },
+            {
+              "agreement": 0.9696969696969697,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 231
+            },
+            {
+              "agreement": 0.925764192139738,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000077,
+              "records": 229
+            },
+            {
+              "agreement": 0.9276139410187667,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 373
+            },
+            {
+              "agreement": 0.9387755102040817,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000085,
+              "records": 196
+            },
+            {
+              "agreement": 0.918918918918919,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000086,
+              "records": 296
+            },
+            {
+              "agreement": 0.8529411764705882,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 136
+            },
+            {
+              "agreement": 0.8854166666666666,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000102,
+              "records": 96
+            },
+            {
+              "agreement": 0.9548022598870056,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000104,
+              "records": 177
+            },
+            {
+              "agreement": 0.8986175115207373,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 217
+            },
+            {
+              "agreement": 0.9300699300699301,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000110,
+              "records": 286
+            },
+            {
+              "agreement": 0.8702702702702703,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000115,
+              "records": 185
+            },
+            {
+              "agreement": 0.9354838709677419,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 93
+            },
+            {
+              "agreement": 0.900990099009901,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000119,
+              "records": 202
+            },
+            {
+              "agreement": 0.8716577540106952,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000120,
+              "records": 187
+            },
+            {
+              "agreement": 0.9145299145299145,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000121,
+              "records": 117
+            },
+            {
+              "agreement": 0.9387755102040817,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000123,
+              "records": 147
+            },
+            {
+              "agreement": 0.8980891719745223,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000127,
+              "records": 157
+            },
+            {
+              "agreement": 0.9301075268817204,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000129,
+              "records": 186
+            },
+            {
+              "agreement": 0.8571428571428571,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000136,
+              "records": 91
+            },
+            {
+              "agreement": 0.9569377990430622,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000139,
+              "records": 209
+            },
+            {
+              "agreement": 0.8923076923076924,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000141,
+              "records": 260
+            },
+            {
+              "agreement": 0.8412698412698413,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000142,
+              "records": 252
+            }
+          ],
+          "records": 7725,
+          "row_agreement_gain": -0.09592233009708738,
+          "row_max_agreement": 0.9040776699029126,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "proof": {
+          "accepted_probability_mass": 0.4559492457658754,
+          "accepted_probability_mass_gain": 0.20144208753642787,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 38,
+          "fit_target_ce": 1.263226814122344,
+          "fit_target_entropy": 0.2762322434371526,
+          "fit_target_kl": 0.9869945706851915,
+          "initial_accepted_probability_mass": 0.2545071582294476,
+          "initial_v6_row_agreement": 0.3463356973995272,
+          "kl_from_initial_v6": 0.32329266420426117,
+          "pairwise_conditional_probability_gain": null,
+          "pairwise_initial_conditional_probability": null,
+          "pairwise_initial_logodds": null,
+          "pairwise_initial_order_agreement": null,
+          "pairwise_logodds": null,
+          "pairwise_order_agreement": null,
+          "pairwise_preferred_conditional_probability": null,
+          "pairwise_records": 0,
+          "per_deal": [
+            {
+              "agreement": 0.625,
+              "initial_v6_agreement": 0.375,
+              "pair": 96640000008,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000011,
+              "records": 2
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000013,
+              "records": 4
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.8055555555555555,
+              "initial_v6_agreement": 0.6388888888888888,
+              "pair": 96640000024,
+              "records": 6
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000026,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000035,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000039,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000044,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000045,
+              "records": 2
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.6,
+              "pair": 96640000051,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000055,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000069,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000077,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000086,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000096,
+              "records": 3
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000102,
+              "records": 4
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000104,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000105,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.8,
+              "initial_v6_agreement": 0.2,
+              "pair": 96640000115,
+              "records": 5
+            },
+            {
+              "agreement": 0.75,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000116,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000120,
+              "records": 4
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.16666666666666666,
+              "pair": 96640000121,
+              "records": 6
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000123,
+              "records": 3
+            },
+            {
+              "agreement": 0.9,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000127,
+              "records": 5
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000136,
+              "records": 3
+            },
+            {
+              "agreement": 0.6666666666666666,
+              "initial_v6_agreement": 0.6666666666666666,
+              "pair": 96640000139,
+              "records": 6
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000142,
+              "records": 3
+            }
+          ],
+          "records": 141,
+          "row_agreement_gain": 0.43971631205673756,
+          "row_max_agreement": 0.7860520094562647,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        },
+        "verified_teacher": {
+          "accepted_probability_mass": 0.33331101329992496,
+          "accepted_probability_mass_gain": 0.001128445433466499,
+          "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+          "deal_clusters": 33,
+          "fit_target_ce": 1.6052461810751166,
+          "fit_target_entropy": 1.146359791993694,
+          "fit_target_kl": 0.4588863890814226,
+          "initial_accepted_probability_mass": 0.33218256786645844,
+          "initial_v6_row_agreement": 0.3253012048192771,
+          "kl_from_initial_v6": 0.004726271496109768,
+          "pairwise_conditional_probability_gain": 0.004083570866207939,
+          "pairwise_initial_conditional_probability": 0.4707894356862791,
+          "pairwise_initial_logodds": -0.10988465328532529,
+          "pairwise_initial_order_agreement": 0.3373493975903614,
+          "pairwise_logodds": -0.10234266681125365,
+          "pairwise_order_agreement": 0.3614457831325301,
+          "pairwise_preferred_conditional_probability": 0.47487300655248704,
+          "pairwise_records": 83,
+          "per_deal": [
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000008,
+              "records": 10
+            },
+            {
+              "agreement": 0.3,
+              "initial_v6_agreement": 0.3,
+              "pair": 96640000011,
+              "records": 5
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000013,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000021,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000026,
+              "records": 1
+            },
+            {
+              "agreement": 0.25,
+              "initial_v6_agreement": 0.25,
+              "pair": 96640000030,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000034,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000035,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000039,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000040,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000044,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000045,
+              "records": 3
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000051,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000069,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000076,
+              "records": 3
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000077,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000081,
+              "records": 2
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000085,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000086,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000096,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000104,
+              "records": 2
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000105,
+              "records": 1
+            },
+            {
+              "agreement": 0.3333333333333333,
+              "initial_v6_agreement": 0.3333333333333333,
+              "pair": 96640000110,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000115,
+              "records": 1
+            },
+            {
+              "agreement": 1.0,
+              "initial_v6_agreement": 1.0,
+              "pair": 96640000116,
+              "records": 1
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000119,
+              "records": 3
+            },
+            {
+              "agreement": 0.6,
+              "initial_v6_agreement": 0.4,
+              "pair": 96640000120,
+              "records": 5
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000121,
+              "records": 1
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000123,
+              "records": 4
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000127,
+              "records": 3
+            },
+            {
+              "agreement": 0.0,
+              "initial_v6_agreement": 0.0,
+              "pair": 96640000129,
+              "records": 3
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000141,
+              "records": 2
+            },
+            {
+              "agreement": 0.5,
+              "initial_v6_agreement": 0.5,
+              "pair": 96640000142,
+              "records": 2
+            }
+          ],
+          "records": 83,
+          "row_agreement_gain": 0.024096385542168676,
+          "row_max_agreement": 0.3493975903614458,
+          "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+        }
+      },
+      "weights": {
+        "bin_sha256": "8b6a75083ecda19674c7a2b475c23715fa573c1a740b4240a87525021aee3689",
+        "header_sha256": "3733e8c861b0309dcb2ba947074ba39a58a1215ebeb529608e6cf09c1e019bf2",
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/outputs/fit-001/snapshots/step-0256/net.json",
+        "step": 256
+      }
+    }
+  ],
+  "snapshots_exported": true,
+  "start": {
+    "training": {
+      "anchor": {
+        "accepted_probability_mass": 0.48486899034187936,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 106,
+        "fit_target_ce": 1.3195516228179718,
+        "fit_target_entropy": 1.3195516228179718,
+        "fit_target_kl": 0.0,
+        "initial_accepted_probability_mass": 0.48486899034187936,
+        "initial_v6_row_agreement": 1.0,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": null,
+        "pairwise_initial_conditional_probability": null,
+        "pairwise_initial_logodds": null,
+        "pairwise_initial_order_agreement": null,
+        "pairwise_logodds": null,
+        "pairwise_order_agreement": null,
+        "pairwise_preferred_conditional_probability": null,
+        "pairwise_records": 0,
+        "per_deal": [
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000000,
+            "records": 183
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000001,
+            "records": 183
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000002,
+            "records": 216
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000003,
+            "records": 307
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000004,
+            "records": 322
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000005,
+            "records": 60
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000006,
+            "records": 172
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000007,
+            "records": 168
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000009,
+            "records": 214
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000010,
+            "records": 216
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000012,
+            "records": 358
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000014,
+            "records": 201
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000015,
+            "records": 259
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000016,
+            "records": 195
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000017,
+            "records": 111
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000018,
+            "records": 124
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000019,
+            "records": 137
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000020,
+            "records": 242
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000022,
+            "records": 247
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000023,
+            "records": 326
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000025,
+            "records": 203
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000027,
+            "records": 200
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000028,
+            "records": 107
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000029,
+            "records": 159
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000031,
+            "records": 179
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000032,
+            "records": 247
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000033,
+            "records": 130
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000036,
+            "records": 203
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000037,
+            "records": 166
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000038,
+            "records": 235
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000041,
+            "records": 188
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000042,
+            "records": 181
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000043,
+            "records": 218
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000046,
+            "records": 148
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000047,
+            "records": 243
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000048,
+            "records": 179
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000049,
+            "records": 252
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000050,
+            "records": 238
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000052,
+            "records": 218
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000053,
+            "records": 81
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000054,
+            "records": 165
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000056,
+            "records": 146
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000057,
+            "records": 269
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000058,
+            "records": 251
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000059,
+            "records": 65
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000060,
+            "records": 244
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000061,
+            "records": 339
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000062,
+            "records": 179
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000063,
+            "records": 177
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000064,
+            "records": 157
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000065,
+            "records": 228
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000066,
+            "records": 360
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000067,
+            "records": 213
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000068,
+            "records": 316
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000070,
+            "records": 249
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000071,
+            "records": 157
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000072,
+            "records": 147
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000073,
+            "records": 232
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000074,
+            "records": 203
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000075,
+            "records": 198
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000078,
+            "records": 249
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000079,
+            "records": 243
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000080,
+            "records": 131
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000082,
+            "records": 224
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000083,
+            "records": 100
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000084,
+            "records": 380
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000087,
+            "records": 211
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000088,
+            "records": 202
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000089,
+            "records": 184
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000090,
+            "records": 146
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000091,
+            "records": 189
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000092,
+            "records": 150
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000093,
+            "records": 245
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000094,
+            "records": 94
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000095,
+            "records": 116
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000097,
+            "records": 142
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000098,
+            "records": 144
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000099,
+            "records": 172
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000100,
+            "records": 128
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000101,
+            "records": 136
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000103,
+            "records": 159
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000106,
+            "records": 139
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000107,
+            "records": 311
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000108,
+            "records": 173
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000109,
+            "records": 409
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000111,
+            "records": 275
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000112,
+            "records": 213
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000113,
+            "records": 136
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000114,
+            "records": 322
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000117,
+            "records": 167
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000118,
+            "records": 131
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000122,
+            "records": 292
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000124,
+            "records": 195
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000125,
+            "records": 287
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000126,
+            "records": 320
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000128,
+            "records": 134
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000130,
+            "records": 358
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000131,
+            "records": 100
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000132,
+            "records": 263
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000133,
+            "records": 259
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000134,
+            "records": 143
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000135,
+            "records": 183
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000137,
+            "records": 253
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000138,
+            "records": 198
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000140,
+            "records": 212
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000143,
+            "records": 216
+          }
+        ],
+        "records": 21745,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 1.0,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      },
+      "proof": {
+        "accepted_probability_mass": 0.23119807686506577,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 106,
+        "fit_target_ce": 1.9788447076931512,
+        "fit_target_entropy": 0.2083435338235393,
+        "fit_target_kl": 1.770501173869612,
+        "initial_accepted_probability_mass": 0.23119807686506577,
+        "initial_v6_row_agreement": 0.4082774049217002,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": null,
+        "pairwise_initial_conditional_probability": null,
+        "pairwise_initial_logodds": null,
+        "pairwise_initial_order_agreement": null,
+        "pairwise_logodds": null,
+        "pairwise_order_agreement": null,
+        "pairwise_preferred_conditional_probability": null,
+        "pairwise_records": 0,
+        "per_deal": [
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000000,
+            "records": 7
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000001,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000002,
+            "records": 4
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000003,
+            "records": 3
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000004,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000005,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000006,
+            "records": 3
+          },
+          {
+            "agreement": 0.14285714285714285,
+            "initial_v6_agreement": 0.14285714285714285,
+            "pair": 96640000007,
+            "records": 7
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000009,
+            "records": 8
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000010,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000012,
+            "records": 2
+          },
+          {
+            "agreement": 0.7142857142857143,
+            "initial_v6_agreement": 0.7142857142857143,
+            "pair": 96640000014,
+            "records": 7
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000015,
+            "records": 2
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000016,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000017,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000018,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000019,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000020,
+            "records": 2
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000022,
+            "records": 8
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000023,
+            "records": 5
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000025,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000027,
+            "records": 6
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000028,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000029,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000031,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000032,
+            "records": 5
+          },
+          {
+            "agreement": 0.14285714285714285,
+            "initial_v6_agreement": 0.14285714285714285,
+            "pair": 96640000033,
+            "records": 7
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000036,
+            "records": 5
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000037,
+            "records": 3
+          },
+          {
+            "agreement": 0.4166666666666667,
+            "initial_v6_agreement": 0.4166666666666667,
+            "pair": 96640000038,
+            "records": 6
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000041,
+            "records": 3
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000042,
+            "records": 5
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000043,
+            "records": 4
+          },
+          {
+            "agreement": 0.08333333333333333,
+            "initial_v6_agreement": 0.08333333333333333,
+            "pair": 96640000046,
+            "records": 12
+          },
+          {
+            "agreement": 0.625,
+            "initial_v6_agreement": 0.625,
+            "pair": 96640000047,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000048,
+            "records": 5
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000049,
+            "records": 4
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000050,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000052,
+            "records": 6
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000053,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000054,
+            "records": 3
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000056,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000057,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000058,
+            "records": 3
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000059,
+            "records": 3
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000060,
+            "records": 6
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000061,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000062,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000063,
+            "records": 7
+          },
+          {
+            "agreement": 0.625,
+            "initial_v6_agreement": 0.625,
+            "pair": 96640000064,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000065,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000066,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000067,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000068,
+            "records": 1
+          },
+          {
+            "agreement": 0.8333333333333334,
+            "initial_v6_agreement": 0.8333333333333334,
+            "pair": 96640000070,
+            "records": 3
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000071,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000072,
+            "records": 2
+          },
+          {
+            "agreement": 0.625,
+            "initial_v6_agreement": 0.625,
+            "pair": 96640000073,
+            "records": 12
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000074,
+            "records": 3
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000075,
+            "records": 5
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000078,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000079,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000080,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000082,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000083,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000084,
+            "records": 1
+          },
+          {
+            "agreement": 0.125,
+            "initial_v6_agreement": 0.125,
+            "pair": 96640000087,
+            "records": 8
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000088,
+            "records": 5
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000089,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000090,
+            "records": 5
+          },
+          {
+            "agreement": 0.6428571428571429,
+            "initial_v6_agreement": 0.6428571428571429,
+            "pair": 96640000091,
+            "records": 7
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000092,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000093,
+            "records": 4
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000094,
+            "records": 3
+          },
+          {
+            "agreement": 0.42857142857142855,
+            "initial_v6_agreement": 0.42857142857142855,
+            "pair": 96640000095,
+            "records": 7
+          },
+          {
+            "agreement": 0.2857142857142857,
+            "initial_v6_agreement": 0.2857142857142857,
+            "pair": 96640000097,
+            "records": 7
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000098,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000099,
+            "records": 4
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000100,
+            "records": 5
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000101,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000103,
+            "records": 7
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000106,
+            "records": 3
+          },
+          {
+            "agreement": 0.625,
+            "initial_v6_agreement": 0.625,
+            "pair": 96640000107,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000108,
+            "records": 3
+          },
+          {
+            "agreement": 0.75,
+            "initial_v6_agreement": 0.75,
+            "pair": 96640000109,
+            "records": 4
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000111,
+            "records": 3
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000112,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000113,
+            "records": 7
+          },
+          {
+            "agreement": 0.8,
+            "initial_v6_agreement": 0.8,
+            "pair": 96640000114,
+            "records": 5
+          },
+          {
+            "agreement": 0.125,
+            "initial_v6_agreement": 0.125,
+            "pair": 96640000117,
+            "records": 8
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000118,
+            "records": 5
+          },
+          {
+            "agreement": 0.75,
+            "initial_v6_agreement": 0.75,
+            "pair": 96640000122,
+            "records": 4
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000124,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000125,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000126,
+            "records": 2
+          },
+          {
+            "agreement": 0.3,
+            "initial_v6_agreement": 0.3,
+            "pair": 96640000128,
+            "records": 5
+          },
+          {
+            "agreement": 0.3,
+            "initial_v6_agreement": 0.3,
+            "pair": 96640000130,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000131,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000132,
+            "records": 2
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000133,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000134,
+            "records": 4
+          },
+          {
+            "agreement": 0.8,
+            "initial_v6_agreement": 0.8,
+            "pair": 96640000135,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000137,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000138,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000140,
+            "records": 4
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000143,
+            "records": 5
+          }
+        ],
+        "records": 447,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 0.4082774049217002,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      },
+      "verified_teacher": {
+        "accepted_probability_mass": 0.36280083769744015,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 91,
+        "fit_target_ce": 1.4506151690174278,
+        "fit_target_entropy": 1.034438494666885,
+        "fit_target_kl": 0.4161766743505429,
+        "initial_accepted_probability_mass": 0.36280083769744015,
+        "initial_v6_row_agreement": 0.373015873015873,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": 0.0,
+        "pairwise_initial_conditional_probability": 0.49786474234560324,
+        "pairwise_initial_logodds": 0.05436331967985819,
+        "pairwise_initial_order_agreement": 0.3888888888888889,
+        "pairwise_logodds": 0.05436331967985819,
+        "pairwise_order_agreement": 0.3888888888888889,
+        "pairwise_preferred_conditional_probability": 0.49786474234560324,
+        "pairwise_records": 252,
+        "per_deal": [
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000000,
+            "records": 3
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000001,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000002,
+            "records": 2
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000003,
+            "records": 4
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000004,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000007,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000009,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000010,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000014,
+            "records": 2
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000015,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000016,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000017,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000018,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000019,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000020,
+            "records": 1
+          },
+          {
+            "agreement": 0.42857142857142855,
+            "initial_v6_agreement": 0.42857142857142855,
+            "pair": 96640000022,
+            "records": 7
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000023,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000025,
+            "records": 1
+          },
+          {
+            "agreement": 0.75,
+            "initial_v6_agreement": 0.75,
+            "pair": 96640000027,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000028,
+            "records": 1
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000029,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000031,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000032,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000033,
+            "records": 2
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000036,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000037,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000038,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000042,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000043,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000046,
+            "records": 2
+          },
+          {
+            "agreement": 0.5714285714285714,
+            "initial_v6_agreement": 0.5714285714285714,
+            "pair": 96640000047,
+            "records": 7
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000048,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000049,
+            "records": 1
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000050,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000053,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000054,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000056,
+            "records": 2
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000057,
+            "records": 5
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000058,
+            "records": 4
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000059,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000060,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000061,
+            "records": 2
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000062,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000063,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000064,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000065,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000066,
+            "records": 3
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000067,
+            "records": 5
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000068,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000071,
+            "records": 1
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000073,
+            "records": 3
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000074,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000075,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000078,
+            "records": 2
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000080,
+            "records": 5
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000082,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000083,
+            "records": 1
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000084,
+            "records": 6
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000087,
+            "records": 1
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000088,
+            "records": 5
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000090,
+            "records": 1
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000091,
+            "records": 5
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000092,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000093,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000094,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000095,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000097,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000098,
+            "records": 1
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000099,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000100,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000101,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000107,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000108,
+            "records": 2
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000109,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000111,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000113,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000114,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000117,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000122,
+            "records": 1
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000124,
+            "records": 4
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000125,
+            "records": 6
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000126,
+            "records": 6
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000128,
+            "records": 1
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000130,
+            "records": 3
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000133,
+            "records": 5
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000134,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000135,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000137,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000138,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000140,
+            "records": 2
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000143,
+            "records": 6
+          }
+        ],
+        "records": 252,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 0.373015873015873,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      }
+    },
+    "validation": {
+      "anchor": {
+        "accepted_probability_mass": 0.4837347593732339,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 38,
+        "fit_target_ce": 1.3214428048025229,
+        "fit_target_entropy": 1.3214428048025229,
+        "fit_target_kl": 0.0,
+        "initial_accepted_probability_mass": 0.4837347593732339,
+        "initial_v6_row_agreement": 1.0,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": null,
+        "pairwise_initial_conditional_probability": null,
+        "pairwise_initial_logodds": null,
+        "pairwise_initial_order_agreement": null,
+        "pairwise_logodds": null,
+        "pairwise_order_agreement": null,
+        "pairwise_preferred_conditional_probability": null,
+        "pairwise_records": 0,
+        "per_deal": [
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000008,
+            "records": 202
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000011,
+            "records": 287
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000013,
+            "records": 250
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000021,
+            "records": 213
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000024,
+            "records": 152
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000026,
+            "records": 168
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000030,
+            "records": 207
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000034,
+            "records": 149
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000035,
+            "records": 196
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000039,
+            "records": 262
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000040,
+            "records": 199
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000044,
+            "records": 183
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000045,
+            "records": 410
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000051,
+            "records": 209
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000055,
+            "records": 169
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000069,
+            "records": 146
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000076,
+            "records": 231
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000077,
+            "records": 229
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000081,
+            "records": 373
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000085,
+            "records": 196
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000086,
+            "records": 296
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000096,
+            "records": 136
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000102,
+            "records": 96
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000104,
+            "records": 177
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000105,
+            "records": 217
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000110,
+            "records": 286
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000115,
+            "records": 185
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000116,
+            "records": 93
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000119,
+            "records": 202
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000120,
+            "records": 187
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000121,
+            "records": 117
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000123,
+            "records": 147
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000127,
+            "records": 157
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000129,
+            "records": 186
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000136,
+            "records": 91
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000139,
+            "records": 209
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000141,
+            "records": 260
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000142,
+            "records": 252
+          }
+        ],
+        "records": 7725,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 1.0,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      },
+      "proof": {
+        "accepted_probability_mass": 0.2545071582294476,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 38,
+        "fit_target_ce": 1.9666580277558598,
+        "fit_target_entropy": 0.2762322434371526,
+        "fit_target_kl": 1.6904257843187074,
+        "initial_accepted_probability_mass": 0.2545071582294476,
+        "initial_v6_row_agreement": 0.3463356973995272,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": null,
+        "pairwise_initial_conditional_probability": null,
+        "pairwise_initial_logodds": null,
+        "pairwise_initial_order_agreement": null,
+        "pairwise_logodds": null,
+        "pairwise_order_agreement": null,
+        "pairwise_preferred_conditional_probability": null,
+        "pairwise_records": 0,
+        "per_deal": [
+          {
+            "agreement": 0.375,
+            "initial_v6_agreement": 0.375,
+            "pair": 96640000008,
+            "records": 4
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000011,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000013,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000021,
+            "records": 4
+          },
+          {
+            "agreement": 0.6388888888888888,
+            "initial_v6_agreement": 0.6388888888888888,
+            "pair": 96640000024,
+            "records": 6
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000026,
+            "records": 5
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000030,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000034,
+            "records": 3
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000035,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000039,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000040,
+            "records": 2
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000044,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000045,
+            "records": 2
+          },
+          {
+            "agreement": 0.6,
+            "initial_v6_agreement": 0.6,
+            "pair": 96640000051,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000055,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000069,
+            "records": 4
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000076,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000077,
+            "records": 4
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000081,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000085,
+            "records": 3
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000086,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000096,
+            "records": 3
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000102,
+            "records": 4
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000104,
+            "records": 3
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000105,
+            "records": 6
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000110,
+            "records": 3
+          },
+          {
+            "agreement": 0.2,
+            "initial_v6_agreement": 0.2,
+            "pair": 96640000115,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000116,
+            "records": 4
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000119,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000120,
+            "records": 4
+          },
+          {
+            "agreement": 0.16666666666666666,
+            "initial_v6_agreement": 0.16666666666666666,
+            "pair": 96640000121,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000123,
+            "records": 3
+          },
+          {
+            "agreement": 0.3,
+            "initial_v6_agreement": 0.3,
+            "pair": 96640000127,
+            "records": 5
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000129,
+            "records": 3
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000136,
+            "records": 3
+          },
+          {
+            "agreement": 0.6666666666666666,
+            "initial_v6_agreement": 0.6666666666666666,
+            "pair": 96640000139,
+            "records": 6
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000141,
+            "records": 2
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000142,
+            "records": 3
+          }
+        ],
+        "records": 141,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 0.3463356973995272,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      },
+      "verified_teacher": {
+        "accepted_probability_mass": 0.33218256786645844,
+        "accepted_probability_mass_gain": 0.0,
+        "accepted_set_scope": "proof=all certified wins; verified_teacher=preferred move WITHIN COMPARED PAIR, not globally optimal; anchor=initial raw max for diagnostics only",
+        "deal_clusters": 33,
+        "fit_target_ce": 1.6049045663634685,
+        "fit_target_entropy": 1.146359791993694,
+        "fit_target_kl": 0.45854477436977437,
+        "initial_accepted_probability_mass": 0.33218256786645844,
+        "initial_v6_row_agreement": 0.3253012048192771,
+        "kl_from_initial_v6": 0.0,
+        "pairwise_conditional_probability_gain": 0.0,
+        "pairwise_initial_conditional_probability": 0.4707894356862791,
+        "pairwise_initial_logodds": -0.10988465328532529,
+        "pairwise_initial_order_agreement": 0.3373493975903614,
+        "pairwise_logodds": -0.10988465328532529,
+        "pairwise_order_agreement": 0.3373493975903614,
+        "pairwise_preferred_conditional_probability": 0.4707894356862791,
+        "pairwise_records": 83,
+        "per_deal": [
+          {
+            "agreement": 0.3,
+            "initial_v6_agreement": 0.3,
+            "pair": 96640000008,
+            "records": 10
+          },
+          {
+            "agreement": 0.3,
+            "initial_v6_agreement": 0.3,
+            "pair": 96640000011,
+            "records": 5
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000013,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000021,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000026,
+            "records": 1
+          },
+          {
+            "agreement": 0.25,
+            "initial_v6_agreement": 0.25,
+            "pair": 96640000030,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000034,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000035,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000039,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000040,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000044,
+            "records": 1
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000045,
+            "records": 3
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000051,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000069,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000076,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000077,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000081,
+            "records": 2
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000085,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000086,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000096,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000104,
+            "records": 2
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000105,
+            "records": 1
+          },
+          {
+            "agreement": 0.3333333333333333,
+            "initial_v6_agreement": 0.3333333333333333,
+            "pair": 96640000110,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000115,
+            "records": 1
+          },
+          {
+            "agreement": 1.0,
+            "initial_v6_agreement": 1.0,
+            "pair": 96640000116,
+            "records": 1
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000119,
+            "records": 3
+          },
+          {
+            "agreement": 0.4,
+            "initial_v6_agreement": 0.4,
+            "pair": 96640000120,
+            "records": 5
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000121,
+            "records": 1
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000123,
+            "records": 4
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000127,
+            "records": 3
+          },
+          {
+            "agreement": 0.0,
+            "initial_v6_agreement": 0.0,
+            "pair": 96640000129,
+            "records": 3
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000141,
+            "records": 2
+          },
+          {
+            "agreement": 0.5,
+            "initial_v6_agreement": 0.5,
+            "pair": 96640000142,
+            "records": 2
+          }
+        ],
+        "records": 83,
+        "row_agreement_gain": 0.0,
+        "row_max_agreement": 0.3253012048192771,
+        "selection_role": "diagnostic only; neither loss, probability gain nor raw top1 establishes deployed playing strength"
+      }
+    }
+  },
+  "stop_reason": "first_uncertainty_kl_breach",
+  "training_draws_by_kind": {
+    "anchor": 31743,
+    "proof": 655,
+    "verified_teacher": 370
+  },
+  "training_draws_total": 32768,
+  "training_record_draws": {
+    "maximum": 9,
+    "mean": 1.459989306718945,
+    "never_drawn": 5202,
+    "records": 22444
+  },
+  "training_started": true,
+  "wall_seconds": 4.134211333
+}

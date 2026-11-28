@@ -1,0 +1,175 @@
+{
+  "accepted_checkpoint": "G8",
+  "active_job": null,
+  "automatic_long_run": false,
+  "confirmation_shards_planned": 12,
+  "critic": "originalG8",
+  "current_failure": null,
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_games_completed": 1536,
+  "development_games_planned": 1536,
+  "development_models_completed": 4,
+  "development_models_planned": 4,
+  "development_probes_completed": 5,
+  "development_probes_planned": 5,
+  "development_resource_seconds": 985.6809401512146,
+  "format": "lorcana-frozen-critic-status/1",
+  "gate_games_completed": 4032,
+  "gate_games_planned": 4032,
+  "gate_passed": false,
+  "gate_resource_seconds": 1328.0101516246796,
+  "gate_shards": [
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-00/result.json",
+        "sha256": "8b0bd8e62d3555139db170fc80cef4ef13db9f4a5797de09562f69cf216c83fb"
+      },
+      "shard": 0,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-01/result.json",
+        "sha256": "d4b51355926d39bf5f013f86407a6125f36c6e29697b8186c98548e6ea2c756c"
+      },
+      "shard": 1,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-02/result.json",
+        "sha256": "4e39e14092066567bb9d4e599d33ddb02745d431b00920dede21bc51743831c8"
+      },
+      "shard": 2,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/result.json",
+        "sha256": "9918486178ab05869d34d3943ece37d357d4ab1d71ca366c433da8e32d1df701"
+      },
+      "shard": 3,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-04/result.json",
+        "sha256": "a9acf29809a63dbc7954208d5d1e172400ec0f0b14571a0681a11e93d4b57c39"
+      },
+      "shard": 4,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-05/result.json",
+        "sha256": "42c4c101d700362b672996ceaa78ca5a0114ebe14cdd38944652005a93937090"
+      },
+      "shard": 5,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-06/result.json",
+        "sha256": "b8d07e25eaed428461d1b844b4c9284302bd43bee00ba755a3389199acd3e5c5"
+      },
+      "shard": 6,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-07/result.json",
+        "sha256": "96e04143b1bc5831d363b6f3865be7c38679cef377f3f466506af5d4b47f5f1b"
+      },
+      "shard": 7,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-08/result.json",
+        "sha256": "9f776327fb3db498a7dfad3820c75464df4bc6ffe758b65c31cef615cc05615c"
+      },
+      "shard": 8,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-09/result.json",
+        "sha256": "889535cd2719bdae032f4bb26f4c7e81928d7e5a4e9f74353d5c1fd0af7bc266"
+      },
+      "shard": 9,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-10/result.json",
+        "sha256": "086bbb57053752791871ef3fc90ff13162e16cfa1cbb76f8c43ff46d8d7802cf"
+      },
+      "shard": 10,
+      "validated": true
+    },
+    {
+      "complete": true,
+      "completed_games": 336,
+      "planned_games": 336,
+      "result": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-11/result.json",
+        "sha256": "b675a159b6158f45e1f8063d8f49ea01fe667d05f451bfdcf37be3f9966c0230"
+      },
+      "shard": 11,
+      "validated": true
+    }
+  ],
+  "gate_shards_planned": 12,
+  "metadata_recovered_shards": [
+    3
+  ],
+  "new_gameplay_games": 5568,
+  "observed_epoch": 1795879285.803937,
+  "openers": "originalG8",
+  "owned_child_alive": false,
+  "promotion": false,
+  "remaining_development_seconds": 214.3190598487854,
+  "remaining_gate_seconds": 171.98984837532043,
+  "resource_seconds": 3732.513468503952,
+  "selected_passes": 12,
+  "selection_status": "selected",
+  "stage": "gate-failed",
+  "strength_qualified": false,
+  "supervisor_alive": true,
+  "training_updates": 0,
+  "weights_updated": 0
+}

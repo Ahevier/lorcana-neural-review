@@ -1,0 +1,18 @@
+{
+  "automatic_long_run": false,
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-r6-090-fixed-selection/command.json",
+    "sha256": "f4dfb20b1c6f61b95fa6d69797e32c41da5ae05db4012f1b4513a812b39499f8"
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "format": "lorcana-frozen-critic-selection-wrapper/1",
+  "gameplay_strength_claim": false,
+  "promotion": false,
+  "selected_passes": 12,
+  "selection": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/analysis/selected-candidate.json",
+    "sha256": "bc323a80224c76cf6498eee8b75b1d3b89677eab3553afd7a316bcd8e820f417"
+  },
+  "status": "selected"
+}

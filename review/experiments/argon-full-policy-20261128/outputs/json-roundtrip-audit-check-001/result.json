@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "1dee83d938d1509da69d635f7e8225778969fcf214bab830aeb19727c6597ce1",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/commands/r2-032-json-roundtrip-audit.json",
+  "command_sha256": "58adc2a2914f040d5da705f053a94bcc33cb8ac04c5bf804c09e0531c49ce670",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "all-row-json-roundtrip-audit-only"
+}

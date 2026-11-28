@@ -1,0 +1,453 @@
+{
+  "action": {
+    "after_frame": 127,
+    "before_frame": 126,
+    "card": "Pete - Ghost of Christmas Future",
+    "kind": "quest",
+    "label": "quest with Pete - Ghost of Christmas Future",
+    "legal_count": 11,
+    "legal_index": 7,
+    "player": 0,
+    "ply": 126
+  },
+  "case_id": "arp28-193280000060-126",
+  "chosen_quest_card": "Pete - Ghost of Christmas Future",
+  "format": "lorcana-frozen-critic-proof-replay-prepared/1",
+  "frames": [
+    {
+      "active": 0,
+      "actor": 0,
+      "board": [
+        {
+          "at": 255,
+          "card": "Mickey Mouse - Detective",
+          "cost": 3,
+          "damage": 0,
+          "display_index": 0,
+          "drying": true,
+          "entity": 16,
+          "exerted": false,
+          "lore": 1,
+          "name": "Mickey Mouse - Detective",
+          "player": 1,
+          "slot": 0,
+          "strength": 1,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 3
+        },
+        {
+          "at": 255,
+          "card": "Powerline - Taking the Stage",
+          "cost": 2,
+          "damage": 0,
+          "display_index": 1,
+          "drying": false,
+          "entity": 1,
+          "exerted": true,
+          "lore": 1,
+          "name": "Powerline - Taking the Stage",
+          "player": 0,
+          "slot": 1,
+          "strength": 3,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 2
+        },
+        {
+          "at": 255,
+          "card": "Pete - Ghost of Christmas Future",
+          "cost": 5,
+          "damage": 0,
+          "display_index": 2,
+          "drying": false,
+          "entity": 15,
+          "exerted": false,
+          "lore": 1,
+          "name": "Pete - Ghost of Christmas Future",
+          "player": 0,
+          "slot": 2,
+          "strength": 5,
+          "type": "Character",
+          "under_count": 1,
+          "willpower": 5
+        },
+        {
+          "at": 255,
+          "card": "Tod - Clever Fox",
+          "cost": 3,
+          "damage": 0,
+          "display_index": 4,
+          "drying": false,
+          "entity": 14,
+          "exerted": true,
+          "lore": 1,
+          "name": "Tod - Clever Fox",
+          "player": 1,
+          "slot": 4,
+          "strength": 1,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 2
+        }
+      ],
+      "hand": [
+        {
+          "card": "Grab Your Bow",
+          "cost": 5,
+          "inkable": false,
+          "name": "Grab Your Bow"
+        },
+        {
+          "card": "Let It Go",
+          "cost": 5,
+          "inkable": true,
+          "name": "Let It Go"
+        },
+        {
+          "card": "Red Alert",
+          "cost": 4,
+          "inkable": true,
+          "name": "Red Alert"
+        }
+      ],
+      "id": "frame-126",
+      "ink": [
+        {
+          "ready": 11,
+          "total": 11
+        },
+        {
+          "ready": 8,
+          "total": 12
+        }
+      ],
+      "lore": [
+        19,
+        7
+      ],
+      "note": "Exact legal replay; opposing hidden hand and deck order are redacted.",
+      "opponent_hand_count": 0,
+      "player": 0,
+      "players": [
+        {
+          "deck_count": 34,
+          "discard": [
+            "Dig a Little Deeper",
+            "Pete - Ghost of Christmas Future",
+            "Powerline - Musical Superstar",
+            "Lady Tremaine - Sinister Socialite",
+            "Red Alert",
+            "Lady Tremaine - Sinister Socialite",
+            "What Else Can I Do?",
+            "Scrooge McDuck - Ebenezer Scrooge",
+            "Be King Undisputed"
+          ],
+          "hand_count": 3,
+          "ink_ready": 11,
+          "ink_total": 11,
+          "lore": 19,
+          "player": 0
+        },
+        {
+          "deck_count": 37,
+          "discard": [
+            "Under the Sea",
+            "Strike a Good Match",
+            "Winifred - Exasperated Elephant",
+            "Hades - Infernal Schemer",
+            "Scuttle - Birdbrained",
+            "Ursula - Deal Maker",
+            "Mickey Mouse - Detective",
+            "Under the Sea",
+            "Hades - Meticulous Schemer"
+          ],
+          "hand_count": 0,
+          "ink_ready": 8,
+          "ink_total": 12,
+          "lore": 7,
+          "player": 1
+        }
+      ],
+      "ply": 126,
+      "turn": 21
+    },
+    {
+      "active": 0,
+      "actor": 0,
+      "board": [
+        {
+          "at": 255,
+          "card": "Mickey Mouse - Detective",
+          "cost": 3,
+          "damage": 0,
+          "display_index": 0,
+          "drying": true,
+          "entity": 16,
+          "exerted": false,
+          "lore": 1,
+          "name": "Mickey Mouse - Detective",
+          "player": 1,
+          "slot": 0,
+          "strength": 1,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 3
+        },
+        {
+          "at": 255,
+          "card": "Powerline - Taking the Stage",
+          "cost": 2,
+          "damage": 0,
+          "display_index": 1,
+          "drying": false,
+          "entity": 1,
+          "exerted": true,
+          "lore": 1,
+          "name": "Powerline - Taking the Stage",
+          "player": 0,
+          "slot": 1,
+          "strength": 3,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 2
+        },
+        {
+          "at": 255,
+          "card": "Pete - Ghost of Christmas Future",
+          "cost": 5,
+          "damage": 0,
+          "display_index": 2,
+          "drying": false,
+          "entity": 15,
+          "exerted": true,
+          "lore": 1,
+          "name": "Pete - Ghost of Christmas Future",
+          "player": 0,
+          "slot": 2,
+          "strength": 5,
+          "type": "Character",
+          "under_count": 1,
+          "willpower": 5
+        },
+        {
+          "at": 255,
+          "card": "Tod - Clever Fox",
+          "cost": 3,
+          "damage": 0,
+          "display_index": 4,
+          "drying": false,
+          "entity": 14,
+          "exerted": true,
+          "lore": 1,
+          "name": "Tod - Clever Fox",
+          "player": 1,
+          "slot": 4,
+          "strength": 1,
+          "type": "Character",
+          "under_count": 0,
+          "willpower": 2
+        }
+      ],
+      "hand": [
+        {
+          "card": "Grab Your Bow",
+          "cost": 5,
+          "inkable": false,
+          "name": "Grab Your Bow"
+        },
+        {
+          "card": "Let It Go",
+          "cost": 5,
+          "inkable": true,
+          "name": "Let It Go"
+        },
+        {
+          "card": "Red Alert",
+          "cost": 4,
+          "inkable": true,
+          "name": "Red Alert"
+        }
+      ],
+      "id": "frame-127",
+      "ink": [
+        {
+          "ready": 11,
+          "total": 11
+        },
+        {
+          "ready": 8,
+          "total": 12
+        }
+      ],
+      "lore": [
+        20,
+        7
+      ],
+      "note": "Exact legal replay; opposing hidden hand and deck order are redacted.",
+      "opponent_hand_count": 0,
+      "player": 0,
+      "players": [
+        {
+          "deck_count": 34,
+          "discard": [
+            "Dig a Little Deeper",
+            "Pete - Ghost of Christmas Future",
+            "Powerline - Musical Superstar",
+            "Lady Tremaine - Sinister Socialite",
+            "Red Alert",
+            "Lady Tremaine - Sinister Socialite",
+            "What Else Can I Do?",
+            "Scrooge McDuck - Ebenezer Scrooge",
+            "Be King Undisputed"
+          ],
+          "hand_count": 3,
+          "ink_ready": 11,
+          "ink_total": 11,
+          "lore": 20,
+          "player": 0
+        },
+        {
+          "deck_count": 37,
+          "discard": [
+            "Under the Sea",
+            "Strike a Good Match",
+            "Winifred - Exasperated Elephant",
+            "Hades - Infernal Schemer",
+            "Scuttle - Birdbrained",
+            "Ursula - Deal Maker",
+            "Mickey Mouse - Detective",
+            "Under the Sea",
+            "Hades - Meticulous Schemer"
+          ],
+          "hand_count": 0,
+          "ink_ready": 8,
+          "ink_total": 12,
+          "lore": 7,
+          "player": 1
+        }
+      ],
+      "ply": 127,
+      "turn": 21
+    }
+  ],
+  "gameplay_strength_claim": false,
+  "learned_combo_claim": false,
+  "limitations": [
+    "Fixed development diagnostic used in checkpoint selection; not an independent strength test.",
+    "Stored comparison is unguarded 64-simulation search with identical original G8 critic/openers, not a raw-network-only comparison.",
+    "Both guarded players already select the same certified finishing quest; this example establishes no additional deployed win.",
+    "The known certified set is sufficient, not an exhaustive set of every possible winning root.",
+    "Any rendered continuation must be the unchanged original source game, never an invented candidate continuation.",
+    "No learned-combo or general gameplay-strength claim follows from this one position.",
+    "Card name, board and final quest outcome remain unrendered until the unchanged model-free helper is approved and legally replays the source on Air."
+  ],
+  "live_publication": false,
+  "raw_network_improvement_claim": false,
+  "recorded_probe_comparison": {
+    "candidate_pass12_with_original_g8_critic": {
+      "guard": {
+        "original_pick": 7,
+        "original_pick_visits": 51,
+        "policy_target": "one_hot_certified_finishing_quest_v1",
+        "proof_kind": "finishing_quest",
+        "proof_nodes": 0,
+        "search_winning_visits": 51,
+        "selected_pick": 7,
+        "sequence": [],
+        "winning_indices": [
+          7
+        ]
+      },
+      "guarded_search": {
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      },
+      "unguarded_search": {
+        "chosen_root_visits": 51,
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      }
+    },
+    "certificate_kind": "finishing_quest",
+    "certificate_status": "deterministically_recertified_win_set",
+    "g8": {
+      "guard": {
+        "original_pick": 10,
+        "original_pick_visits": 6,
+        "policy_target": "one_hot_certified_finishing_quest_v1",
+        "proof_kind": "finishing_quest",
+        "proof_nodes": 0,
+        "search_winning_visits": 6,
+        "selected_pick": 7,
+        "sequence": [],
+        "winning_indices": [
+          7
+        ]
+      },
+      "guarded_search": {
+        "in_known_certified_set": true,
+        "legal_index": 7,
+        "move": "Quest(2)"
+      },
+      "unguarded_search": {
+        "chosen_root_visits": 6,
+        "in_known_certified_set": false,
+        "legal_index": 10,
+        "move": "EndTurn"
+      }
+    },
+    "guarded_both_choose_the_same_certified_finish": true,
+    "known_certified_root_indices": [
+      7
+    ]
+  },
+  "replay_scope": "original_source_development_diagnostic",
+  "run": "argon-frozen-critic-20261128",
+  "scope": "fixed_development_diagnostic",
+  "settings": {
+    "cpuct": 0.75,
+    "critic": "originalG8",
+    "fpu": 0.20000000298023224,
+    "guard_depth": 32,
+    "guard_nodes": 1024,
+    "guard_version": "certified-winning-turn/2",
+    "known_worlds": 1,
+    "mulligan": "originalG8 value:4,4,32",
+    "noise": false,
+    "per_case_seed": 98080000000,
+    "sims": 64,
+    "temperature_moves": 0
+  },
+  "source": {
+    "engine": {
+      "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": false,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "game": 193280000060,
+    "original_source": {
+      "actual_played_legal_index": 7,
+      "game_file": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/games-01.jsonl",
+        "sha256": "1e04a9252fce8a0f82c78740ba40eebe67d4fcf7ebae255a23851aca61608f10"
+      },
+      "source_line": 17,
+      "tasks": {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/tasks.jsonl",
+        "sha256": "646854ab8516c6385bbb1476b8c171019c09a7ddcb8d68b4fe130332baa9e7b6"
+      },
+      "trajectory_actor": "original G8 source game, not an R6 candidate match"
+    },
+    "player": 0,
+    "ply": 126,
+    "record_sha256": "e4597b411a08828907aa9c9a1fcd6a8a3497a68db017bdfafe3ae7d80e8fe3b6",
+    "replay_verified": true,
+    "task_sha256": "d2fbaf2b752193468d8a0cb09035a75503aeb6ecaef24a5e97adf99d275157f3"
+  },
+  "title": "Taking the available finishing quest before the guard"
+}

@@ -1,0 +1,37 @@
+@prefix ll: <https://example.org/lorcana-lab/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ll:Card a rdfs:Class .
+ll:Effect a rdfs:Class .
+ll:Event a rdfs:Class .
+ll:Operation a rdfs:Class .
+ll:Condition a rdfs:Class .
+ll:Restriction a rdfs:Class .
+ll:Cost a rdfs:Class .
+ll:InteractionCandidate a rdfs:Class .
+ll:hasEffect a rdf:Property ; rdfs:domain ll:Card ; rdfs:range ll:Effect .
+ll:trigger a rdf:Property ; rdfs:domain ll:Effect ; rdfs:range ll:Event .
+ll:hasOperation a rdf:Property ; rdfs:domain ll:Effect ; rdfs:range ll:Operation .
+ll:requires a rdf:Property ; rdfs:domain ll:Effect ; rdfs:range ll:Condition .
+ll:restricts a rdf:Property ; rdfs:domain ll:Effect ; rdfs:range ll:Restriction .
+ll:hasCost a rdf:Property ; rdfs:domain ll:Effect ; rdfs:range ll:Cost .
+ll:connectsEffect a rdf:Property ; rdfs:domain ll:InteractionCandidate ; rdfs:range ll:Effect .
+ll:sourceText a rdf:Property ; rdfs:range xsd:string .
+ll:modelStatus a rdf:Property ; rdfs:range xsd:string .
+ll:inkCost a rdf:Property ; rdfs:domain ll:Card ; rdfs:range xsd:integer .
+ll:color a rdf:Property ; rdfs:domain ll:Card ; rdfs:range xsd:string .
+ll:description a rdf:Property ; rdfs:range xsd:string .
+ll:emits a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range ll:Event .
+ll:kind a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:string .
+ll:target a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:string .
+ll:amount a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:integer .
+ll:from_zone a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:string .
+ll:to_zone a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:string .
+ll:recipient a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:string .
+ll:optional a rdf:Property ; rdfs:domain ll:Operation ; rdfs:range xsd:boolean .
+ll:ExecutableCard a rdfs:Class ; rdfs:subClassOf ll:Card .
+ll:ExecutableCatalog a rdfs:Class .
+ll:program a rdf:Property ; rdfs:domain ll:ExecutableCard ; rdfs:range rdf:JSON .
+ll:manifest a rdf:Property ; rdfs:domain ll:ExecutableCatalog ; rdfs:range rdf:JSON .

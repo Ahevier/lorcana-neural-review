@@ -1551,10 +1551,17 @@ impl<'a> Search<'a> {
             let PilotNet::Card(actor) = self.net else {
                 return Err("a separate value network requires a CardNet actor".into());
             };
-            if delegate.moves_version() != actor.moves_version()
+            // V6 changes only the actor's move contract. Its observation is
+            // deliberately unchanged, so the accepted V4 G8 value model can
+            // remain frozen while the new policy learns the richer actions.
+            let compatible_moves = delegate.moves_version() == actor.moves_version()
+                || (actor.moves_version() == crate::cardnet::MOVES_V6 && delegate.moves_version() == MOVES_V4);
+            if !compatible_moves
                 || delegate.graph_sha256 != actor.graph_sha256
-                || delegate.encoder().schema_id() != actor.encoder().schema_id() {
-                return Err("value CardNet must share the actor's move version, card graph and encoder schema".into());
+                || delegate.encoder().schema_id() != actor.encoder().schema_id()
+                || delegate.cfg.n_scalars != actor.cfg.n_scalars
+                || delegate.cfg.n_kinds != actor.cfg.n_kinds {
+                return Err("value CardNet must share the actor's observation, graph and encoder schema; moves must match or be a V6 actor with a frozen V4 delegate".into());
             }
         }
         self.value_card_net = delegate;
@@ -1593,23 +1600,31 @@ impl<'a> Search<'a> {
                 v
             }
         };
+        let distinct_critic = self.value_card_net.is_some_and(|critic|
+            !matches!(self.net, PilotNet::Card(actor) if std::ptr::eq(actor, critic)));
         let v = if let Some(critic) = self.value_card_net {
+            if matches!(self.net, PilotNet::Card(actor) if std::ptr::eq(actor, critic)) {
+                // Collection often explicitly delegates G8's value to the same
+                // immutable G8 instance. Its value was just computed above;
+                // avoid a second observation and full network evaluation.
+                v
+            } else {
             // Do not change actor logits, its workspace/cache, the search's
             // state, or any RNG. The critic gets no extra referee information.
             critic.observer.observe_into(st, me, &mut self.value_card.obs);
             self.timing.observe_ns += lap.next();
-            match legal {
-                Some(l) => critic.moves_into(st, me, l, &mut self.value_card),
-                None => self.value_card.n_moves = 0,
-            }
+            // The critic's value depends only on the observation. Encoding its
+            // legal moves and computing policy logits would be discarded work.
+            self.value_card.n_moves = 0;
             self.timing.moves_ns += lap.next();
             let value = critic.eval_work(&mut self.value_card, &mut self.value_logits);
             self.timing.eval_ns += lap.next();
             value
+            }
         } else { v };
         if self.timing.on {
             self.timing.calls += 1;
-            self.timing.calls += u64::from(self.value_card_net.is_some());
+            self.timing.calls += u64::from(distinct_critic);
         }
         v
     }
@@ -2271,10 +2286,14 @@ impl<'a> AzPilot<'a> {
             let PilotNet::Card(main) = self.search.net else {
                 return Err("a separate mulligan network currently requires a CardNet main pilot".into());
             };
-            if delegate.moves_version() != main.moves_version()
+            let compatible_moves = delegate.moves_version() == main.moves_version()
+                || (main.moves_version() == crate::cardnet::MOVES_V6 && delegate.moves_version() == MOVES_V4);
+            if !compatible_moves
                 || delegate.graph_sha256 != main.graph_sha256
-                || delegate.encoder().schema_id() != main.encoder().schema_id() {
-                return Err("mulligan CardNet must share the main pilot's move version, card graph and encoder schema".into());
+                || delegate.encoder().schema_id() != main.encoder().schema_id()
+                || delegate.cfg.n_scalars != main.cfg.n_scalars
+                || delegate.cfg.n_kinds != main.cfg.n_kinds {
+                return Err("mulligan CardNet must share the main pilot's observation, graph and encoder schema; moves must match or be a V6 actor with a frozen V4 delegate".into());
             }
         }
         self.mulligan_card_net = delegate;
@@ -3046,6 +3065,32 @@ mod tests {
             assert_eq!(plain.card_decisions,frozen.card_decisions);
             let (mut a,mut b)=(plain.rng,frozen.rng);let(mut x,mut y)=(plain.search.order,frozen.search.order);
             for _ in 0..8 {assert_eq!(a.next_u64(),b.next_u64());assert_eq!(x.next_u64(),y.next_u64());}
+        }
+    }
+
+    #[test]
+    fn identical_critic_fast_path_preserves_guarded_choices_records_and_rng() {
+        let enc = Encoder::v4(); let tokens = crate::cardnet::tokens::CardTokens::builtin();
+        let cp = mulligan_test_cardnet(&enc, &tokens, 3, false);
+        let cfg = AzConfig { sims: 16, dirichlet_eps: 0.0, ..AzConfig::default() };
+        for (i, g) in frozen_critic_positions().iter().enumerate() {
+            let legal = g.legal();
+            let mut plain = AzPilot::card(&cp, cfg, 400 + i as u64);
+            let mut delegated = AzPilot::card(&cp, cfg, 400 + i as u64);
+            for p in [&mut plain, &mut delegated] {
+                p.immediate_win_guard = true;
+                p.record = true;
+                p.record_all_card_actions = true;
+                p.search.timing.on = true;
+            }
+            delegated.set_value_card_net(Some(&cp)).unwrap();
+            assert_eq!(plain.choose(g, g.to_move(), legal.as_slice()), delegated.choose(g, g.to_move(), legal.as_slice()));
+            assert_eq!(plain.card_decisions, delegated.card_decisions);
+            assert_eq!(plain.search.timing.calls, delegated.search.timing.calls);
+            assert_eq!(serde_json::to_value(&plain.last_immediate_win).unwrap(), serde_json::to_value(&delegated.last_immediate_win).unwrap());
+            let (mut a, mut b) = (plain.rng, delegated.rng);
+            let (mut x, mut y) = (plain.search.order, delegated.search.order);
+            for _ in 0..8 { assert_eq!(a.next_u64(), b.next_u64()); assert_eq!(x.next_u64(), y.next_u64()); }
         }
     }
 

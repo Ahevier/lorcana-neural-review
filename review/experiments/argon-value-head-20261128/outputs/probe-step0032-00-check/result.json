@@ -1,0 +1,12 @@
+{
+  "automatic_long_run": false,
+  "binary_sha256": "3705ec95645efa1834cdc1a97da72aae82265538c2d19cb822c61df59101499c",
+  "command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/prepared-requests/r4-009-probe-step0032/command.json",
+  "command_sha256": "05b41403233226aec54fd4d414e77cca6790e1e1383a6ef35021a86af79ed282",
+  "complete": true,
+  "deck_mutations": false,
+  "deck_search": false,
+  "format": "lorcana-argon-native-stage/1",
+  "promotion": false,
+  "stage": "r4-009-probe-step0032"
+}

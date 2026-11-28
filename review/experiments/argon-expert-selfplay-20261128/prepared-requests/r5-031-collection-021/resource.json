@@ -1,0 +1,9 @@
+{
+  "category": "collection",
+  "collection_cap_seconds": 3600,
+  "format": "lorcana-expert-resource-job/1",
+  "global_cap_seconds": 10800,
+  "job_id": "r5-031-collection-021",
+  "max_seconds": 150,
+  "native_max_seconds": 120
+}

@@ -1,0 +1,46 @@
+{
+  "automatic_long_run": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "expected_sampling": {
+    "batch": 128,
+    "development_by_kind": {
+      "full_teacher": 7808,
+      "proof": 141
+    },
+    "development_records": 7949,
+    "expected_draws_by_kind_at_maximum": {
+      "full_teacher": 128461.53911958652,
+      "proof": 2610.4608804134737
+    },
+    "expected_draws_per_training_record": 5.83995722687578,
+    "expected_never_drawn_training_records_at_maximum": 65.28036262060047,
+    "interpretation": "expectations at maximum budget, not actual draws; fitter reports actual draw counts and may stop sooner",
+    "maximum_optimizer_updates": 1024,
+    "maximum_training_draws": 131072,
+    "sampling": "uniform over all training-state records with replacement; no cohort oversampling",
+    "training_by_kind": {
+      "full_teacher": 21997,
+      "proof": 447
+    },
+    "training_records": 22444
+  },
+  "format": "lorcana-head-only-prepared-learning-request/1",
+  "launch_argv": [
+    "/Users/alexhevier/.local/share/lorcana-python/3.13.3/bin/python3.13",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/jobs/launch.py",
+    "--request",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-004-bounded-head-only-fit/request.json"
+  ],
+  "launched": false,
+  "native_command_sha256": "d5c2fd252d44663bd118f04c8ae06585da39d401a90dbffe6e23e7ff2701b927",
+  "native_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001",
+  "operator_added_immutable_inputs": "preserve original audited R2 assembly/model/source provenance plus R3 build/interface/source proofs; no argv or objective change",
+  "prepared": true,
+  "promotion": false,
+  "queued": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-004-bounded-head-only-fit/request.json",
+  "request_sha256": "1dadf7b954439c831bc411f1c179253ae035ed801663b377d4b5ba548ff43e29",
+  "stage": "fit",
+  "wrapper_output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001-check"
+}

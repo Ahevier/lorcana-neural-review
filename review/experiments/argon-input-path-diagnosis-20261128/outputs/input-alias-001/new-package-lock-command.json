@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/cargo",
+    "generate-lockfile",
+    "--offline",
+    "--manifest-path",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-input-path-diagnosis-20261128/build-workspace-001/Cargo.toml"
+  ],
+  "deadline_epoch": 1795888627.606668,
+  "independent_caffeinate": false,
+  "job_id": "r8-007-input-alias-diagnostic",
+  "native_inherits_supervisor_group": true,
+  "native_pid": 54238,
+  "process_group": 54225,
+  "service_id": "fddf8aae55904292b70443e5ee8d07d8",
+  "wrapper_pid": 54225
+}

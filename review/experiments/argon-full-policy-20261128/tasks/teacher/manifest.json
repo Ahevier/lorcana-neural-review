@@ -1,0 +1,31 @@
+{
+  "deals": 96,
+  "deck_mutations": false,
+  "evaluation_games": 384,
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/tasks/teacher/all.jsonl",
+  "pair_player_game_appearances": {
+    "Amber/Amethyst": 32,
+    "Amber/Emerald": 32,
+    "Amber/Ruby": 32,
+    "Amber/Steel": 32,
+    "Amethyst/Ruby": 32,
+    "Amethyst/Sapphire": 32,
+    "Amethyst/Steel": 32,
+    "Emerald/Ruby": 32,
+    "Emerald/Sapphire": 32,
+    "Emerald/Steel": 32,
+    "Ruby/Sapphire": 32,
+    "Sapphire/Steel": 32
+  },
+  "role": "promotion_gate",
+  "sample_seed": "argon-full-policy:teacher-001",
+  "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+  "seed_range": [
+    98150000000,
+    98150000095
+  ],
+  "selfplay_games": 192,
+  "sha256": "299c3d6e10e449c0e30ae93f7bddfe92362edff1029a416ecbf695052e8eb6cd",
+  "source_lists": 154,
+  "tasks": 192
+}

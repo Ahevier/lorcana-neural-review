@@ -124,7 +124,8 @@ impl<'a> CardNetPilot<'a> {
         if cfg.n_kinds != az::KINDS {
             return Err(format!("the network reads {} move kinds, the move codes have {}", cfg.n_kinds, az::KINDS));
         }
-        let preview = if cfg.move_nums == move_nums(false) {
+        let preview = if cfg.move_nums == crate::cardnet::move_nums_v6() { false
+        } else if cfg.move_nums == move_nums(false) {
             false
         } else if cfg.move_nums == move_nums(true) {
             true
@@ -152,6 +153,7 @@ impl<'a> CardNetPilot<'a> {
 
     /// The move-code version the network's moves are made from: 4, or 5 with the effect preview.
     pub fn moves_version(&self) -> u8 {
+        if self.cfg.moves_version() == crate::cardnet::MOVES_V6 { return crate::cardnet::MOVES_V6; }
         if self.preview {
             MOVES_V5
         } else {
@@ -163,17 +165,19 @@ impl<'a> CardNetPilot<'a> {
     /// exactly `Observer::moves_of`'s `MoveObs`, in `legal`'s order, with the work space's buffers reused. Version 5's
     /// preview is made on `g`, so `g` must be the searched copy (re-dealt for `me`).
     pub fn moves_into(&self, g: &Game, me: u8, legal: &[Move], w: &mut CardWork) {
-        az::move_codes_with_slots(g, me, self.encoder(), legal, self.moves_version(), &mut w.codes, &mut w.slots);
+        let version = self.moves_version();
+        az::move_codes_with_slots(g, me, self.encoder(), legal, if version == crate::cardnet::MOVES_V6 { MOVES_V4 } else { version }, &mut w.codes, &mut w.slots);
         let index = self.observer.entity_index(g, me);
         let entity = |s: Option<u8>| s.map_or(NO_ENTITY, |s| index[s as usize]);
-        let nums = move_nums(self.preview);
+        let nums = self.cfg.move_nums;
         while w.moves.len() < legal.len() {
             w.moves.push(MoveObs { kind: 0, cards: [NO_CARD; MOVE_CARDS], actor: NO_ENTITY, target: NO_ENTITY, nums: Vec::with_capacity(nums) });
         }
-        for (m, (c, &(actor, target))) in w.moves.iter_mut().zip(w.codes.iter().zip(&w.slots)) {
+        for (&mv, (m, (c, &(actor, target)))) in legal.iter().zip(w.moves.iter_mut().zip(w.codes.iter().zip(&w.slots))) {
             self.observer.move_obs_into(c, self.preview, m);
             m.actor = entity(actor);
             m.target = entity(target);
+            if version == crate::cardnet::MOVES_V6 { self.observer.augment_move_v6(g, mv, c, &index, m); }
         }
         w.n_moves = legal.len();
     }
@@ -199,7 +203,7 @@ impl<'a> CardNetPilot<'a> {
     pub fn decision(&self, seen: &Game, me: u8, legal: &[Move], order: &[usize], visits: &[u32], root_value: f32) -> CardDecision {
         let obs = self.observer.observe(seen, me);
         let mut all: Vec<(MoveCode, MoveObs)> = Vec::with_capacity(legal.len());
-        self.observer.moves_of(seen, me, legal, self.preview, &mut all);
+        self.observer.moves_of_version(seen, me, legal, self.moves_version(), &mut all);
         CardDecision {
             ply: 0,
             legal: legal.len().min(usize::from(u16::MAX)) as u16,

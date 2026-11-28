@@ -1,0 +1,31 @@
+{
+  "bank": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/data/bank-train.json",
+    "sha256": "7556db367a0474feb690320035463c060f7609fb9171959b526727a83ee9a557"
+  },
+  "complete": true,
+  "format": "lorcana-r8-air-task-byte-check/1",
+  "generator": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/prepare_fixed_tasks.py",
+    "sha256": "73edfebd733ac290c60410e77f031f88f6e36c6f986d49129832e5686dfe3398"
+  },
+  "model_execution": false,
+  "new_games": 0,
+  "overlap_report_sha256": "adc6c29df4573e779ce38d8b2caf881234740091414d5e5b7664a9b1d3f4532a",
+  "phases": [
+    {
+      "deals": 1008,
+      "evaluation_games": 4032,
+      "phase": "gate",
+      "regenerated_sha256": "b2cca450845a1757eb4d82efabd6bee1fc25082affd27d797fdd872bf3880117",
+      "sha256": "b2cca450845a1757eb4d82efabd6bee1fc25082affd27d797fdd872bf3880117"
+    },
+    {
+      "deals": 1008,
+      "evaluation_games": 4032,
+      "phase": "confirmation",
+      "regenerated_sha256": "66a4dd8517b008e0ecd0ff1bbeb4e5fdbd08e11dcf854e808e1c15a5847d7311",
+      "sha256": "66a4dd8517b008e0ecd0ff1bbeb4e5fdbd08e11dcf854e808e1c15a5847d7311"
+    }
+  ]
+}

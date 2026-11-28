@@ -1,0 +1,16 @@
+[package]
+name = "cardnet-input-path-diagnosis"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+lorcana-engine = { path = "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/engine" }
+lorcana-planner = { path = "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/argon-full-policy-20261128/crates/planner" }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 16

@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "passed": true,
+  "tests": {
+    "readers": 26,
+    "proof-draft": 1
+  },
+  "js_parse": true,
+  "new_games": 0,
+  "model_execution": false
+}

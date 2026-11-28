@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "diagnostic_only": true,
+  "games": 384,
+  "wins": 199,
+  "draws": 0,
+  "losses": 185,
+  "score": 0.5182291666666666,
+  "interval95": [
+    0.4789890812284512,
+    0.5574692521048821
+  ],
+  "new_games_generated": false
+}

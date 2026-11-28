@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "games": 288,
+  "records": 30393,
+  "kinds": {
+    "anchor": 29470,
+    "verified_teacher": 335,
+    "proof": 588
+  },
+  "splits": {
+    "training/anchor": 21745,
+    "training/verified_teacher": 252,
+    "training/proof": 447,
+    "development/anchor": 7725,
+    "development/proof": 141,
+    "development/verified_teacher": 83
+  },
+  "policy_updates": 0,
+  "deck_mutations": false,
+  "deck_search": false
+}

@@ -1,0 +1,45 @@
+{
+  "actual_smoke_kinds": {
+    "forced_single": 31,
+    "proof": 3,
+    "searched": 160
+  },
+  "actual_smoke_records_validated": 194,
+  "complete": true,
+  "model_execution": false,
+  "new_games": 0,
+  "passed": true,
+  "promotion": false,
+  "source_files": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/aggregate_expert.py",
+      "sha256": "eb47910a13c054500799b5d8067222024776926edf39f7d1f38f4898638f461f"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/jobs/fit_expert.py",
+      "sha256": "656406479b4914ee941c18ac9bc7b828bf471b14bd9c7c77f6658dc005790f93"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/jobs/collect_learning_examples.py",
+      "sha256": "ef63ef6e3c070c54fc819f5975d0e6efa7f1fe78879c9ff7f10e49aa1353b004"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/run.json",
+      "sha256": "95a875920f9afae357d57e4a527946cd0025438624ad568694c6e1ded319e724"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/summary.json",
+      "sha256": "ed5190e10c8c71b612d5262a1cda174071027c0d503c3e22b876b3871a8ffa20"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/games-00.jsonl",
+      "sha256": "9303ae46ec6900632783cd633436ac42c61c19d4bc9a814b0ccedb11abcc3382"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/smoke-001/obs-00.cnr",
+      "sha256": "1d6057196fd385ecf4a0f232819fdb06fc8fadb66347459f791f121ea214d2db"
+    }
+  ],
+  "tests": 14,
+  "training_updates": 0
+}

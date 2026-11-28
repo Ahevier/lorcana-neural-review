@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/proof-replay-001/helper-approval.json",
+    "sha256": "3e96e61c3a4b037127f9bd655aeb8f8a327f07bf011a6d29d1c1faf176760fe4"
+  },
+  "cargo_lock": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/reporting/replay_tool/Cargo.lock",
+    "sha256": "b74032b8035df3c565c93131cc4170831bfe1538291457490d76440cb32911e0"
+  },
+  "cargo_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/reporting/replay_tool/Cargo.toml",
+    "sha256": "a476bf613d271b10dbf3d9587acdcf6b317f02245fdeab5d4901178e0868dcf9"
+  },
+  "case_id": "arp28-193280000060-126",
+  "chosen_quest_card": "Pete - Ghost of Christmas Future",
+  "complete": true,
+  "core_coverage": 770,
+  "core_runtime_binding": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/inputs/core-runtime-binding.json",
+    "sha256": "0851e06aed8c988b735bb8e39fa4782fc4ef9e5b597f9a2d02f57a18cc12cb85"
+  },
+  "engine": {
+    "commit": "c8d4d4ab113e85fdf4c1246c605a494d916ab531",
+    "crate": "lorcana-planner 0.1.0",
+    "dirty": false,
+    "profile": "release (opt-level 3)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "frames": 2,
+  "helper": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/replay-tool-target/release/concept-replay-report",
+    "sha256": "a2b3cd0ddaba5933ad304b01ec7e35a70f1ead9dfcbfc1952bc63011166f2b10"
+  },
+  "helper_source": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/reporting/replay_tool/src/main.rs",
+    "sha256": "a364009138dd8965f0bb3ff866f2ea68a012378758807e84001c025f8561c6dc"
+  },
+  "live_publication": false,
+  "model_execution": false,
+  "new_games": 0,
+  "prepared_example": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/proof-replay-001/prepared-example.json",
+    "sha256": "60171fc944260abc2a8cb42beda5a1ef782e512a94650fabad42bd861f96dfae"
+  },
+  "promotion": false,
+  "replay_command": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/replay-tool-target/release/concept-replay-report",
+    "--tasks",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/proof-replay-001/tasks.jsonl",
+    "--records",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/proof-replay-001/records.jsonl",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/reporting/proof-replay-001/raw-traces.jsonl"
+  ],
+  "search": false,
+  "training_updates": 0
+}

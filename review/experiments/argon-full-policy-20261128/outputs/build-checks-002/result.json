@@ -1,0 +1,35 @@
+{
+  "binaries": {
+    "chain_full_policy_data": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/bin/chain_full_policy_data",
+      "sha256": "2d8e4d16e9776a66ae16337c362e5084b0b81836e385c549a4a66191179e4171"
+    },
+    "chain_full_policy_fit": {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/bin/chain_full_policy_fit",
+      "sha256": "7ff7e4c2ddfe731e951f62125a3deafc53d163d90b8977596c4e71cb9ff1c160"
+    }
+  },
+  "complete": true,
+  "deck_mutations": false,
+  "frozen_gameplay_runtime": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games",
+  "javascript_syntax": {
+    "app.js": "parsed only; no execution",
+    "chain.js": "parsed only; no execution",
+    "transfer.js": "parsed only; no execution"
+  },
+  "labels_started": false,
+  "native_tests_passed": 23,
+  "observer": {
+    "passed": true,
+    "seconds": 0.219,
+    "tests": 68
+  },
+  "promotion": false,
+  "source_manifest_sha256": "682b22700e13399602baab0c70c5129f1eb1f35e016c77772eb1638dbd372918",
+  "support": {
+    "passed": true,
+    "seconds": 0.385,
+    "tests": 40
+  },
+  "training_started": false
+}

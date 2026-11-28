@@ -1,0 +1,57 @@
+{
+  "binary_sha256": "df27f95f907308136f83316f5c0716caa3096dd46aab3647aa2903e2f2e58318",
+  "deck_mutations": false,
+  "expected_sampling": {
+    "batch": 128,
+    "development_by_kind": {
+      "full_teacher": 7808,
+      "proof": 141
+    },
+    "development_records": 7949,
+    "expected_draws_by_kind_at_maximum": {
+      "full_teacher": 128461.53911958652,
+      "proof": 2610.4608804134737
+    },
+    "expected_draws_per_training_record": 5.83995722687578,
+    "expected_never_drawn_training_records_at_maximum": 65.28036262060047,
+    "interpretation": "expectations at maximum budget, not actual draws; fitter reports actual draw counts and may stop sooner",
+    "maximum_optimizer_updates": 1024,
+    "maximum_training_draws": 131072,
+    "sampling": "uniform over all training-state records with replacement; no cohort oversampling",
+    "training_by_kind": {
+      "full_teacher": 21997,
+      "proof": 447
+    },
+    "training_records": 22444
+  },
+  "focused_interface_tests": 43,
+  "focused_native_tests": 23,
+  "input_hashes": 148,
+  "launched": false,
+  "native_argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/bin/chain_full_policy_head_fit",
+    "--init",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/assets/v6-init/net.json",
+    "--source",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/data/final",
+    "--labels",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/data/final/labels.jsonl",
+    "--out",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/outputs/fit-001",
+    "--threads",
+    "2",
+    "--seed",
+    "98320000000",
+    "--max-steps",
+    "1024",
+    "--max-seconds",
+    "1600"
+  ],
+  "native_command": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-004-bounded-head-only-fit/command.json",
+  "native_command_sha256": "d5c2fd252d44663bd118f04c8ae06585da39d401a90dbffe6e23e7ff2701b927",
+  "native_source_sha256": "ced30e7dd0168942465621f829bdf6eac4ae97198d0dc3f845204395f098abb1",
+  "prepared": true,
+  "promotion": false,
+  "request": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-head-only-20261128/prepared-requests/r3-004-bounded-head-only-fit/request.json",
+  "request_sha256": "1dadf7b954439c831bc411f1c179253ae035ed801663b377d4b5ba548ff43e29"
+}

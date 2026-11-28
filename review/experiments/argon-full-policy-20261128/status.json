@@ -1,0 +1,381 @@
+{
+  "accepted_bot": "G8",
+  "active_job": null,
+  "assembly_complete": true,
+  "assembly_error": "world policy/order differs from actual visits",
+  "assembly_labels_sha256": "02a574eaf19d682435c5f96e876e44a49e3636094e9670f366a53f57f874925a",
+  "automatic_long_run": false,
+  "collection_records_completed": 30393,
+  "collection_records_planned": 30393,
+  "confirmation_started": false,
+  "deck_mutations": false,
+  "deck_search": false,
+  "development_games_completed": 2688,
+  "development_games_planned": 2688,
+  "development_models": [
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "init",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0032",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0064",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0128",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0256",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 384,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step0512",
+      "validated_complete": true
+    },
+    {
+      "completed_games": 327,
+      "failed": false,
+      "planned_games": 384,
+      "tag": "step1024",
+      "validated_complete": false
+    }
+  ],
+  "development_models_complete": 7,
+  "development_models_planned": 7,
+  "diagnostic_complete": true,
+  "diagnostic_models": [
+    "init",
+    32,
+    128,
+    1024
+  ],
+  "diagnostic_new_games": 0,
+  "diagnostic_records": 30393,
+  "diagnostic_result": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/objective-diagnostic-001/result.json",
+  "diagnostic_training_updates": 0,
+  "diagnostic_wall_seconds": 4.440771833,
+  "exporter_tests_passed": 8,
+  "fit_complete": true,
+  "fit_started": true,
+  "fit_status": "complete; selected step32 failed independent strength gate",
+  "fit_wall_seconds": 11.376211959,
+  "format": "lorcana-full-policy-repair-status/1",
+  "fresh_gate_started": true,
+  "full_policy_records_completed": 30393,
+  "full_policy_records_planned": 30393,
+  "full_policy_shards": [
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 0,
+      "wall_seconds": 82.817638875
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 1,
+      "wall_seconds": 82.957581
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 2,
+      "wall_seconds": 87.420034083
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 3,
+      "wall_seconds": 89.081658083
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 4,
+      "wall_seconds": 90.174229667
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 5,
+      "wall_seconds": 89.285788167
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 6,
+      "wall_seconds": 96.151726667
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 7,
+      "wall_seconds": 95.864445667
+    },
+    {
+      "complete": true,
+      "expected_records": 1900,
+      "records": 1900,
+      "shard": 8,
+      "wall_seconds": 95.894774875
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 9,
+      "wall_seconds": 96.681284209
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 10,
+      "wall_seconds": 97.885034625
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 11,
+      "wall_seconds": 99.053365042
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 12,
+      "wall_seconds": 98.931166333
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 13,
+      "wall_seconds": 99.589093667
+    },
+    {
+      "complete": true,
+      "expected_records": 1899,
+      "records": 1899,
+      "shard": 14,
+      "wall_seconds": 100.325968208
+    },
+    {
+      "complete": false,
+      "expected_records": 1899,
+      "records": 1743,
+      "shard": 15,
+      "wall_seconds": null
+    }
+  ],
+  "full_policy_shards_completed": 16,
+  "full_policy_shards_planned": 16,
+  "gate_complete": true,
+  "gate_draws": 0,
+  "gate_games_completed": 4032,
+  "gate_games_planned": 4032,
+  "gate_losses": 2017,
+  "gate_lower95": 0.4874195657483147,
+  "gate_one_sided95_lower": 0.4894022923677257,
+  "gate_passed": false,
+  "gate_score": 0.49975198412698413,
+  "gate_shards": [
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 0,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 1,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 2,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 3,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 4,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 5,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 6,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 7,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 8,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 9,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 10,
+      "validated_complete": true
+    },
+    {
+      "completed_games": 336,
+      "planned_games": 336,
+      "shard": 11,
+      "validated_complete": true
+    }
+  ],
+  "gate_shards_completed": 12,
+  "gate_upper95": 0.5120844025056536,
+  "gate_wins": 2015,
+  "labels_started": true,
+  "native_teacher_games_generated": 480,
+  "native_tests_passed": 23,
+  "new_gameplay_games": 7104,
+  "new_gameplay_games_scope": "unique teacher qualification, fixed development and fresh strength-gate games",
+  "numerical_audit_complete": true,
+  "numerical_audit_f32_differences": 0,
+  "numerical_audit_max_ulp": 1,
+  "observed_at": "2026-11-28T10:31:07Z",
+  "observed_epoch": 1795861867.886386,
+  "observer_tests_passed": 74,
+  "optimizer_steps": 1024,
+  "original_wrapper_failures": 1,
+  "owned_child_alive": false,
+  "pending_jobs": 0,
+  "promotion": false,
+  "selected_candidate": {
+    "bin_sha256": "75e978e780566422348f20f45f5aaae483d3535fca6e6ff7ce902ab2c20d85c2",
+    "config": {
+      "d_card": 48,
+      "d_ent": 64,
+      "d_known": 32,
+      "d_pend": 48,
+      "d_pick": 32,
+      "d_tok": 32,
+      "h1": 256,
+      "h2": 128,
+      "move_nums": 188,
+      "n_dyn": 40,
+      "n_kinds": 19,
+      "n_scalars": 235,
+      "n_zones": 5,
+      "p": 64,
+      "seed": 0,
+      "vocab": 5231
+    },
+    "encoder_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/encoder.json",
+    "encoder_sha256": "1b2576e8aa3875d3b86b52cb89da6c0818e94e3b64ba62a8119742297f16a89f",
+    "graph_sha256": "385e8f58db8b4a317bf5d9e68ae26c5863a6a45b40412c1cfcd8625fc21a7a81",
+    "net_file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-full-policy-20261128/outputs/fit-001/snapshots/step-0032/net.json",
+    "net_sha256": "89eeb37be8c6efc41e8c28dc8e2a72cec25bf6c93f541dd0f4bfffeca6ba2e7e"
+  },
+  "selected_step": 32,
+  "selection_complete": true,
+  "source_commit": "22488c0e5ed0e178d75dd1f6b195d7a02f5fa914",
+  "source_models_changed": false,
+  "stage": "diagnostic-complete-awaiting-root-review",
+  "supervisor_alive": true,
+  "support_tests_passed": 40,
+  "teacher_check_is_learning": false,
+  "teacher_contract_tests_passed": 9,
+  "teacher_games_completed": 384,
+  "teacher_games_planned": 384,
+  "teacher_interval95": [
+    0.5796854176208871,
+    0.6703145823791129
+  ],
+  "teacher_is_learning": false,
+  "teacher_qualifies_for_collection": true,
+  "teacher_retry_selected_by": "ESRCH wrapper failure only; outcomes not selection criteria",
+  "teacher_score": 0.625,
+  "teacher_shards": [
+    {
+      "complete": true,
+      "completed_games": 96,
+      "planned_games": 96,
+      "shard": 0
+    },
+    {
+      "complete": true,
+      "completed_games": 96,
+      "planned_games": 96,
+      "shard": 1
+    },
+    {
+      "complete": true,
+      "completed_games": 96,
+      "planned_games": 96,
+      "shard": 2
+    },
+    {
+      "complete": true,
+      "completed_games": 96,
+      "planned_games": 96,
+      "shard": 3
+    }
+  ],
+  "teacher_shards_completed": 4,
+  "teacher_shards_planned": 4,
+  "training_critical_tests_passed": 28
+}

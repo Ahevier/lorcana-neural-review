@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "records": 30393,
+  "shards": 16,
+  "counts": {
+    "training/full_teacher": 21997,
+    "training/proof": 447,
+    "validation/full_teacher": 7808,
+    "validation/proof": 141
+  },
+  "native_wall_seconds_sum": 1502.611688335,
+  "records_per_native_second": 20.226782631830577,
+  "policy_updates": 0
+}

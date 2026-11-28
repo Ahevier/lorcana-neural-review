@@ -1,0 +1,39 @@
+{
+  "binaries": [
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/chain_expert_selfplay",
+      "sha256": "dbcb7051529ff6c4050ec7eda126ffb99037a849cbf8a4bb5878c0d537ac33eb"
+    },
+    {
+      "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/bin/cardnet_train",
+      "sha256": "dfce19dfcbac5d2622d5528cdb406cccce70ac503c9c284e5d8933b4b402abc7"
+    }
+  ],
+  "compiler": {
+    "cargo": "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/cargo",
+    "cargo_sha256": "ad0566b5b484db86c6787b2c77d96c753c31193b23f36d121a334ecadaf6c788",
+    "profile": "release (opt-level 3)",
+    "rustc": "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/rustc",
+    "rustc_sha256": "574f8ce13814c332aa5e63445f68ce7fee7c506f802d6135194731d2ae8370ad",
+    "version_log": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/outputs/build-checks-001/compiler-identity.log",
+    "version_log_sha256": "56625f11cb9e645f8e638a6bcdf0565a20a8724585b537b8548886789b9f77be"
+  },
+  "complete": true,
+  "previous_binaries": {
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-repair-20261128/bin/eval_games": "b1523f093479911282fd75e4adc851432ea893518875b84bc4bd179b75f074af",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_fit": "77fad7ff7132163bd0464f9aa5b78c3ca454e0e48c00b2d26aaccf8c19e04b33",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/bin/chain_value_head_probe": "3705ec95645efa1834cdc1a97da72aae82265538c2d19cb822c61df59101499c",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-value-head-20261128/outputs/fit-001/snapshots/step-0064/net.bin": "98c7e5c47408f6b20011258d84582566524dbdd2ea7cbb87427fd566723b3437",
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.bin": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab"
+  },
+  "production_games": 0,
+  "promotion": false,
+  "source_manifest": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/inputs/source-manifest.json",
+    "sha256": "c8e94bba22d6e2eb8fe7dc0414797e316fc50d3a06aaf48304c043553daac0cf"
+  },
+  "tests": 15,
+  "training_updates": 0,
+  "unchanged_original_core_files": 770,
+  "unchanged_prior_source_files": 777
+}

@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/Users/alexhevier/Downloads/brain/lorcana-lab/tools/rust-1.83.0/bin/rustc",
+    "--version"
+  ],
+  "deadline_epoch": 1795888833.687859,
+  "independent_caffeinate": false,
+  "job_id": "r8-008-input-alias-diagnostic-v2",
+  "native_inherits_supervisor_group": true,
+  "native_pid": 54985,
+  "process_group": 54975,
+  "service_id": "fddf8aae55904292b70443e5ee8d07d8",
+  "wrapper_pid": 54975
+}

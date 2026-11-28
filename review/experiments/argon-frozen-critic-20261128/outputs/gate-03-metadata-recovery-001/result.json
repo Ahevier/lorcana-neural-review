@@ -1,0 +1,49 @@
+{
+  "canonical_completion_path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/result.json",
+  "command": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-expert-selfplay-20261128/prepared-requests/r5-r6-gate03-metadata-recovery-001/command.json",
+    "sha256": "d0bc0f10b9a07c33b77e056d0200b149bb53212471a2f6633c49484669e2b5a4"
+  },
+  "complete": true,
+  "format": "lorcana-r6-gate-metadata-recovery/1",
+  "job_id": "r5-r6-gate03-metadata-recovery-001",
+  "knowledge_validation": {
+    "audits": [
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/knowledge-audit/result.json",
+        "sha256": "0cf41da95a02974602b23b2e74ced6ecee8bb73b8fd4ccb32f1b11791c4df991"
+      }
+    ],
+    "complete": true,
+    "knowledge_failures": 0,
+    "replay_failures": 0
+  },
+  "metadata_only": true,
+  "model_execution": false,
+  "new_games": 0,
+  "original_failure": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/FAILED.json",
+    "sha256": "72734612e3d7d9cdad53f432e87baa04523b09a282041f3cb1d2ca248367c8ac"
+  },
+  "original_knowledge_audit": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/knowledge-audit/result.json",
+    "sha256": "0cf41da95a02974602b23b2e74ced6ecee8bb73b8fd4ccb32f1b11791c4df991"
+  },
+  "original_native_run": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/run.json",
+    "sha256": "1f6f48cde7f5ea4354cca51f70bdb3983d526826e666fc34888730c222fed96d"
+  },
+  "original_native_summary": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/argon-frozen-critic-20261128/outputs/gate-03/native/summary.json",
+    "sha256": "b3d6283324fe7bab868a6674c096628fc6abc26830fc02fb6b6d76b1116f1fbc"
+  },
+  "original_outer_execution": {
+    "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/service/jobs/r5-r6-gate-03/execution.json",
+    "sha256": "d011ea7db4b734f4f7ed754096e7facd5685da5feb9fae92af1dac8cc1e0099c"
+  },
+  "original_outer_passed": false,
+  "promotion": false,
+  "training_updates": 0,
+  "valid": true,
+  "validated_games": 336
+}
