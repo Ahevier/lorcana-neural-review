@@ -1,0 +1,37 @@
+name: Review snapshot checks
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CARDNET_RESIDUAL: 'on'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install the compiler used for this snapshot
+        run: rustup toolchain install 1.100.0 --profile minimal
+      - name: Verify snapshot and checkpoint hashes
+        run: python3 tools/review.py verify
+      - name: Build the portable pipeline
+        run: >-
+          cargo build --profile planner --locked --offline -p lorcana-planner
+          --bin eval_games --bin cardnet_train --bin az_selfplay
+          --bin az_onpolicy_teacher --bin chain_onpolicy_fit --bin chain_correction_fit
+      - name: Run self-contained planner library tests
+        run: cargo test --profile planner --locked --offline -p lorcana-planner --lib
+      - name: Run collector and fitter unit tests
+        run: >-
+          cargo test --profile planner --locked --offline -p lorcana-planner
+          --bin az_onpolicy_teacher --bin chain_onpolicy_fit --bin chain_correction_fit
+      - name: Load G8 with explicit frozen value and mulligan delegates
+        run: python3 tools/review.py check
+      - name: Reproduce the bundled training schedule
+        run: python3 tools/review.py make-tasks --phase train --out /tmp/reproduced-train.jsonl
+      - name: Check schedule identity
+        run: cmp training/tasks.jsonl /tmp/reproduced-train.jsonl

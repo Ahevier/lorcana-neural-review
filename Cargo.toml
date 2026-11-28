@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["crates/engine", "crates/guest", "crates/planner"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3
+
+# Fast-building optimized profile for the planner work (checkpoint 4): `--profile planner`.
+[profile.planner]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true

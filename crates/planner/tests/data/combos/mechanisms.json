@@ -1,0 +1,55 @@
+{
+  "format": "lorcana-mechanisms/1",
+  "note": "TEST STUB for crates/planner/tests/combos.rs, written in docs/CARDNET.md 9.7 interface 2's field names until planner/mechanisms.py exports the real file. Five real cards; their writes and reads follow each card's program (crates/planner/data/card-tokens.json). Fields this note and 'coverage' stand for are extra and must be ignored.",
+  "coverage": {"abilities": 6, "unrecognised": 0},
+  "cards": [
+    {
+      "card": "Tinker Bell – Giant Fairy",
+      "id": "card:193",
+      "abilities": [
+        {"ability": 0, "use": "shift",
+         "writes": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "every", "verb": "damage"}],
+         "reads": [], "unrecognised": []},
+        {"ability": 1, "use": "banish_in_challenge",
+         "writes": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "chosen", "verb": "damage"}],
+         "reads": [], "unrecognised": ["listen.victim_type"]}
+      ]
+    },
+    {
+      "id": "card:2286",
+      "abilities": [
+        {"ability": 0, "use": "sing",
+         "writes": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "every", "verb": "damage", "method": "put"}],
+         "reads": [], "unrecognised": []}
+      ]
+    },
+    {
+      "card": "To Wither a Flower",
+      "abilities": [
+        {"ability": 0, "use": "cast",
+         "writes": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "every", "verb": "damage"}],
+         "reads": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "every", "verb": "damage", "via": "selector"}],
+         "unrecognised": []}
+      ]
+    },
+    {
+      "card": "Jetsam - Opportunistic Eel",
+      "abilities": [
+        {"ability": 0, "use": "cast",
+         "writes": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "chosen", "verb": "damage"}],
+         "reads": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "chosen", "verb": "damage", "via": "selector"}],
+         "unrecognised": []}
+      ]
+    },
+    {
+      "card": "Shere Khan - Fearsome Tiger",
+      "abilities": [
+        {"ability": 0, "use": "quest",
+         "writes": [{"prop": "banished", "side": "opponent", "type": "Character", "quant": "chosen", "verb": "banish"},
+                    {"prop": "damaged", "side": "any", "type": "Character", "quant": "chosen", "verb": "damage"}],
+         "reads": [{"prop": "damaged", "side": "opponent", "type": "Character", "quant": "chosen", "verb": "banish", "via": "selector"}],
+         "unrecognised": []}
+      ]
+    }
+  ]
+}

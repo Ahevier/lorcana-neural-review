@@ -1,0 +1,97 @@
+{
+ "format": "lorcana-az-net/1",
+ "dim": 732,
+ "h1": 6,
+ "h2": 5,
+ "p": 4,
+ "move_dim": 752,
+ "moves": 2,
+ "card_dim": 134,
+ "schema_id": "schema-x",
+ "arrays": {
+  "mean": [
+   0,
+   732
+  ],
+  "std": [
+   732,
+   732
+  ],
+  "w1": [
+   1464,
+   4392
+  ],
+  "b1": [
+   5856,
+   6
+  ],
+  "w2": [
+   5862,
+   30
+  ],
+  "b2": [
+   5892,
+   5
+  ],
+  "wv": [
+   5897,
+   5
+  ],
+  "bv": [
+   5902,
+   1
+  ],
+  "ua": [
+   5903,
+   3008
+  ],
+  "uh": [
+   8911,
+   20
+  ],
+  "bp": [
+   8931,
+   4
+  ],
+  "w2p": [
+   8935,
+   4
+  ],
+  "b2p": [
+   8939,
+   1
+  ]
+ },
+ "bin": "format.bin",
+ "bin_sha256": "aafea755de0656b1afbd21d533e315416bd7972628d32ddefeb8142565e23fca",
+ "made_by": null,
+ "generation": 3,
+ "init": "nets/net-002.json",
+ "init_sha256": "abababababababababababababababababababababababababababababababab",
+ "trained_on": [
+  "gen-001/selfplay",
+  "gen-002/selfplay"
+ ],
+ "standardized": false,
+ "training": {
+  "steps": 3,
+  "lr": 0.0001,
+  "wd": 1e-05,
+  "q_weight": 0.5,
+  "records": {
+   "gen-001/selfplay": 2
+  },
+  "validation_start": null,
+  "validation_end": {
+   "value_loss": 0.5302556479335229,
+   "decisions": 115072
+  },
+  "running": {},
+  "seconds": 137.31853413581848,
+  "big": 1e+16,
+  "neg": -2.5,
+  "text": "caf\u00e9 \"x\"\n",
+  "list": [],
+  "flag": true
+ }
+}

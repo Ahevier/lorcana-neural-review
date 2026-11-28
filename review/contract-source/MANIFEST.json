@@ -1,0 +1,67 @@
+{
+  "format": "lorcana-training-contract-review-sources/1",
+  "review_date": "2026-11-27",
+  "executable_sources_modified": false,
+  "files": [
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/CONSERVATIVE_REPAIR.md",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/CONSERVATIVE_REPAIR.md",
+      "sha256": "9dc4347c006313bce618d3ef570ba4a15198135882f7c22a7807792e775771b1"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/ONPOLICY_REPAIR.md",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/ONPOLICY_REPAIR.md",
+      "sha256": "d5507b87add20fc447aab371d02aa6f68b0a04077f5ede36ca8ef385d377ee85"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/air-learning-chain-20261127/crates/planner/src/bin/chain_correction_fit.rs",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/chain_correction_fit.rs",
+      "sha256": "4894594ca5bd9003347645d5802c1c94b0928640fab5c2a94554f79e068ee6a2"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/air-learning-chain-20261127/crates/planner/src/bin/chain_onpolicy_fit.rs",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/chain_onpolicy_fit.rs",
+      "sha256": "0dcfd23ba250d70b5ab1e2d192f508877c60ef1fa65d9ee470509014f1e2c045"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/run_onpolicy_fit.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/run_onpolicy_fit.py",
+      "sha256": "722f2e8f24a54d90a796b829b669e6fadd3b0df47d31e2380fe2d106f8e1ef95"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/run_onpolicy_gate.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/run_onpolicy_gate.py",
+      "sha256": "e0eaad888bc0f48416c310b2d780018ed79339a38b67731b59f8c4bda7fb714a"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/code/run.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/old_meta_run.py",
+      "sha256": "e54584efd94eff415896d7c92e8f7ec676b8e6eb58cd90fc8ba35e9a710fca39"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-actor-critic-20261127/run.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/actor_run.py",
+      "sha256": "062bdeb91c9cc7d5790d382543d38f794389b4a29aa237e1679a91f611419fe4"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-actor-critic-20261127/finish.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/actor_finish.py",
+      "sha256": "4903e0dfdf0cb876ea5e7e7ccbf3f9507505e1bc5248af84e6f6350d51d3646a"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-actor-critic-20261127/PLAN.json",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/actor_PLAN.json",
+      "sha256": "63b4fbcff12a89201aaf30f0141f47ecea4f6ffa1b884c973f6f5ecf0bf068d9"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/enrich_report.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/enrich_report.py",
+      "sha256": "25d25929630239a3291c82aa6874172785f5bd60600ea957960fb1ac8bfb4e7c"
+    },
+    {
+      "original": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/jobs/paired_pilot_effect_v2.py",
+      "copy": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/review-source/contract-20261127/paired_pilot_effect_v2.py",
+      "sha256": "14bb9814616f141630cc5c7cbf4cf5dc81a22a378be357458750ec90f6889e96"
+    }
+  ]
+}

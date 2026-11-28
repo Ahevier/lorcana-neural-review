@@ -1,0 +1,46 @@
+{
+  "format": "lorcana-combo-split/1",
+  "note": "TEST STUB for crates/planner/tests/combos.rs, in docs/CARDNET.md 9.7 interface 3's shape until planner/combo_split.py writes the real split. Combinations of the five stub cards; 'seed', 'part_coverage' and 'bootstrap' stand for the real file's extra fields and are ignored.",
+  "seed": 20261124,
+  "combinations": [
+    {
+      "key": "damage.every>damaged.opponent>damage.chosen.selector@next",
+      "writer": {"key": "damage.every", "verb": "damage", "quant": "every"},
+      "reader": {"key": "damage.chosen.selector", "verb": "damage", "quant": "chosen", "via": "selector"},
+      "prop": "damaged", "side": "opponent", "timing": "next",
+      "writer_cards": ["Malicious, Mean, and Scary", {"card": "card:193", "ability": 0}],
+      "reader_cards": ["Jetsam - Opportunistic Eel"],
+      "set": "train"
+    },
+    {
+      "key": "damage.every>damaged.opponent>banish.chosen.selector@next",
+      "writer": "damage.every",
+      "reader": "banish.chosen.selector",
+      "prop": "damaged", "side": "opponent", "timing": "next",
+      "cards": {"writer": ["Malicious, Mean, and Scary", "Tinker Bell - Giant Fairy"], "reader": ["Shere Khan - Fearsome Tiger"]}
+    },
+    {
+      "key": "damage.every>damaged.opponent>damage.every.selector@now",
+      "writer": {"key": "damage.every", "verb": "damage", "quant": "every"},
+      "reader": {"key": "damage.every.selector", "verb": "damage", "quant": "every", "via": "selector"},
+      "prop": "damaged", "side": "opponent", "timing": "now",
+      "cards": [{"role": "writer", "card": "Malicious, Mean, and Scary"}, {"role": "writer", "card": "Tinker Bell - Giant Fairy"},
+                {"role": "reader", "card": "To Wither a Flower"}]
+    },
+    {
+      "key": "damage.chosen>damaged.opponent>banish.chosen.selector@now",
+      "writer": "damage.chosen",
+      "reader": "banish.chosen.selector",
+      "prop": "damaged", "side": "opponent", "timing": "now",
+      "pairs": [["Jetsam - Opportunistic Eel", "Shere Khan - Fearsome Tiger"]]
+    }
+  ],
+  "sets": {
+    "validation": ["damage.every>damaged.opponent>banish.chosen.selector@next"],
+    "final": ["damage.every>damaged.opponent>damage.every.selector@now"],
+    "reported": ["damage.chosen>damaged.opponent>banish.chosen.selector@now"]
+  },
+  "excluded_cards": ["Shere Khan - Fearsome Tiger", "To Wither a Flower"],
+  "part_coverage": {"verb:damage": 4, "verb:banish": 1},
+  "bootstrap": {"games": 0, "dropped_fraction": 0.0}
+}

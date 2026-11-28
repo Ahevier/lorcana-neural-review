@@ -1,0 +1,207 @@
+{
+ "format": "lorcana-combo-split/1",
+ "made_by": "planner/combo_split.py",
+ "note": "TEST FIXTURE: five combinations copied from planner/cardnet_mech/split.json (py-mechanisms 291d2b0), each cut to one reader and two writers, all in train here (the real split holds them out)",
+ "sets": {
+  "train": [
+   "apply.chosen>keyword:any>banish.chosen.selector@now",
+   "apply.every>stat:own>apply.chosen.selector@now",
+   "banish.chosen>discard:own>cost.count.amount@next",
+   "banish.ref>banished:own>cost.history.condition@now",
+   "to_hand.up_to>hand:own>apply.count.amount@next"
+  ]
+ },
+ "excluded_cards": [],
+ "combinations": {
+  "apply.chosen>keyword:any>banish.chosen.selector@now": {
+   "key": "apply.chosen>keyword:any>banish.chosen.selector@now",
+   "writer": {
+    "verb": "apply",
+    "quant": "chosen"
+   },
+   "prop": "keyword",
+   "side": "any",
+   "reader": {
+    "verb": "banish",
+    "quant": "chosen",
+    "via": "selector"
+   },
+   "timing": "now",
+   "writers": [
+    {
+     "card": "Ancestral Guitar",
+     "abilities": [
+      1
+     ]
+    },
+    {
+     "card": "Demona - Imperious Spellcaster",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "The Horseman Strikes!",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "apply.every>stat:own>apply.chosen.selector@now": {
+   "key": "apply.every>stat:own>apply.chosen.selector@now",
+   "writer": {
+    "verb": "apply",
+    "quant": "every"
+   },
+   "prop": "stat",
+   "side": "own",
+   "reader": {
+    "verb": "apply",
+    "quant": "chosen",
+    "via": "selector"
+   },
+   "timing": "now",
+   "writers": [
+    {
+     "card": "Beast - Gracious Prince",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Donald Duck - Ruby Champion",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Ranger Plane",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "banish.chosen>discard:own>cost.count.amount@next": {
+   "key": "banish.chosen>discard:own>cost.count.amount@next",
+   "writer": {
+    "verb": "banish",
+    "quant": "chosen"
+   },
+   "prop": "discard",
+   "side": "own",
+   "reader": {
+    "verb": "cost",
+    "quant": "count",
+    "via": "amount"
+   },
+   "timing": "next",
+   "writers": [
+    {
+     "card": "Aladdin - Doing His Part",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Benja - Guardian of the Dragon Gem",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Bouncing Ducky - Sid's Toy",
+     "abilities": [
+      1
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "banish.ref>banished:own>cost.history.condition@now": {
+   "key": "banish.ref>banished:own>cost.history.condition@now",
+   "writer": {
+    "verb": "banish",
+    "quant": "ref"
+   },
+   "prop": "banished",
+   "side": "own",
+   "reader": {
+    "verb": "cost",
+    "quant": "history",
+    "via": "condition"
+   },
+   "timing": "now",
+   "writers": [
+    {
+     "card": "Dinner Bell",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Mystical Inkcaster",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Wind-Up Frog - Sid's Toy",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "to_hand.up_to>hand:own>apply.count.amount@next": {
+   "key": "to_hand.up_to>hand:own>apply.count.amount@next",
+   "writer": {
+    "verb": "to_hand",
+    "quant": "up_to"
+   },
+   "prop": "hand",
+   "side": "own",
+   "reader": {
+    "verb": "apply",
+    "quant": "count",
+    "via": "amount"
+   },
+   "timing": "next",
+   "writers": [
+    {
+     "card": "Family Fishing Pole",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Narrow Escape",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Jafar - Keeper of Secrets",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  }
+ }
+}

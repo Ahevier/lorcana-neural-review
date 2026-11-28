@@ -1,0 +1,31 @@
+{
+  "deals": 144,
+  "deck_mutations": false,
+  "evaluation_games": 576,
+  "file": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/onpolicy-training/tasks.jsonl",
+  "pair_player_game_appearances": {
+    "Amber/Amethyst": 48,
+    "Amber/Emerald": 48,
+    "Amber/Ruby": 48,
+    "Amber/Steel": 48,
+    "Amethyst/Ruby": 48,
+    "Amethyst/Sapphire": 48,
+    "Amethyst/Steel": 48,
+    "Emerald/Ruby": 48,
+    "Emerald/Sapphire": 48,
+    "Emerald/Steel": 48,
+    "Ruby/Sapphire": 48,
+    "Sapphire/Steel": 48
+  },
+  "role": "training",
+  "sample_seed": "air-chain:onpolicy-training-001",
+  "sampling": "Equal pair floor per physical deck seat; uniform family then source list; both starting players.",
+  "seed_range": [
+    96640000000,
+    96640000143
+  ],
+  "selfplay_games": 288,
+  "sha256": "646854ab8516c6385bbb1476b8c171019c09a7ddcb8d68b4fe130332baa9e7b6",
+  "source_lists": 227,
+  "tasks": 288
+}

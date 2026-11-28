@@ -1,0 +1,492 @@
+{
+ "what": "Rust net.rs logits against ValuePlannerPilot._value (numpy) on the vectors of planner/rust_net_parity.py make; exact = per-layer correctly rounded sums",
+ "model": "planner/runs/night-20261117/v4/model.npz",
+ "model_sha256": "1660356043ffb70adcf688b49394c7b44c541663e63ae9ae57defe1bdad869d5",
+ "numpy": "2.3.5",
+ "blas": "accelerate",
+ "counts": {
+  "corpus": 3000,
+  "search": 6667,
+  "uniform": 500,
+  "normal": 500,
+  "perturbed": 500,
+  "extreme": 6
+ },
+ "sources": {
+  "corpus": {
+   "folder": "planner/runs/night-20261117/bank-1",
+   "files": [
+    "rows-000.npz",
+    "rows-001.npz",
+    "rows-002.npz"
+   ],
+   "rows": 3000
+  },
+  "search": {
+   "games": [
+    {
+     "seed": 881000000,
+     "status": "completed",
+     "turns": 18,
+     "captured": 1060,
+     "nodes": 3548,
+     "seconds": 1.7
+    },
+    {
+     "seed": 881000001,
+     "status": "completed",
+     "turns": 19,
+     "captured": 881,
+     "nodes": 3723,
+     "seconds": 1.5
+    },
+    {
+     "seed": 881000002,
+     "status": "completed",
+     "turns": 19,
+     "captured": 916,
+     "nodes": 3782,
+     "seconds": 1.6
+    },
+    {
+     "seed": 881000003,
+     "status": "completed",
+     "turns": 25,
+     "captured": 1276,
+     "nodes": 6158,
+     "seconds": 2.7
+    },
+    {
+     "seed": 881000004,
+     "status": "completed",
+     "turns": 23,
+     "captured": 1143,
+     "nodes": 4978,
+     "seconds": 2.3
+    },
+    {
+     "seed": 881000005,
+     "status": "completed",
+     "turns": 22,
+     "captured": 1391,
+     "nodes": 7706,
+     "seconds": 4.0
+    }
+   ],
+   "rate": 0.35,
+   "decks_from": "planner/runs/night-20261117/bank-1",
+   "rows": 6667
+  }
+ },
+ "rust_vs_python": {
+  "corpus": {
+   "n": 3000,
+   "identical": 700,
+   "max_abs": 3.552713678800501e-15,
+   "max_rel": 4.732092088515896e-13,
+   "max_ulps": 3072,
+   "mean_ulps": 5.308,
+   "ulps": {
+    "0": 700,
+    "1": 1003,
+    "2": 583,
+    "3": 231,
+    "4": 132,
+    "5": 55,
+    "6": 54,
+    "7": 35,
+    "8+": 207
+   }
+  },
+  "search": {
+   "n": 6667,
+   "identical": 1878,
+   "max_abs": 3.552713678800501e-15,
+   "max_rel": 5.530497992038395e-13,
+   "max_ulps": 3712,
+   "mean_ulps": 2.0415479226038697,
+   "ulps": {
+    "0": 1878,
+    "1": 2772,
+    "2": 1179,
+    "3": 434,
+    "4": 174,
+    "5": 65,
+    "6": 43,
+    "7": 42,
+    "8+": 80
+   }
+  },
+  "uniform": {
+   "n": 500,
+   "identical": 31,
+   "max_abs": 2.1316282072803006e-14,
+   "max_rel": 5.099833901959116e-12,
+   "max_ulps": 43008,
+   "mean_ulps": 128.178,
+   "ulps": {
+    "0": 31,
+    "1": 53,
+    "2": 54,
+    "3": 48,
+    "4": 34,
+    "5": 30,
+    "6": 27,
+    "7": 28,
+    "8+": 195
+   }
+  },
+  "normal": {
+   "n": 500,
+   "identical": 52,
+   "max_abs": 3.552713678800501e-14,
+   "max_rel": 5.578993636477399e-14,
+   "max_ulps": 364,
+   "mean_ulps": 10.888,
+   "ulps": {
+    "0": 52,
+    "1": 92,
+    "2": 67,
+    "3": 58,
+    "4": 39,
+    "5": 29,
+    "6": 23,
+    "7": 20,
+    "8+": 120
+   }
+  },
+  "perturbed": {
+   "n": 500,
+   "identical": 118,
+   "max_abs": 2.6645352591003757e-15,
+   "max_rel": 4.484581546882234e-14,
+   "max_ulps": 248,
+   "mean_ulps": 3.68,
+   "ulps": {
+    "0": 118,
+    "1": 167,
+    "2": 101,
+    "3": 33,
+    "4": 24,
+    "5": 8,
+    "6": 14,
+    "7": 6,
+    "8+": 29
+   }
+  },
+  "extreme": {
+   "n": 6,
+   "identical": 3,
+   "max_abs": 1.1368683772161603e-13,
+   "max_rel": 1.5602849674348396e-15,
+   "max_ulps": 10,
+   "mean_ulps": 4.333333333333333,
+   "ulps": {
+    "0": 3,
+    "8+": 3
+   }
+  },
+  "all": {
+   "n": 11173,
+   "identical": 2782,
+   "max_abs": 1.1368683772161603e-13,
+   "max_rel": 5.099833901959116e-12,
+   "max_ulps": 43008,
+   "mean_ulps": 9.033742056743936,
+   "ulps": {
+    "0": 2782,
+    "1": 4087,
+    "2": 1984,
+    "3": 804,
+    "4": 403,
+    "5": 187,
+    "6": 161,
+    "7": 131,
+    "8+": 634
+   }
+  }
+ },
+ "python_vs_exact": {
+  "corpus": {
+   "n": 3000,
+   "identical": 1320,
+   "max_abs": 8.881784197001252e-16,
+   "max_rel": 1.579212502979869e-12,
+   "max_ulps": 10252,
+   "mean_ulps": 5.592666666666666,
+   "ulps": {
+    "0": 1320,
+    "1": 1135,
+    "2": 227,
+    "3": 94,
+    "4": 51,
+    "5": 25,
+    "6": 29,
+    "7": 13,
+    "8+": 106
+   }
+  },
+  "search": {
+   "n": 6667,
+   "identical": 3727,
+   "max_abs": 1.7763568394002505e-15,
+   "max_rel": 2.6296683609779995e-13,
+   "max_ulps": 1765,
+   "mean_ulps": 0.9547022648867557,
+   "ulps": {
+    "0": 3727,
+    "1": 2514,
+    "2": 253,
+    "3": 73,
+    "4": 27,
+    "5": 11,
+    "6": 10,
+    "7": 11,
+    "8+": 41
+   }
+  },
+  "uniform": {
+   "n": 500,
+   "identical": 47,
+   "max_abs": 1.0658141036401503e-14,
+   "max_rel": 1.7362297245246402e-12,
+   "max_ulps": 14642,
+   "mean_ulps": 54.598,
+   "ulps": {
+    "0": 47,
+    "1": 80,
+    "2": 68,
+    "3": 56,
+    "4": 39,
+    "5": 28,
+    "6": 25,
+    "7": 16,
+    "8+": 141
+   }
+  },
+  "normal": {
+   "n": 500,
+   "identical": 77,
+   "max_abs": 2.842170943040401e-14,
+   "max_rel": 2.27736263676467e-13,
+   "max_ulps": 1045,
+   "mean_ulps": 10.294,
+   "ulps": {
+    "0": 77,
+    "1": 131,
+    "2": 79,
+    "3": 46,
+    "4": 32,
+    "5": 32,
+    "6": 12,
+    "7": 11,
+    "8+": 80
+   }
+  },
+  "perturbed": {
+   "n": 500,
+   "identical": 233,
+   "max_abs": 8.881784197001252e-16,
+   "max_rel": 6.94738442807674e-15,
+   "max_ulps": 48,
+   "mean_ulps": 1.436,
+   "ulps": {
+    "0": 233,
+    "1": 184,
+    "2": 29,
+    "3": 18,
+    "4": 5,
+    "5": 5,
+    "6": 3,
+    "7": 4,
+    "8+": 19
+   }
+  },
+  "extreme": {
+   "n": 6,
+   "identical": 1,
+   "max_abs": 4.263256414560601e-14,
+   "max_rel": 9.706698526580097e-16,
+   "max_ulps": 8,
+   "mean_ulps": 3.0,
+   "ulps": {
+    "0": 1,
+    "1": 1,
+    "3": 3,
+    "8+": 1
+   }
+  },
+  "all": {
+   "n": 11173,
+   "identical": 5405,
+   "max_abs": 4.263256414560601e-14,
+   "max_rel": 1.7362297245246402e-12,
+   "max_ulps": 14642,
+   "mean_ulps": 5.041170679316209,
+   "ulps": {
+    "0": 5405,
+    "1": 4045,
+    "2": 656,
+    "3": 290,
+    "4": 154,
+    "5": 101,
+    "6": 79,
+    "7": 55,
+    "8+": 388
+   }
+  }
+ },
+ "rust_vs_exact": {
+  "corpus": {
+   "n": 3000,
+   "identical": 728,
+   "max_abs": 3.552713678800501e-15,
+   "max_rel": 2.052421711832206e-12,
+   "max_ulps": 13324,
+   "mean_ulps": 8.209333333333333,
+   "ulps": {
+    "0": 728,
+    "1": 1142,
+    "2": 498,
+    "3": 216,
+    "4": 103,
+    "5": 60,
+    "6": 50,
+    "7": 23,
+    "8+": 180
+   }
+  },
+  "search": {
+   "n": 6667,
+   "identical": 2008,
+   "max_abs": 3.552713678800501e-15,
+   "max_rel": 2.90082963106185e-13,
+   "max_ulps": 1947,
+   "mean_ulps": 1.6820158992050398,
+   "ulps": {
+    "0": 2008,
+    "1": 2812,
+    "2": 1177,
+    "3": 359,
+    "4": 128,
+    "5": 58,
+    "6": 44,
+    "7": 15,
+    "8+": 66
+   }
+  },
+  "uniform": {
+   "n": 500,
+   "identical": 32,
+   "max_abs": 1.865174681370263e-14,
+   "max_rel": 6.836063626474901e-12,
+   "max_ulps": 57650,
+   "mean_ulps": 147.804,
+   "ulps": {
+    "0": 32,
+    "1": 63,
+    "2": 49,
+    "3": 44,
+    "4": 35,
+    "5": 33,
+    "6": 23,
+    "7": 24,
+    "8+": 197
+   }
+  },
+  "normal": {
+   "n": 500,
+   "identical": 59,
+   "max_abs": 3.552713678800501e-14,
+   "max_rel": 2.8352620004122825e-13,
+   "max_ulps": 1301,
+   "mean_ulps": 12.402,
+   "ulps": {
+    "0": 59,
+    "1": 94,
+    "2": 78,
+    "3": 58,
+    "4": 35,
+    "5": 28,
+    "6": 19,
+    "7": 18,
+    "8+": 111
+   }
+  },
+  "perturbed": {
+   "n": 500,
+   "identical": 108,
+   "max_abs": 2.6645352591003757e-15,
+   "max_rel": 4.068672774389141e-14,
+   "max_ulps": 225,
+   "mean_ulps": 3.168,
+   "ulps": {
+    "0": 108,
+    "1": 207,
+    "2": 80,
+    "3": 46,
+    "4": 13,
+    "5": 13,
+    "6": 5,
+    "7": 2,
+    "8+": 26
+   }
+  },
+  "extreme": {
+   "n": 6,
+   "identical": 1,
+   "max_abs": 7.105427357601002e-14,
+   "max_rel": 2.1453918302229057e-15,
+   "max_ulps": 11,
+   "mean_ulps": 3.6666666666666665,
+   "ulps": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "5": 1,
+    "8+": 1
+   }
+  },
+  "all": {
+   "n": 11173,
+   "identical": 2936,
+   "max_abs": 7.105427357601002e-14,
+   "max_rel": 6.836063626474901e-12,
+   "max_ulps": 57650,
+   "mean_ulps": 10.520988096303588,
+   "ulps": {
+    "0": 2936,
+    "1": 4319,
+    "2": 1883,
+    "3": 724,
+    "4": 314,
+    "5": 193,
+    "6": 141,
+    "7": 82,
+    "8+": 581
+   }
+  }
+ },
+ "fixture": {
+  "file": "v4-net.parity.bin",
+  "quota": {
+   "corpus": 64,
+   "search": 64,
+   "uniform": 4,
+   "normal": 4,
+   "perturbed": 4,
+   "extreme": 3
+  },
+  "format": "magic V4NETPAR, u32 version 1, u32 dim, u32 count; per vector u32 kind (index into kinds), u32 nnz, nnz u16 indices, nnz f32 values, f64 Python logit",
+  "kinds": [
+   "corpus",
+   "search",
+   "uniform",
+   "normal",
+   "perturbed",
+   "extreme"
+  ]
+ },
+ "note": "numpy (Accelerate) sums each matrix-vector product in an order of its own; net.rs sums input by input with separately rounded products and sums. Differences are rounding only: a few ulps, ~1e-15 absolute on real positions."
+}

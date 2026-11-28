@@ -1,0 +1,129 @@
+{
+ "format": "lorcana-combo-split/1",
+ "made_by": "planner/combo_split.py",
+ "note": "TEST FIXTURE: three train combinations copied from planner/cardnet_mech/split.json (py-abilities, sha256 9f9b1326...), each cut to the writer and reader cards the curriculum kinds (disrupt, keep, ink, dig) built for with seed 20261124",
+ "sets": {
+  "train": [
+   "banish.self>discard:own>play.every.selector@next",
+   "discard.none>discard:any>to_deck.chosen.selector@now",
+   "enter.self>damaged:own>lose_lore.chosen.amount@next"
+  ]
+ },
+ "excluded_cards": [],
+ "combinations": {
+  "enter.self>damaged:own>lose_lore.chosen.amount@next": {
+   "key": "enter.self>damaged:own>lose_lore.chosen.amount@next",
+   "writer": {
+    "verb": "enter",
+    "quant": "self"
+   },
+   "prop": "damaged",
+   "side": "own",
+   "reader": {
+    "verb": "lose_lore",
+    "quant": "chosen",
+    "via": "amount"
+   },
+   "timing": "next",
+   "writers": [
+    {
+     "card": "Fa Zhou - Honorable Warrior",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Mulan - Injured Soldier",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Nani's Payback",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "discard.none>discard:any>to_deck.chosen.selector@now": {
+   "key": "discard.none>discard:any>to_deck.chosen.selector@now",
+   "writer": {
+    "verb": "discard",
+    "quant": "none"
+   },
+   "prop": "discard",
+   "side": "any",
+   "reader": {
+    "verb": "to_deck",
+    "quant": "chosen",
+    "via": "selector"
+   },
+   "timing": "now",
+   "writers": [
+    {
+     "card": "Search for Clues",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "The Headless Horseman - Cursed Rider",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Anna - Little Sister",
+     "abilities": [
+      0
+     ]
+    },
+    {
+     "card": "Goldie O'Gilt - Cunning Prospector",
+     "abilities": [
+      1
+     ]
+    }
+   ],
+   "pairs": "all"
+  },
+  "banish.self>discard:own>play.every.selector@next": {
+   "key": "banish.self>discard:own>play.every.selector@next",
+   "writer": {
+    "verb": "banish",
+    "quant": "self"
+   },
+   "prop": "discard",
+   "side": "own",
+   "reader": {
+    "verb": "play",
+    "quant": "every",
+    "via": "selector"
+   },
+   "timing": "next",
+   "writers": [
+    {
+     "card": "Mamá Imelda - No-Nonsense Ancestor",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "readers": [
+    {
+     "card": "Remember Me",
+     "abilities": [
+      0
+     ]
+    }
+   ],
+   "pairs": "all"
+  }
+ }
+}

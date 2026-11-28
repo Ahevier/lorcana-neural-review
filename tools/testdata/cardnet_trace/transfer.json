@@ -1,0 +1,75 @@
+{
+ "format": "lorcana-transfer/1",
+ "set": "validation",
+ "networks": {
+  "T36": {
+   "combinations": {
+    "damage.every>damaged:opponent>banish.every.selector@next": {
+     "pairs": 4,
+     "combinations": 1,
+     "value_ab_mean": 0.2,
+     "value_ab_abs_mean": 0.25,
+     "prior_x_ab_mean": 0.05,
+     "prior_shift_mean": 0.03,
+     "teacher_value_ab_mean": 0.4,
+     "expected_direction_rate": 0.75,
+     "expected_direction_ci95": [
+      0.25,
+      1.0
+     ],
+     "decision_rate": 0.5,
+     "decision_ci95": [
+      0.0,
+      1.0
+     ],
+     "blind_spots": 1,
+     "teacher_read": 4,
+     "teacher_prefers_x": 3,
+     "prior_x_mean": 0.08
+    },
+    "apply.every>weird:own>apply.every.selector@now": {
+     "pairs": 2,
+     "combinations": 1,
+     "value_ab_mean": -0.1,
+     "prior_x_ab_mean": 0.0,
+     "expected_direction_rate": 0.5,
+     "decision_rate": 0.0,
+     "blind_spots": 0,
+     "teacher_read": 2,
+     "prior_x_mean": 0.4
+    },
+    "put_under.self>under:self>draw.count.amount@now": {
+     "pairs": 6,
+     "combinations": 1,
+     "value_ab_mean": 0.3,
+     "prior_x_ab_mean": 0.1,
+     "expected_direction_rate": 1.0,
+     "decision_rate": 0.5,
+     "blind_spots": 0,
+     "teacher_read": 6,
+     "prior_x_mean": 0.5
+    }
+   },
+   "mechanisms": {
+    "damage.every>damaged:opponent>banish.every.selector@next": {
+     "prop": "damaged",
+     "side": "opponent",
+     "reader": "banish.every.selector",
+     "set": "validation"
+    },
+    "apply.every>weird:own>apply.every.selector@now": {
+     "prop": "weird",
+     "side": "own",
+     "reader": "apply.every.selector",
+     "set": "validation"
+    },
+    "put_under.self>under:self>draw.count.amount@now": {
+     "prop": "under",
+     "side": "self",
+     "reader": "draw.count.amount",
+     "set": "train"
+    }
+   }
+  }
+ }
+}

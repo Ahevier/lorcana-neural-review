@@ -1,0 +1,68 @@
+{
+ "format": "lorcana-planner-net/1",
+ "description": "Board-score network for the Rust planner: inputs (Encoder.position) -> 128 relu -> 64 relu -> 1 linear; output 0 is the logit (log-odds that the side described wins).",
+ "dtype": "f64-le",
+ "layout": "layer after layer: W row-major [inputs][outputs] (numpy C order of an (inputs, outputs) array), then b [outputs]; offsets count float64 elements from the start of the .bin",
+ "forward": "h = x as float64; per layer h = h @ W + b; ReLU after every layer but the last; return h[0] (planner/pilot3.py ValuePlannerPilot._value)",
+ "folded": "standardisation folded into layer 0 as planner/pilot3.py _model: W0 = W0 / std[:, None], b0 = b0 - (mean / std) @ W0, all float64",
+ "inputs": 732,
+ "schema_id": "c0f664345fa4dbb4c6bc46ec1573f33df029275b3587a0fe7d813bf2d2fade7a",
+ "schema": {
+  "format": "lorcana-feature-schema/1",
+  "dim": 732,
+  "file": "model.schema.json"
+ },
+ "sizes": [
+  732,
+  128,
+  64,
+  1
+ ],
+ "layers": [
+  {
+   "inputs": 732,
+   "outputs": 128,
+   "activation": "relu",
+   "w_offset": 0,
+   "b_offset": 93696
+  },
+  {
+   "inputs": 128,
+   "outputs": 64,
+   "activation": "relu",
+   "w_offset": 93824,
+   "b_offset": 102016
+  },
+  {
+   "inputs": 64,
+   "outputs": 1,
+   "activation": "linear",
+   "w_offset": 102080,
+   "b_offset": 102144
+  }
+ ],
+ "count": 102145,
+ "bin_bytes": 817160,
+ "bin_sha256": "6b0a702d089731077f7d4a04581ca1a7b60dba07eb5056e9e811a612be8109c4",
+ "source": {
+  "path": "planner/runs/night-20261117/v4/model.npz",
+  "sha256": "1660356043ffb70adcf688b49394c7b44c541663e63ae9ae57defe1bdad869d5",
+  "sizes": [
+   732,
+   128,
+   64,
+   1
+  ],
+  "extra": {
+   "hidden": [
+    128,
+    64
+   ],
+   "inputs": 732
+  }
+ },
+ "checked": "folded layers are bit-identical to planner/pilot3.py _model; .bin read back bit-identical",
+ "exported_by": "planner/rust_weights_export.py",
+ "numpy": "2.3.5",
+ "python": "3.13.3"
+}

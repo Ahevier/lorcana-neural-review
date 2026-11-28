@@ -1,0 +1,151 @@
+{
+ "format": "lorcana-cardnet-counts/1",
+ "mechanisms": {
+  "damaged:opponent>banish.every.selector": {
+   "prop": "damaged",
+   "side": "opponent",
+   "reader": "banish.every.selector",
+   "cards": 1,
+   "cards_excluded_by_split": [
+    "Prince Phillip - Vanquisher of Foes"
+   ],
+   "all": {
+    "opportunities": 10,
+    "attempts": 3,
+    "attempt_rate": 0.3,
+    "visit_share_mean": 0.2,
+    "absent": {
+     "decisions": 5,
+     "attempts": 1,
+     "attempt_rate": 0.2,
+     "visit_share_mean": 0.1
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 3
+    }
+   }
+  },
+  "damaged:any>banish.every.selector": {
+   "prop": "damaged",
+   "side": "any",
+   "reader": "banish.every.selector",
+   "cards": 2,
+   "cards_excluded_by_split": [],
+   "all": {
+    "opportunities": 30,
+    "attempts": 6,
+    "attempt_rate": 0.2,
+    "visit_share_mean": 0.4,
+    "absent": {
+     "decisions": 10,
+     "attempts": 2,
+     "attempt_rate": 0.2,
+     "visit_share_mean": 0.3
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 6
+    }
+   }
+  },
+  "damaged:own>banish.every.selector": {
+   "prop": "damaged",
+   "side": "own",
+   "reader": "banish.every.selector",
+   "cards": 1,
+   "cards_excluded_by_split": [],
+   "all": {
+    "opportunities": 100,
+    "attempts": 50,
+    "attempt_rate": 0.5,
+    "visit_share_mean": 0.9,
+    "absent": {
+     "decisions": 0,
+     "attempts": 0,
+     "attempt_rate": null,
+     "visit_share_mean": null
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 50
+    }
+   }
+  },
+  "under:self>draw.count.amount": {
+   "prop": "under",
+   "side": "self",
+   "reader": "draw.count.amount",
+   "cards": 1,
+   "cards_excluded_by_split": [],
+   "all": {
+    "opportunities": 8,
+    "attempts": 2,
+    "attempt_rate": 0.25,
+    "visit_share_mean": 0.25,
+    "absent": {
+     "decisions": 4,
+     "attempts": 1,
+     "attempt_rate": 0.25,
+     "visit_share_mean": 0.2
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 2
+    }
+   }
+  },
+  "under:any>draw.count.amount": {
+   "prop": "under",
+   "side": "any",
+   "reader": "draw.count.amount",
+   "cards": 1,
+   "cards_excluded_by_split": [],
+   "all": {
+    "opportunities": 50,
+    "attempts": 5,
+    "attempt_rate": 0.1,
+    "visit_share_mean": 0.5,
+    "absent": {
+     "decisions": 0,
+     "attempts": 0,
+     "attempt_rate": null,
+     "visit_share_mean": null
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 5
+    }
+   }
+  },
+  "exerted:opponent>draw.exists.condition": {
+   "prop": "exerted",
+   "side": "opponent",
+   "reader": "draw.exists.condition",
+   "cards": 1,
+   "cards_excluded_by_split": [],
+   "all": {
+    "opportunities": 0,
+    "attempts": 0,
+    "attempt_rate": null,
+    "visit_share_mean": null,
+    "absent": {
+     "decisions": 3,
+     "attempts": 0,
+     "attempt_rate": 0.0,
+     "visit_share_mean": 0.1
+    }
+   },
+   "by_origin": {
+    "selfplay": {
+     "attempts": 0
+    }
+   }
+  }
+ }
+}

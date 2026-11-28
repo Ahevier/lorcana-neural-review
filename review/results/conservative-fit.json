@@ -1,0 +1,147 @@
+{
+  "complete": true,
+  "end": {
+    "correction": {
+      "agreement_reference": "selected teacher feature class",
+      "class_max_agreement": 0.8496268656716418,
+      "fit_target_ce": 1.099330822969926,
+      "fit_target_entropy": 1.0010842215345446,
+      "fit_target_kl": 0.09824660143538141,
+      "kl_from_frozen_g8": 0.17037794902765083,
+      "original_row_teacher_ce": 1.0755095183484398,
+      "records": 2680,
+      "row_max_agreement": 0.8552238805970149
+    },
+    "rehearsal": {
+      "agreement_reference": "frozen G8 row/class maximum sets",
+      "class_max_agreement": 0.7835643434277081,
+      "fit_target_ce": 1.401937451511705,
+      "fit_target_entropy": 1.3698049509011945,
+      "fit_target_kl": 0.03213250061051058,
+      "kl_from_frozen_g8": 0.032132500610519615,
+      "original_row_teacher_ce": 1.3354881474991187,
+      "records": 76115,
+      "row_max_agreement": 0.7748407015699927
+    }
+  },
+  "external_g8_critic_and_opening_required": true,
+  "format": "lorcana-conservative-correction-fit/1",
+  "frozen_value_head_unchanged": true,
+  "output": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/correction-fit-001/net.json",
+  "output_bin_sha256": "9bbee7aaf4137ccd26c22615c65b961e69c9e9804f01e2bfef79750f8fb2075d",
+  "output_sha256": "8ad53cdcc0bd4f13d0db2160de898ed115c4e4c1882faa51f2e7d408a85791eb",
+  "promotion": false,
+  "recipe": {
+    "batch": {
+      "correction": 64,
+      "rehearsal": 64
+    },
+    "correction_exclusions": {
+      "blended_row_max_outside_teacher_class": 8,
+      "g8_class_already_agrees": 33276,
+      "g8_raw_row_not_strictly_outside": 221,
+      "only_one_feature_class": 39,
+      "original_row_teacher_max_outside_class": 10,
+      "teacher_class_gap_below_tenth": 3645,
+      "teacher_class_mass_below_half": 36812,
+      "teacher_class_tie": 2083,
+      "truncated": 21
+    },
+    "correction_records": 2680,
+    "correction_rules": [
+      "complete original unassisted TRAIN record",
+      "unique teacher feature-class max; mass >= .5; gap >= .1",
+      "G8 class max disagrees; G8 raw max set wholly outside winning teacher class",
+      "all original teacher row maxima belong to winning class",
+      "blended unique class max gap >= .04",
+      "blended ROW maximum set lies wholly in teacher class with strict margin"
+    ],
+    "correction_target": "0.95 original grouped visit distribution + 0.05 frozen G8 grouped probabilities; distribute each class uniformly to identical feature rows",
+    "excluded_heldout_records": 4522,
+    "format": "lorcana-conservative-correction-plan/1",
+    "init": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/assets/g8/net-008.json",
+    "init_bin_sha256": "c5060c17b119a93167977e9c6c4c9cea28d08bc6ee50e32756d730926f7bdcab",
+    "init_sha256": "e8a50b26f24a29abe3ca1d8585a33b2459c3df89c1817b3382ec33199f4c7412",
+    "limitations": [
+      "Feature-equivalent classes are not proven semantic equivalence.",
+      "This tests one repair hypothesis, not established causality.",
+      "No held-out example, trace/branch artifact or gate result is selected, scored or trained on.",
+      "Class-uniform CE adds a constant alias entropy to grouped CE; gradients agree because equal move features yield equal row logits.",
+      "Only a fresh gameplay gate can establish improvement."
+    ],
+    "lr": 0.0001,
+    "original_training_records": 78795,
+    "rehearsal_records": 76115,
+    "rehearsal_target": "frozen G8 original row probabilities on all other training records; disjoint from correction pool",
+    "scope": "all actor/shared parameters except frozen wv,bv; value_weight=0; no decay/drop; fresh Adam; original source only",
+    "seed": 20261127,
+    "sources": [
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-00.cnr",
+        "records": 11142,
+        "sha256": "5315376425fd973455b472347c98302c452808dd776483bdfaaeeb899582bf77"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-01.cnr",
+        "records": 10830,
+        "sha256": "3d99456dfab1b493130dfd4d39e92ca898a1cfe9a5b829e89ff9fd051a7f9433"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-02.cnr",
+        "records": 10075,
+        "sha256": "e59e81dca209ed5eccf079c73bd412193b048aa226b3439e8f067c996fc3b42e"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-03.cnr",
+        "records": 9683,
+        "sha256": "7a1196ac7ec07fda83dc878610fd788670380c59a451b384c501ae47935c828a"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-04.cnr",
+        "records": 11081,
+        "sha256": "b1c543f5e9eb8e0dce17e8a8433ee1703c7710a8c5993d4078a4888b8cfcf256"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-05.cnr",
+        "records": 10390,
+        "sha256": "e1168fbfc99abc8d1090f77fa57bf1e4638d7ae8bb3497720e6634c4c010d415"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-06.cnr",
+        "records": 9793,
+        "sha256": "5295413d328c6b8c376c147d7d72cd19a6478af3933be938c27ebc97f6baac3e"
+      },
+      {
+        "path": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/meta-learning-repair-20261127/arms/clean_multi/gen-001/selfplay/obs-07.cnr",
+        "records": 10323,
+        "sha256": "7b05ba1d6bdbe7b590ef2cddb4238a9986acf0cfd7892adfea200b61ec7ff2b2"
+      }
+    ],
+    "steps": 2048,
+    "threads": 4
+  },
+  "start": {
+    "correction": {
+      "agreement_reference": "selected teacher feature class",
+      "class_max_agreement": 0.0,
+      "fit_target_ce": 1.404763480751313,
+      "fit_target_entropy": 1.0010842215345446,
+      "fit_target_kl": 0.4036792592167685,
+      "kl_from_frozen_g8": 0.0,
+      "original_row_teacher_ce": 1.4059848396460937,
+      "records": 2680,
+      "row_max_agreement": 0.0
+    },
+    "rehearsal": {
+      "agreement_reference": "frozen G8 row/class maximum sets",
+      "class_max_agreement": 1.0,
+      "fit_target_ce": 1.3698049509011945,
+      "fit_target_entropy": 1.3698049509011945,
+      "fit_target_kl": 0.0,
+      "kl_from_frozen_g8": 0.0,
+      "original_row_teacher_ce": 1.3145447920718805,
+      "records": 76115,
+      "row_max_agreement": 1.0
+    }
+  }
+}

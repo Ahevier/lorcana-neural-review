@@ -1,0 +1,109 @@
+{
+ "format": "lorcana-az-net/1",
+ "dim": 732,
+ "h1": 6,
+ "h2": 5,
+ "p": 4,
+ "move_dim": 824,
+ "moves": 4,
+ "card_dim": 134,
+ "schema_id": "c0f664345fa4dbb4c6bc46ec1573f33df029275b3587a0fe7d813bf2d2fade7a",
+ "arrays": {
+  "mean": [
+   0,
+   732
+  ],
+  "std": [
+   732,
+   732
+  ],
+  "w1": [
+   1464,
+   4392
+  ],
+  "b1": [
+   5856,
+   6
+  ],
+  "w2": [
+   5862,
+   30
+  ],
+  "b2": [
+   5892,
+   5
+  ],
+  "wv": [
+   5897,
+   5
+  ],
+  "bv": [
+   5902,
+   1
+  ],
+  "ua": [
+   5903,
+   3296
+  ],
+  "uh": [
+   9199,
+   20
+  ],
+  "bp": [
+   9219,
+   4
+  ],
+  "w2p": [
+   9223,
+   4
+  ],
+  "b2p": [
+   9227,
+   1
+  ]
+ },
+ "bin": "trained.bin",
+ "bin_sha256": "c42eec56824d56c890b56ff5938f310a1a3f192c68ae6b7cc969c563539a3630",
+ "made_by": "az_train_rs_fixture: trained",
+ "training": {
+  "steps": 3,
+  "batch": 8,
+  "lr": 0.01,
+  "wd": 0.001,
+  "value_weight": 0.7,
+  "q_weight": 0.5,
+  "seed": 5,
+  "moves": 4,
+  "records": {
+   "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/planner-train/crates/planner/tests/data/az_train/records/v1": 1,
+   "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/planner-train/crates/planner/tests/data/az_train/records/v2": 2,
+   "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/planner-train/crates/planner/tests/data/az_train/records/v3": 3,
+   "/Users/alexhevier/Downloads/brain/lorcana-lab/worktrees/planner-train/crates/planner/tests/data/az_train/records/v4": 4
+  },
+  "train_decisions": 50,
+  "validation_start": {
+   "value_loss": 0.4300675392150879,
+   "policy_loss": 1.7927669286727905,
+   "policy_entropy": 1.6214896440505981,
+   "target_entropy": 1.3473763465881348,
+   "top1_agree": 0.5,
+   "decisions": 4
+  },
+  "validation_end": {
+   "value_loss": 0.55865877866745,
+   "policy_loss": 1.7131338119506836,
+   "policy_entropy": 1.6700546741485596,
+   "target_entropy": 1.3473763465881348,
+   "top1_agree": 0.5,
+   "decisions": 4
+  },
+  "running": {
+   "value_loss": 0.13078206658363342,
+   "policy_loss": 1.0377459039211272,
+   "policy_entropy": 1.0285169813632966,
+   "target_entropy": 0.8323103558301925,
+   "top1_agree": 0.6102
+  },
+  "seconds": 0.0019745826721191406
+ }
+}

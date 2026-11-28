@@ -1,0 +1,245 @@
+{
+  "games": 4032,
+  "clusters": 1008,
+  "score": 0.48487103174603174,
+  "lower": 0.47193635656588323,
+  "upper": 0.49780570692618026,
+  "promotion_lower": 0.4740161096115897,
+  "cluster_sizes": [
+    4
+  ],
+  "valid": true,
+  "invalid_rows": 0,
+  "expected_games": 4032,
+  "summary": {
+    "a": "conservative-correction",
+    "a_score": 0.48487103174603174,
+    "a_wins_by_seat": [
+      997,
+      958
+    ],
+    "b": "protected-G8",
+    "definitions": {
+      "a_score": "(A wins + draws / 2) / (games won, lost or drawn); errors and unfinished games excluded",
+      "starter_wins": "games won by the side that took the first turn"
+    },
+    "draws": 0,
+    "engine": {
+      "commit": "572137c22b57c39fd4126e470c2b66cbd2694574",
+      "crate": "lorcana-planner 0.1.0",
+      "dirty": true,
+      "profile": "release (opt-level 3)",
+      "rustc": "rustc 1.83.0 (90b35a623 2024-11-26)"
+    },
+    "errors": 0,
+    "eval_only": true,
+    "format": "lorcana-rust-eval-summary/1",
+    "games": 4032,
+    "games_per_hour": 10009.794303379622,
+    "games_per_worker": [
+      993,
+      1036,
+      1005,
+      998
+    ],
+    "mean_plies": 128.2279265873016,
+    "per_worker_second": {
+      "games_per_hour": 2503.002159825356
+    },
+    "replaced_workers": 0,
+    "run": "run.json",
+    "starter_wins": 2313,
+    "unfinished": 0,
+    "verify": {
+      "checked": 4032,
+      "failed": []
+    },
+    "wall_seconds": 1450.099728333,
+    "wins": {
+      "a": 1955,
+      "b": 2077
+    }
+  },
+  "by_ink_pair": {
+    "Amber/Amethyst": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.47023809523809523,
+      "lower": 0.41725293931134316,
+      "upper": 0.5232232511648474,
+      "promotion_lower": 0.4257723677377343,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amber/Emerald": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.5476190476190477,
+      "lower": 0.4891795097690528,
+      "upper": 0.6060585854690426,
+      "promotion_lower": 0.4985759426241845,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amber/Ruby": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.49107142857142855,
+      "lower": 0.43323032640187237,
+      "upper": 0.5489125307409848,
+      "promotion_lower": 0.4425305374028239,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amber/Steel": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.5684523809523809,
+      "lower": 0.5123643711880875,
+      "upper": 0.6245403907166743,
+      "promotion_lower": 0.521382704274173,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amethyst/Ruby": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.5505952380952381,
+      "lower": 0.49324969474481717,
+      "upper": 0.6079407814456591,
+      "promotion_lower": 0.5024702253557265,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amethyst/Sapphire": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.49702380952380953,
+      "lower": 0.4399078900190903,
+      "upper": 0.5541397290285287,
+      "promotion_lower": 0.4490914996493168,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Amethyst/Steel": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.4732142857142857,
+      "lower": 0.41609937981074324,
+      "upper": 0.5303291916178282,
+      "promotion_lower": 0.42528282646508475,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Emerald/Ruby": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.36904761904761907,
+      "lower": 0.3151030937021792,
+      "upper": 0.42299214439305893,
+      "promotion_lower": 0.32377677814526074,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Emerald/Sapphire": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.5148809523809523,
+      "lower": 0.45597765621955955,
+      "upper": 0.5737842485423451,
+      "promotion_lower": 0.46544865629398113,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Emerald/Steel": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.6130952380952381,
+      "lower": 0.5572949088078385,
+      "upper": 0.6688955673826378,
+      "promotion_lower": 0.5662669860475515,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Ruby/Sapphire": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.3392857142857143,
+      "lower": 0.2862121305268831,
+      "upper": 0.3923592980445455,
+      "promotion_lower": 0.2947457771729458,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    },
+    "Sapphire/Steel": {
+      "games": 336,
+      "clusters": 161,
+      "score": 0.38392857142857145,
+      "lower": 0.3292941099080872,
+      "upper": 0.4385630329490557,
+      "promotion_lower": 0.3380787284752505,
+      "cluster_sizes": [
+        2,
+        4
+      ]
+    }
+  },
+  "by_starting_seat": {
+    "first": {
+      "games": 2016,
+      "clusters": 1008,
+      "score": 0.558531746031746,
+      "lower": 0.5383100919559206,
+      "upper": 0.5787534001075715,
+      "promotion_lower": 0.5415615108023688,
+      "cluster_sizes": [
+        2
+      ]
+    },
+    "second": {
+      "games": 2016,
+      "clusters": 1008,
+      "score": 0.41121031746031744,
+      "lower": 0.39192196336023793,
+      "upper": 0.43049867156039695,
+      "promotion_lower": 0.3950233178687664,
+      "cluster_sizes": [
+        2
+      ]
+    }
+  },
+  "uncertainty": "Paired-deal cluster means; all four pilot-role/starting-seat cells required",
+  "format": "lorcana-conservative-repair-gate/1",
+  "phase": "gate",
+  "candidate_sha256": "9bbee7aaf4137ccd26c22615c65b961e69c9e9804f01e2bfef79750f8fb2075d",
+  "qualifies_for_confirmation": false,
+  "promotion": false,
+  "automatic_long_run": false,
+  "one_sided_alpha": 0.05,
+  "one_sided_z": 1.6448536269514715,
+  "paired_deal_cells": 4,
+  "scoring_source_sha256": "e54584efd94eff415896d7c92e8f7ec676b8e6eb58cd90fc8ba35e9a710fca39",
+  "runtime_check_source_sha256": "062bdeb91c9cc7d5790d382543d38f794389b4a29aa237e1679a91f611419fe4"
+}

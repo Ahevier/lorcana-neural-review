@@ -1,0 +1,77 @@
+{
+  "format": "lorcana-onpolicy-operation-status/1",
+  "updated_at": "2026-11-28T04:19:23.762900+00:00",
+  "stage": "collection_complete_fitting_held",
+  "accepted_checkpoint": "G8",
+  "policy_updates": 0,
+  "verified_training_games": 288,
+  "policy_records": 30393,
+  "cnr_files": 12,
+  "native_invocations": 3,
+  "batches": [
+    {
+      "batch": 1,
+      "verified_games": 96,
+      "records": 10252,
+      "valid": true,
+      "summary": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-001/summary.json"
+    },
+    {
+      "batch": 2,
+      "verified_games": 96,
+      "records": 10270,
+      "valid": true,
+      "summary": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-002/summary.json"
+    },
+    {
+      "batch": 3,
+      "verified_games": 96,
+      "records": 9871,
+      "valid": true,
+      "summary": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/batch-003/summary.json"
+    }
+  ],
+  "errors": 0,
+  "unfinished": 0,
+  "missing_games": 0,
+  "verify_failed": 0,
+  "deck_mutations": false,
+  "deck_search": false,
+  "automatic_long_run": false,
+  "promotion": false,
+  "fitting_held": true,
+  "gates_held": true,
+  "independent_teacher_confirmation": {
+    "games": 1152,
+    "score": 0.5807291666666666,
+    "ordinary95": [
+      0.555279570969384,
+      0.6061787623639493
+    ],
+    "qualified": true,
+    "valid": true,
+    "pooled_with_original": false
+  },
+  "exposure": {
+    "student_teacher_disagreements": 7846,
+    "excluded_singlelegal": 5064,
+    "excluded_value_mulligan": 576,
+    "actual_student_guard_overrides": 344,
+    "actual_teacher_guard_overrides": 324
+  },
+  "evidence": {
+    "aggregate_run": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/run.json",
+    "aggregate_run_sha256": "28ed207b427c0359fd7836a48b47e14c2c165f423d40d262d441795dc3dddb49",
+    "aggregate_summary": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-data-001/summary.json",
+    "aggregate_summary_sha256": "7b8f078010288aca93205a8b036003fa20461e8bbe69a23709e6d10ecab7f83e",
+    "aggregation_validation": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/onpolicy-collection-check-001/aggregation-validation.json",
+    "teacher_score": "/Users/alexhevier/Downloads/brain/lorcana-lab/planner/runs/air-learning-chain-20261127/outputs/teacher-depth-confirmation-check-001/score.json"
+  },
+  "historical_failures_preserved": [
+    "onpolicy-collector-build-001",
+    "onpolicy-collector-build-002",
+    "onpolicy-wrapper-checks-attempt-001"
+  ],
+  "next_stage": "Stop here. Fitting/gates require root release after the focused contract fixes; no model was updated or promoted.",
+  "attribution": "Collection and teacher strength are not learned-student improvements. Earlier actor/case reports remain unchanged."
+}

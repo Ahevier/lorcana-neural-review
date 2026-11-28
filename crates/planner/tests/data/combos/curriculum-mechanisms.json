@@ -1,0 +1,714 @@
+{
+ "format": "lorcana-mechanisms/1",
+ "made_by": "planner/mechanisms.py",
+ "note": "TEST FIXTURE: the records of the cards of curriculum-split.json and three dig cards (an ability drawing or looking at the deck), copied from planner/cardnet_mech/mechanisms.json (py-abilities, sha256 17aba43f...)",
+ "cards": [
+  {
+   "id": "card:3296",
+   "label": "Ancestral Guitar",
+   "type": "Item",
+   "cost": 2,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:draw",
+       "amount": 1
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "keyword",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "keyword": "Singer",
+       "duration": "this_turn"
+      },
+      {
+       "prop": "stat",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "stat": "singing",
+       "sign": 1,
+       "duration": "this_turn"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2515",
+   "label": "Anna - Little Sister",
+   "type": "Character",
+   "cost": 2,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "discard_left",
+       "side": "any",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_card"
+      },
+      {
+       "prop": "deck",
+       "side": "any",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_card"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "via": "selector",
+       "use": "cast",
+       "path": "op:zone_card",
+       "zone": "discard"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2573",
+   "label": "Fa Zhou - Honorable Warrior",
+   "type": "Character",
+   "cost": 2,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "damaged",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "enter",
+       "use": "static",
+       "path": "static:entry",
+       "duration": "static",
+       "amount": 2
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2795",
+   "label": "Gaetan Moliere - Clever Burrower",
+   "type": "Character",
+   "cost": 4,
+   "inks": [
+    "Emerald"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "quest",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "quest",
+       "path": "op:draw",
+       "amount": 2
+      },
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "card",
+       "quant": "none",
+       "verb": "discard",
+       "use": "quest",
+       "path": "op:discard",
+       "amount": 2
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2276",
+   "label": "Goldie O'Gilt - Cunning Prospector",
+   "type": "Character",
+   "cost": 3,
+   "inks": [
+    "Emerald"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "discard",
+       "side": "opponent",
+       "type": "Location",
+       "quant": "chosen",
+       "verb": "discard",
+       "use": "cast",
+       "path": "op:reveal_hand"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "effect",
+     "use": "quest",
+     "writes": [
+      {
+       "prop": "discard_left",
+       "side": "any",
+       "type": "Location",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "quest",
+       "path": "op:zone_transform"
+      },
+      {
+       "prop": "deck",
+       "side": "any",
+       "type": "Location",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "quest",
+       "path": "op:zone_transform"
+      },
+      {
+       "prop": "lore",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "lore",
+       "use": "quest",
+       "path": "op:zone_transform",
+       "sign": 1
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "Location",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "via": "selector",
+       "use": "quest",
+       "path": "op:zone_transform",
+       "zone": "discard"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3366",
+   "label": "Leaning Tower of Cheese-a",
+   "type": "Item",
+   "cost": 1,
+   "inks": [
+    "Emerald"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:draw",
+       "amount": 1
+      },
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "card",
+       "quant": "none",
+       "verb": "discard",
+       "use": "cast",
+       "path": "op:discard",
+       "amount": 1
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "keyword",
+       "side": "own",
+       "type": "Item",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "keyword": "Ward",
+       "duration": "static"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "board",
+       "side": "own",
+       "type": "Item",
+       "quant": "count",
+       "verb": "apply",
+       "via": "condition",
+       "use": "static",
+       "path": "static:continuous.condition.left",
+       "filter": {
+        "names": [
+         "Leaning Tower of Cheese-a"
+        ]
+       },
+       "cmp": "ge",
+       "value": 4
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3316",
+   "label": "Mamá Imelda - No-Nonsense Ancestor",
+   "type": "Character",
+   "cost": 4,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "banished",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "banish",
+       "use": "cast",
+       "path": "alternative"
+      },
+      {
+       "prop": "discard_left",
+       "side": "own",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_transform"
+      },
+      {
+       "prop": "deck",
+       "side": "own",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_transform"
+      },
+      {
+       "prop": "banished",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:zone_transform"
+      },
+      {
+       "prop": "discard",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:zone_transform"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "card",
+       "quant": "chosen",
+       "verb": "to_deck",
+       "via": "selector",
+       "use": "cast",
+       "path": "op:zone_transform",
+       "zone": "discard"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:807",
+   "label": "Mulan - Injured Soldier",
+   "type": "Character",
+   "cost": 1,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "damaged",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "enter",
+       "use": "static",
+       "path": "static:entry",
+       "duration": "static",
+       "amount": 2
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2590",
+   "label": "Nani's Payback",
+   "type": "Action",
+   "cost": 4,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "lore",
+       "side": "opponent",
+       "type": "player",
+       "quant": "none",
+       "verb": "lose_lore",
+       "use": "cast",
+       "path": "op:effect_block/op:opponent_loses_lore",
+       "sign": -1
+      },
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:effect_block/op:draw",
+       "amount": 1
+      }
+     ],
+     "reads": [
+      {
+       "prop": "damaged",
+       "side": "own",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "lose_lore",
+       "via": "amount",
+       "use": "cast",
+       "path": "op:effect_block/op:opponent_loses_lore.amount"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3294",
+   "label": "Remember Me",
+   "type": "Action",
+   "cost": 6,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "sing",
+     "writes": [
+      {
+       "prop": "discard_left",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "play",
+       "use": "sing",
+       "path": "op:playrule_permission"
+      },
+      {
+       "prop": "played",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "play",
+       "use": "sing",
+       "path": "op:playrule_permission",
+       "permission": true
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "play",
+       "via": "selector",
+       "use": "sing",
+       "path": "op:playrule_permission",
+       "zone": "discard"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2215",
+   "label": "Search for Clues",
+   "type": "Action",
+   "cost": 4,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "player",
+       "quant": "none",
+       "verb": "discard",
+       "use": "cast",
+       "path": "op:effect_block/op:refill_hand"
+      },
+      {
+       "prop": "lore",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "lore",
+       "use": "cast",
+       "path": "op:effect_block/op:if/then/op:lore",
+       "sign": 1,
+       "amount": 1
+      }
+     ],
+     "reads": [
+      {
+       "prop": "hand",
+       "side": "any",
+       "type": "player",
+       "quant": "count",
+       "verb": "draw",
+       "via": "amount",
+       "use": "cast",
+       "path": "op:effect_block/op:refill_hand",
+       "cmp": "lt"
+      },
+      {
+       "prop": "board",
+       "side": "own",
+       "type": "Character",
+       "quant": "exists",
+       "verb": "lore",
+       "via": "condition",
+       "use": "cast",
+       "path": "op:effect_block/op:if.predicate.left",
+       "filter": {
+        "classification": "Detective"
+       },
+       "cmp": "ge",
+       "value": 1
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2363",
+   "label": "The Headless Horseman - Cursed Rider",
+   "type": "Character",
+   "cost": 8,
+   "inks": [
+    "Steel"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "any",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:draw_both",
+       "amount": 3
+      },
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "card",
+       "quant": "none",
+       "verb": "discard",
+       "use": "cast",
+       "path": "op:linked_random_discard",
+       "amount": 3,
+       "random": true
+      },
+      {
+       "prop": "damaged",
+       "side": "opponent",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "damage",
+       "use": "cast",
+       "path": "op:effect_block/op:damage"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": [
+    {
+     "keyword": "Shift",
+     "value": 5,
+     "use": "shift",
+     "writes": [
+      {
+       "prop": "under",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "put_under",
+       "use": "shift",
+       "path": "kw:Shift"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ]
+  }
+ ]
+}

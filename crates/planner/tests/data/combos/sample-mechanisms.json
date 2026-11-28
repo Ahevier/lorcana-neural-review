@@ -1,0 +1,1036 @@
+{
+ "format": "lorcana-mechanisms/1",
+ "made_by": "planner/mechanisms.py",
+ "note": "TEST FIXTURE: records copied from planner/cardnet_mech/mechanisms.json (py-mechanisms 291d2b0) for the cards of five held-out-style combinations; used by crates/planner/tests/combos.rs",
+ "cards": [
+  {
+   "id": "card:3056",
+   "label": "Aladdin - Doing His Part",
+   "type": "Character",
+   "cost": 2,
+   "inks": [
+    "Emerald"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "banished",
+       "side": "any",
+       "type": "Item",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:pay/op:banish"
+      },
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "Item",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:pay/op:banish"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3296",
+   "label": "Ancestral Guitar",
+   "type": "Item",
+   "cost": 2,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:draw",
+       "amount": 1
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "keyword",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "keyword": "Singer",
+       "duration": "this_turn"
+      },
+      {
+       "prop": "stat",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "stat": "singing",
+       "sign": 1,
+       "duration": "this_turn"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:1940",
+   "label": "Beast - Gracious Prince",
+   "type": "Character",
+   "cost": 5,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "stat",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "filter": {
+        "classification": "Princess"
+       },
+       "stat": "strength",
+       "sign": 1,
+       "amount": 1,
+       "duration": "static"
+      },
+      {
+       "prop": "stat",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "filter": {
+        "classification": "Princess"
+       },
+       "stat": "willpower",
+       "sign": 1,
+       "amount": 1,
+       "duration": "static"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:390",
+   "label": "Benja - Guardian of the Dragon Gem",
+   "type": "Character",
+   "cost": 3,
+   "inks": [
+    "Steel"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "banished",
+       "side": "any",
+       "type": "Item",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:banish"
+      },
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "Item",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:banish"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2835",
+   "label": "Bouncing Ducky - Sid's Toy",
+   "type": "Character",
+   "cost": 6,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "discard_left",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_card",
+       "filter": {
+        "classification": "Toy"
+       }
+      },
+      {
+       "prop": "deck",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "to_deck",
+       "use": "cast",
+       "path": "op:zone_card",
+       "filter": {
+        "classification": "Toy"
+       }
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "to_deck",
+       "via": "selector",
+       "use": "cast",
+       "path": "op:zone_card",
+       "zone": "discard",
+       "filter": {
+        "classification": "Toy"
+       }
+      }
+     ],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "cost",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "cost",
+       "use": "static",
+       "path": "static:payment_modifier",
+       "duration": "static"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "Character",
+       "quant": "count",
+       "verb": "cost",
+       "via": "amount",
+       "use": "static",
+       "path": "static:payment_modifier.amount",
+       "filter": {
+        "classification": "Toy"
+       }
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3321",
+   "label": "Demona - Imperious Spellcaster",
+   "type": "Character",
+   "cost": 3,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "card",
+       "quant": "none",
+       "verb": "discard",
+       "use": "activate",
+       "path": "cost.extra:discard",
+       "cost": true
+      },
+      {
+       "prop": "keyword",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "filter": {
+        "classification": "Gargoyle"
+       },
+       "keyword": "Rush",
+       "duration": "next_start"
+      },
+      {
+       "prop": "keyword",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "filter": {
+        "classification": "Gargoyle"
+       },
+       "keyword": "Evasive",
+       "duration": "next_start"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "card",
+       "quant": "count",
+       "verb": "apply",
+       "via": "cost",
+       "use": "activate",
+       "path": "cost.extra:discard",
+       "ubiquitous": true
+      }
+     ],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "restriction",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "restrict",
+       "use": "static",
+       "path": "static:cannot_ready_hand_at_least",
+       "restriction": "ready",
+       "duration": "static"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "count",
+       "verb": "restrict",
+       "via": "condition",
+       "use": "static",
+       "path": "static:cannot_ready_hand_at_least",
+       "value": 3,
+       "cmp": "lt"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:350",
+   "label": "Dinner Bell",
+   "type": "Item",
+   "cost": 4,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "activate",
+       "path": "op:draw"
+      },
+      {
+       "prop": "banished",
+       "side": "any",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "banish",
+       "use": "activate",
+       "path": "op:banish"
+      },
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "banish",
+       "use": "activate",
+       "path": "op:banish"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "damaged",
+       "side": "any",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "draw",
+       "via": "amount",
+       "use": "activate",
+       "path": "op:draw.amount"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2310",
+   "label": "Donald Duck - Ruby Champion",
+   "type": "Character",
+   "cost": 4,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "stat",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "filter": {
+        "color": "Ruby"
+       },
+       "stat": "strength",
+       "sign": 1,
+       "amount": 1,
+       "duration": "static"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "stat",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "filter": {
+        "color": "Ruby",
+        "minimum_stat": {
+         "stat": "strength",
+         "value": 7
+        }
+       },
+       "stat": "lore",
+       "sign": 1,
+       "amount": 1,
+       "duration": "static"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2036",
+   "label": "Family Fishing Pole",
+   "type": "Item",
+   "cost": 2,
+   "inks": [
+    "Emerald"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "banished",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "banish",
+       "use": "activate",
+       "path": "cost.extra:banish",
+       "cost": true
+      },
+      {
+       "prop": "discard",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "banish",
+       "use": "activate",
+       "path": "cost.extra:banish",
+       "cost": true
+      },
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "Character",
+       "quant": "up_to",
+       "verb": "to_hand",
+       "use": "activate",
+       "path": "op:zone_permanent_choice",
+       "filter": {
+        "state": "exerted"
+       },
+       "maximum": 1
+      },
+      {
+       "prop": "lore",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "lore",
+       "use": "activate",
+       "path": "op:zone_permanent_choice",
+       "sign": 1
+      }
+     ],
+     "reads": [
+      {
+       "prop": "exerted",
+       "side": "own",
+       "type": "Character",
+       "quant": "up_to",
+       "verb": "to_hand",
+       "via": "selector",
+       "use": "activate",
+       "path": "op:zone_permanent_choice.target_filter.state"
+      }
+     ],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "enter",
+       "use": "static",
+       "path": "static:entry",
+       "duration": "static"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:44",
+   "label": "Jafar - Keeper of Secrets",
+   "type": "Character",
+   "cost": 4,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "stat",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "stat": "strength",
+       "sign": 1,
+       "duration": "static"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "card",
+       "quant": "count",
+       "verb": "apply",
+       "via": "amount",
+       "use": "static",
+       "path": "static:continuous.changes.strength"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2529",
+   "label": "Mystical Inkcaster",
+   "type": "Item",
+   "cost": 3,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "played",
+       "side": "own",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "play",
+       "use": "activate",
+       "path": "op:playrule_instruction",
+       "filter": {
+        "max_cost": 5
+       },
+       "free": true
+      },
+      {
+       "prop": "keyword",
+       "side": "own",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:playrule_instruction",
+       "filter": {
+        "max_cost": 5
+       },
+       "keyword": "Rush",
+       "duration": "this_turn"
+      },
+      {
+       "prop": "banished",
+       "side": "own",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "banish",
+       "use": "activate",
+       "path": "op:playrule_instruction",
+       "filter": {
+        "max_cost": 5
+       },
+       "at": "turn_end"
+      },
+      {
+       "prop": "discard",
+       "side": "own",
+       "type": "Character",
+       "quant": "ref",
+       "verb": "banish",
+       "use": "activate",
+       "path": "op:playrule_instruction",
+       "filter": {
+        "max_cost": 5
+       },
+       "at": "turn_end"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "play",
+       "via": "selector",
+       "use": "activate",
+       "path": "op:playrule_instruction",
+       "zone": "hand",
+       "filter": {
+        "max_cost": 5
+       },
+       "ubiquitous": true
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:3040",
+   "label": "Narrow Escape",
+   "type": "Action",
+   "cost": 4,
+   "inks": [
+    "Amethyst"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "any",
+       "type": "Character|Item|Location",
+       "quant": "up_to",
+       "verb": "to_hand",
+       "use": "cast",
+       "path": "op:zone_permanent_choice",
+       "filter": {
+        "cost": [
+         "less",
+         2
+        ]
+       },
+       "maximum": 2
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2882",
+   "label": "Ranger Plane",
+   "type": "Item",
+   "cost": 3,
+   "inks": [
+    "Sapphire"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "activate",
+     "writes": [
+      {
+       "prop": "exerted",
+       "side": "self",
+       "type": "Item",
+       "quant": "self",
+       "verb": "exert",
+       "use": "activate",
+       "path": "cost",
+       "cost": true
+      },
+      {
+       "prop": "stat",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "use": "activate",
+       "path": "op:apply",
+       "filter": {
+        "strength": [
+         "more",
+         10
+        ]
+       },
+       "stat": "lore",
+       "sign": 1,
+       "amount": 3,
+       "duration": "this_turn"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "stat",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "apply",
+       "via": "selector",
+       "use": "activate",
+       "path": "op:apply.selector.filter",
+       "filter": {
+        "strength": [
+         "more",
+         10
+        ]
+       },
+       "stat": "strength",
+       "cmp": "more",
+       "value": 10
+      }
+     ],
+     "unrecognized": []
+    },
+    {
+     "index": 1,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "keyword",
+       "side": "own",
+       "type": "Character",
+       "quant": "every",
+       "verb": "apply",
+       "use": "static",
+       "path": "static:continuous",
+       "keyword": "Support",
+       "duration": "static"
+      }
+     ],
+     "reads": [],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2218",
+   "label": "The Horseman Strikes!",
+   "type": "Action",
+   "cost": 3,
+   "inks": [
+    "Amber"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "effect",
+     "use": "cast",
+     "writes": [
+      {
+       "prop": "hand",
+       "side": "own",
+       "type": "player",
+       "quant": "none",
+       "verb": "draw",
+       "use": "cast",
+       "path": "op:effect_block/op:draw",
+       "amount": 1
+      },
+      {
+       "prop": "banished",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:effect_block/op:optional/op:banish",
+       "filter": {
+        "keyword": "Evasive"
+       }
+      },
+      {
+       "prop": "discard",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "banish",
+       "use": "cast",
+       "path": "op:effect_block/op:optional/op:banish",
+       "filter": {
+        "keyword": "Evasive"
+       }
+      }
+     ],
+     "reads": [
+      {
+       "prop": "keyword",
+       "side": "any",
+       "type": "Character",
+       "quant": "chosen",
+       "verb": "banish",
+       "via": "selector",
+       "use": "cast",
+       "path": "op:effect_block/op:optional/op:banish.selector.keyword",
+       "filter": {
+        "keyword": "Evasive"
+       },
+       "keyword": "Evasive"
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "id": "card:2827",
+   "label": "Wind-Up Frog - Sid's Toy",
+   "type": "Character",
+   "cost": 2,
+   "inks": [
+    "Ruby"
+   ],
+   "abilities": [
+    {
+     "index": 0,
+     "kind": "static",
+     "use": "static",
+     "writes": [
+      {
+       "prop": "cost",
+       "side": "self",
+       "type": "Character",
+       "quant": "self",
+       "verb": "cost",
+       "use": "static",
+       "path": "static:payment_modifier",
+       "duration": "static"
+      }
+     ],
+     "reads": [
+      {
+       "prop": "banished",
+       "side": "own",
+       "type": "Character",
+       "quant": "history",
+       "verb": "cost",
+       "via": "condition",
+       "use": "static",
+       "path": "static:payment_modifier.condition.left",
+       "event": "banished",
+       "filter": {
+        "classification": "Toy"
+       },
+       "cmp": "ge",
+       "value": 1
+      }
+     ],
+     "unrecognized": []
+    }
+   ],
+   "keywords": []
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+# One bounded conservative policy correction — pre-fit plan
+
+Hypothesis: uniform imitation of every original soft visit distribution can soften decisions G8 already gets right while failing to learn the relatively uncommon corrections. The completed exact audit found slightly lower teacher cross-entropy and higher teacher-max probability mass, but lower preferred-action agreement on both fixed training and heldout records. That observation does not establish the cause of game regression.
+
+Do not start this candidate until the original-teacher continuation test is complete and shows a useful TRAINING-side correction, and the training-only microfit shows that real corrections can be fitted without a gradient-direction failure. A separate gradient audit measures state sensitivity; an architecture hypothesis is not treated as a finding.
+
+## One candidate, no sweep
+
+- Start at the unchanged accepted G8. Source is only ORIGINAL completed clean_multi selfplay CNR, with the original game/2 hash split. No trace/branch EVAL_ONLY records, continuation outcomes, final color-pair decks or heldout rows become training examples.
+- Build feature-equivalence classes from identical MoveObs rows. These are feature equivalences, not asserted engine semantic equivalences. Exclude incomplete/truncated records from the correction pool. Sum original visits and frozen G8 probabilities consistently within classes; distribute class targets uniformly back to identical rows. Retain both row-level and class-level metrics and explicit exclusion counts.
+- Corrections need a unique teacher maximum class, at least .5 of class visit mass, and at least .1 margin over the runner up. The original teacher maximum row must belong to that class. G8's class maximum must disagree, and G8's individual row maximum set must lie wholly outside that class.
+- Correction target is .95 of the original grouped teacher distribution plus .05 of frozen G8's grouped distribution. Its class maximum must remain the teacher class with at least .04 margin; its row maximum set must also lie inside that class. This prevents a blended target or duplicate-row dilution from training the allegedly corrected move as a loser.
+- Rehearsal pool is the disjoint remainder of original training records. Its targets are G8's original soft row probabilities, rather than a fresh imitation target that alters already accepted behavior. No card names, strategies or win-rate labels define either pool.
+- Fixed batch 128: 64 correction and 64 rehearsal examples, sampled with replacement. Exactly 2,048 steps, learning rate .0001, one seed 20261127, no decay/drop/value loss. Full shared actor is trainable except unchanged wv/bv weights. The actor's own changing value is never used. Runtime uses separately frozen G8 critic and G8 mulligan model.
+- Report the original target confidence, class and row margins, exact fixed training/heldout endpoint metrics, rehearsal divergence, model/source hashes and all failures. The archive loader validates the original complete CNR archive, including heldout records, but the fitter only selects and trains on the training split and never scores heldout rows. A separate unchanged chain_trace audit measures the final candidate on the fixed original training and heldout cohorts after fitting; the before reference is accepted G8 on those exact rows. Export only the final candidate; do not choose a checkpoint by heldout or gate outcomes. Pass --seed 20261127 explicitly (the executable default is unused).
+
+## Acceptance
+
+A single fresh paired 4,032-game gate uses unchanged provided source lists across all twelve training pairs, with both starting players and both pilot-role assignments. Reserve seed block 96,510,000,000–96,510,001,007 for 1,008 deals. Runtime: 64 simulations, cpuct .75, fpu .2, one knowledge-safe hidden world, no root noise, certified winning-turn guard enabled at 1,024 nodes/depth32; frozen G8 critic/openers for both players.
+
+Require zero engine/verification/unfinished errors, all four cells per deal, at least 52% candidate score and a paired-deal one-sided 95% lower confidence bound above50%. For a promising candidate use a second independent 4,032-game confirmation block 96,520,000,000–96,520,001,007, with the same acceptance rule. Do not combine results to rescue a failed block. These are gating deals, never final heldout progress deals, and their outcomes never train the learner.
+
+Any failure remains recorded; accepted champion G8 stays published. No automatic deployment, deck mutation/search or long run is authorized by this plan. Every job is capped at30 minutes; a resource interruption resumes only predeclared unfinished work, preserving earlier outcomes and input identity.

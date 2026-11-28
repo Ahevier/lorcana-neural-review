@@ -1,0 +1,23 @@
+{
+ "format": "lorcana-cardnet-practice/1",
+ "families": {
+  "under:self>draw.count.amount": {
+   "positions": 10,
+   "reliable_share": 0.6,
+   "unsure_share": 0.3,
+   "one_sided_share": 0.1,
+   "saturated": 1
+  }
+ },
+ "verify": {
+  "families": {
+   "under:self>draw.count.amount": {
+    "reliable": {
+     "agree": 3,
+     "disagree": 1
+    },
+    "flagged": false
+   }
+  }
+ }
+}
